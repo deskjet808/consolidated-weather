@@ -1,22 +1,12 @@
 {
  "id": "moreton-island",
- "generated": "2026-11-28T12:09:33Z",
+ "generated": "2026-11-28T15:10:53Z",
  "sources": [
   {
    "source": "bom",
    "name": "BOM official",
    "url": "https://www.bom.gov.au/",
    "days": [
-    {
-     "date": "2026-11-28",
-     "tmax": 28,
-     "tmin": null,
-     "rain_min": 5,
-     "rain_max": 10,
-     "rain_text": "5-10 mm",
-     "chance": 70,
-     "text": null
-    },
     {
      "date": "2026-11-29",
      "tmax": 27,
@@ -98,23 +88,13 @@
      "text": null
     }
    ],
-   "fetched": "2026-11-28T12:09:09Z"
+   "fetched": "2026-11-28T15:09:08Z"
   },
   {
    "source": "willyweather",
    "name": "WillyWeather",
    "url": "https://www.willyweather.com.au/qld/brisbane/moreton-island.html",
    "days": [
-    {
-     "date": "2026-11-28",
-     "tmax": 28,
-     "tmin": 22,
-     "rain_min": 5,
-     "rain_max": 10,
-     "rain_text": "5–10 mm",
-     "chance": 70,
-     "text": "Shower"
-    },
     {
      "date": "2026-11-29",
      "tmax": 28,
@@ -174,35 +154,21 @@
      "rain_text": "< 1 mm",
      "chance": 10,
      "text": "Partly cloudy"
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 28,
+     "tmin": 22,
+     "rain_min": 0,
+     "rain_max": 1,
+     "rain_text": "< 1 mm",
+     "chance": 5,
+     "text": "Sunny"
     }
    ],
    "hourly": {
-    "start": "2026-11-28T00",
+    "start": "2026-11-29T00",
     "temp": [
-     22.7,
-     22.2,
-     22,
-     21.9,
-     21.9,
-     21.9,
-     23.2,
-     25,
-     25.7,
-     26.1,
-     26.4,
-     26.9,
-     27.4,
-     27.6,
-     27.2,
-     27,
-     26.2,
-     25.6,
-     24.8,
-     24.4,
-     24.3,
-     24,
-     23.9,
-     23.7,
      23.3,
      21.8,
      22,
@@ -346,34 +312,34 @@
      23.9,
      23.6,
      23.5,
-     23.4
+     23.4,
+     23,
+     22.7,
+     22.4,
+     22.3,
+     22.1,
+     22,
+     23.2,
+     24.9,
+     25.6,
+     26.1,
+     26.6,
+     27,
+     27.6,
+     27.7,
+     27.4,
+     27,
+     26.3,
+     25.8,
+     24.8,
+     24.4,
+     24.2,
+     23.8,
+     23.6,
+     23.5
     ],
     "chance": [
      null,
-     20,
-     20,
-     20,
-     20,
-     20,
-     20,
-     25,
-     25,
-     25,
-     20,
-     20,
-     20,
-     15,
-     15,
-     15,
-     15,
-     15,
-     15,
-     20,
-     20,
-     20,
-     35,
-     35,
-     35,
      35,
      35,
      35,
@@ -516,7 +482,31 @@
      0,
      0,
      5,
-     5
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
     ],
     "mm": [
      null,
@@ -859,23 +849,13 @@
      null
     ]
    },
-   "fetched": "2026-11-28T12:09:11Z"
+   "fetched": "2026-11-28T15:09:10Z"
   },
   {
    "source": "weatherzone",
    "name": "Weatherzone",
    "url": "https://www.weatherzone.com/au/qld/southeast-coast/tangalooma",
    "days": [
-    {
-     "date": "2026-11-28",
-     "tmax": 27.2,
-     "tmin": 22,
-     "rain_min": 5,
-     "rain_max": 10,
-     "rain_text": "5-10mm",
-     "chance": 90,
-     "text": "Showers"
-    },
     {
      "date": "2026-11-29",
      "tmax": 27.1,
@@ -935,21 +915,28 @@
      "rain_text": "< 1mm",
      "chance": 5,
      "text": "Mostly cloudy"
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 27.6,
+     "tmin": 22,
+     "rain_min": 0,
+     "rain_max": 1,
+     "rain_text": "< 1mm",
+     "chance": 40,
+     "text": "Mostly sunny"
     }
    ],
    "point": "Cape Moreton",
    "hourly": {
-    "start": "2026-11-28T23",
+    "start": "2026-11-29T02",
     "temp": [
-     23.8,
-     23.5,
-     22.9,
      23.1,
      22.9,
-     22.6,
+     22.7,
      22.6,
      23.1,
-     24.1,
+     24.2,
      24.7,
      24.8,
      25,
@@ -1012,12 +999,12 @@
      21.7,
      21.7,
      21.6,
-     21.6
+     21.6,
+     21.4,
+     21.3,
+     21.2
     ],
     "chance": [
-     45,
-     29,
-     29,
      72,
      47,
      76,
@@ -1086,12 +1073,12 @@
      5,
      5,
      5,
+     5,
+     5,
+     5,
      5
     ],
     "mm": [
-     0.1,
-     0.2,
-     0.4,
      0.4,
      0.4,
      0.5,
@@ -1160,12 +1147,12 @@
      0,
      0,
      0,
+     0,
+     0,
+     0,
      0
     ],
     "text": [
-     "Slight chance storm",
-     "Mostly cloudy",
-     "Mostly cloudy",
      "Chance shower or storm",
      "Slight chance storm",
      "Shower",
@@ -1234,10 +1221,13 @@
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
+     "Mostly clear",
+     "Clear",
+     "Mostly clear",
      "Mostly clear"
     ]
    },
-   "fetched": "2026-11-28T12:09:23Z"
+   "fetched": "2026-11-28T15:09:23Z"
   },
   {
    "source": "windy",
@@ -1245,29 +1235,16 @@
    "url": "https://www.windy.com/-27.122/153.408",
    "days": [
     {
-     "date": "2026-11-28",
-     "tmax": 25.9,
-     "tmin": 22.1,
-     "rain_min": 10.6,
-     "rain_max": 10.6,
-     "rain_text": "10.6 mm",
-     "chance": null,
-     "text": null,
-     "wind_max": 33,
-     "gust_max": 43,
-     "wind_dir": "NNE"
-    },
-    {
      "date": "2026-11-29",
      "tmax": 25.9,
-     "tmin": 22.6,
+     "tmin": 23.1,
      "rain_min": 17.1,
      "rain_max": 17.1,
      "rain_text": "17.1 mm",
      "chance": null,
      "text": null,
      "wind_max": 30,
-     "gust_max": 41,
+     "gust_max": 39,
      "wind_dir": "N"
     },
     {
@@ -1281,7 +1258,7 @@
      "text": null,
      "wind_max": 35,
      "gust_max": 47,
-     "wind_dir": "SE"
+     "wind_dir": "SSE"
     },
     {
      "date": "2026-12-01",
@@ -1293,7 +1270,7 @@
      "chance": null,
      "text": null,
      "wind_max": 37,
-     "gust_max": 51,
+     "gust_max": 50,
      "wind_dir": "SE"
     },
     {
@@ -1308,48 +1285,37 @@
      "wind_max": 27,
      "gust_max": 34,
      "wind_dir": "ESE"
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 25.3,
+     "tmin": 21.1,
+     "rain_min": 0,
+     "rain_max": 0,
+     "rain_text": "0 mm",
+     "chance": null,
+     "text": null,
+     "wind_max": 21,
+     "gust_max": 29,
+     "wind_dir": "NE"
     }
    ],
    "point": "mblue model",
    "hourly": {
-    "start": "2026-11-28T01",
+    "start": "2026-11-29T01",
     "temp": [
-     22.6,
-     22.4,
-     22.3,
-     22.1,
-     22.6,
+     23.3,
+     23.3,
+     23.2,
      23.2,
      23.7,
-     24.4,
-     25.2,
-     25.9,
-     25.9,
-     25.8,
-     25.8,
-     25.6,
-     25.4,
-     25.2,
-     24.9,
-     24.5,
-     24.2,
-     24.1,
-     23.9,
-     23.8,
-     23.4,
-     23,
-     22.6,
-     22.6,
-     22.7,
-     22.7,
-     23.3,
-     23.8,
-     24.4,
+     24.3,
      24.8,
      25.2,
-     25.6,
-     25.7,
-     25.8,
+     25.5,
+     25.9,
+     25.9,
+     25.9,
      25.9,
      25.4,
      25,
@@ -1432,8 +1398,32 @@
      21.8,
      21.8,
      21.7,
-     21.7,
-     21.7
+     21.5,
+     21.4,
+     21.2,
+     21.2,
+     21.1,
+     21.1,
+     22,
+     22.9,
+     23.8,
+     24.3,
+     24.8,
+     25.3,
+     25.3,
+     25.3,
+     25.3,
+     24.7,
+     24.2,
+     23.6,
+     23.3,
+     23,
+     22.7,
+     22.6,
+     22.5,
+     22.4,
+     22.4,
+     22.4
     ],
     "chance": [
      null,
@@ -1564,30 +1554,6 @@
      0.1,
      0.1,
      0.1,
-     0.03,
-     0.03,
-     0.03,
-     1.17,
-     1.17,
-     1.17,
-     0.73,
-     0.73,
-     0.73,
-     1.3,
-     1.3,
-     1.3,
-     0.2,
-     0.2,
-     0.2,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.1,
-     0.1,
-     0.1,
      0.83,
      0.83,
      0.83,
@@ -1645,6 +1611,30 @@
      0.13,
      0.13,
      0.13,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
      0,
      0,
      0,
@@ -1802,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-11-28T12:09:30Z"
+   "fetched": "2026-11-28T15:09:29Z"
   },
   {
    "source": "ecmwf",
@@ -3575,22 +3565,12 @@
    "url": "https://www.foreca.com/en/109957533/moreton-island/10-day-forecast",
    "days": [
     {
-     "date": "2026-11-28",
-     "tmax": 25,
-     "tmin": 24,
-     "rain_min": 1.9,
-     "rain_max": 1.9,
-     "rain_text": "1.9 mm",
-     "chance": null,
-     "text": "Partly cloudy and showers"
-    },
-    {
      "date": "2026-11-29",
      "tmax": 26,
      "tmin": 23,
-     "rain_min": 10.3,
-     "rain_max": 10.3,
-     "rain_text": "10.3 mm",
+     "rain_min": 3.2,
+     "rain_max": 3.2,
+     "rain_text": "3.2 mm",
      "chance": null,
      "text": "Partly cloudy and showers"
     },
@@ -3598,9 +3578,9 @@
      "date": "2026-11-30",
      "tmax": 27,
      "tmin": 22,
-     "rain_min": 0.8,
-     "rain_max": 0.8,
-     "rain_text": "0.8 mm",
+     "rain_min": 0,
+     "rain_max": 0,
+     "rain_text": "0 mm",
      "chance": null,
      "text": "Clear"
     },
@@ -3608,9 +3588,9 @@
      "date": "2026-12-01",
      "tmax": 25,
      "tmin": 22,
-     "rain_min": 3.9,
-     "rain_max": 3.9,
-     "rain_text": "3.9 mm",
+     "rain_min": 2.8,
+     "rain_max": 2.8,
+     "rain_text": "2.8 mm",
      "chance": null,
      "text": "Partly cloudy and showers"
     },
@@ -3618,21 +3598,21 @@
      "date": "2026-12-02",
      "tmax": 24,
      "tmin": 22,
-     "rain_min": 0.2,
-     "rain_max": 0.2,
-     "rain_text": "0.2 mm",
+     "rain_min": 0.3,
+     "rain_max": 0.3,
+     "rain_text": "0.3 mm",
      "chance": null,
-     "text": "Partly cloudy"
+     "text": "Cloudy and light rain"
     },
     {
      "date": "2026-12-03",
      "tmax": 25,
      "tmin": 22,
-     "rain_min": null,
-     "rain_max": null,
-     "rain_text": null,
+     "rain_min": 0,
+     "rain_max": 0,
+     "rain_text": "0 mm",
      "chance": null,
-     "text": "Mostly clear"
+     "text": "Clear"
     },
     {
      "date": "2026-12-04",
@@ -3647,7 +3627,7 @@
     {
      "date": "2026-12-05",
      "tmax": 25,
-     "tmin": 23,
+     "tmin": 24,
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
@@ -3662,25 +3642,32 @@
      "rain_max": 0,
      "rain_text": "0 mm",
      "chance": null,
-     "text": "Clear"
+     "text": "Mostly clear"
     },
     {
      "date": "2026-12-07",
      "tmax": 25,
      "tmin": 24,
-     "rain_min": 2.7,
-     "rain_max": 2.7,
-     "rain_text": "2.7 mm",
+     "rain_min": 6.5,
+     "rain_max": 6.5,
+     "rain_text": "6.5 mm",
      "chance": null,
-     "text": "Partly cloudy and light rain"
+     "text": "Partly cloudy and showers"
+    },
+    {
+     "date": "2026-12-08",
+     "tmax": 24,
+     "tmin": 23,
+     "rain_min": 4.7,
+     "rain_max": 4.7,
+     "rain_text": "4.7 mm",
+     "chance": null,
+     "text": "Partly cloudy and showers"
     }
    ],
    "hourly": {
-    "start": "2026-11-28T22",
+    "start": "2026-11-29T01",
     "temp": [
-     24,
-     24,
-     24,
      23,
      23,
      23,
@@ -3701,14 +3688,35 @@
      24,
      23,
      23,
+     24,
+     23,
+     23,
+     23,
+     23,
+     23,
+     23,
+     22,
+     23,
+     22,
+     23,
+     23,
+     25,
+     25,
+     26,
+     27,
+     27,
+     26,
+     26,
+     25,
+     24,
+     24,
+     24,
+     24,
      24,
      23,
      23
     ],
     "chance": [
-     49,
-     61,
-     72,
      83,
      86,
      90,
@@ -3731,81 +3739,147 @@
      51,
      35,
      18,
-     15
+     15,
+     12,
+     8,
+     7,
+     5,
+     3,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     4,
+     3,
+     2,
+     4,
+     5,
+     7,
+     7,
+     7,
+     7,
+     16,
+     25,
+     33,
+     42
     ],
     "mm": [
+     0.25,
+     0.05,
+     0.05,
+     0.02,
+     0.44,
+     0.49,
+     0.11,
+     0.13,
+     0.53,
+     0.32,
+     0.25,
+     0.03,
+     0.02,
      0.06,
      0.05,
-     0.24,
-     0.51,
-     0.6,
-     0.05,
-     0.92,
-     1.54,
-     1.6,
-     0.42,
-     0.69,
-     0.43,
-     1.47,
-     0.81,
-     0.07,
-     0.02,
-     0.05,
-     0.61,
-     0.24,
-     0.07,
+     0.21,
      0.11,
-     0.04,
+     0.03,
      0,
      0,
      0,
-     0
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.01
     ],
     "text": [
      "Cloudy and light rain",
-     "Cloudy and light rain",
-     "Cloudy and light rain",
-     "Cloudy and showers",
-     "Cloudy and showers",
      "Cloudy",
-     "Overcast, thunderstorms with rain",
-     "Overcast and rain",
-     "Partly cloudy and showers",
-     "Overcast and showers",
-     "Cloudy and showers",
-     "Overcast and showers",
-     "Overcast and rain",
-     "Cloudy and showers",
      "Cloudy and light rain",
-     "Partly cloudy",
-     "Partly cloudy",
-     "Partly cloudy and showers",
+     "Cloudy",
+     "Cloudy, thunderstorms with rain",
+     "Overcast and showers",
+     "Cloudy and light rain",
+     "Cloudy and light rain",
+     "Overcast and showers",
+     "Overcast and showers",
+     "Cloudy and light rain",
+     "Cloudy",
+     "Mostly clear",
      "Partly cloudy and light rain",
      "Partly cloudy and light rain",
      "Partly cloudy and light rain",
+     "Partly cloudy and light rain",
      "Clear",
      "Clear",
      "Clear",
      "Clear",
-     "Clear"
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Mostly clear"
     ]
    },
-   "fetched": "2026-11-28T12:09:33Z"
+   "fetched": "2026-11-28T15:10:53Z"
   }
  ],
  "observations": {
   "source": "bom_obs",
   "station": "Cape Moreton",
   "distance_km": 11.6,
-  "time": "2026-11-28T22:00:00+10:00",
-  "temp": 23.9,
+  "time": "2026-11-29T01:00:00+10:00",
+  "temp": 23.7,
   "feels_like": 23.2,
-  "humidity": 88,
-  "wind_dir": "NNE",
+  "humidity": 91,
+  "wind_dir": "N",
   "wind_kmh": 28,
-  "gust_kmh": 41,
+  "gust_kmh": 39,
   "rain_since_9am": 0.2,
-  "fetched": "2026-11-28T12:08:50Z"
+  "fetched": "2026-11-28T15:08:49Z"
  },
  "marine": {
   "source": "willyweather, windy, seabreeze, windfinder",
@@ -3815,23 +3889,6 @@
     "kind": "bay",
     "spot": "Tangalooma Point",
     "tides": {
-     "2026-11-28": [
-      {
-       "type": "low",
-       "time": "5:19 am",
-       "height_m": 0.28
-      },
-      {
-       "type": "high",
-       "time": "12:10 pm",
-       "height_m": 2.24
-      },
-      {
-       "type": "low",
-       "time": "7:05 pm",
-       "height_m": 0.42
-      }
-     ],
      "2026-11-29": [
       {
        "type": "high",
@@ -3958,41 +4015,58 @@
        "time": "5:42 pm",
        "height_m": 1.65
       }
+     ],
+     "2026-12-05": [
+      {
+       "type": "low",
+       "time": "12:11 am",
+       "height_m": 0.38
+      },
+      {
+       "type": "high",
+       "time": "6:47 am",
+       "height_m": 1.89
+      },
+      {
+       "type": "low",
+       "time": "1:00 pm",
+       "height_m": 0.64
+      },
+      {
+       "type": "high",
+       "time": "6:33 pm",
+       "height_m": 1.58
+      }
      ]
     },
     "windy": {
-     "2026-11-28": {
-      "wind_max": 25,
-      "gust_max": 35,
-      "wind_dir": "NNE"
-     },
      "2026-11-29": {
       "wind_max": 26,
-      "gust_max": 40,
+      "gust_max": 37,
       "wind_dir": "N"
      },
      "2026-11-30": {
       "wind_max": 27,
       "gust_max": 38,
-      "wind_dir": "SE"
+      "wind_dir": "SSE"
      },
      "2026-12-01": {
       "wind_max": 32,
-      "gust_max": 45,
+      "gust_max": 44,
       "wind_dir": "SE"
      },
      "2026-12-02": {
       "wind_max": 18,
       "gust_max": 25,
       "wind_dir": "ESE"
+     },
+     "2026-12-03": {
+      "wind_max": 19,
+      "gust_max": 29,
+      "wind_dir": "NE"
      }
     },
     "seabreeze": {
-     "2026-11-28": {
-      "wind_max": 30,
-      "wind_dir": "NNE",
-      "wave_m": 1.6
-     },
      "2026-11-29": {
       "wind_max": 30,
       "wind_dir": "N",
@@ -4022,21 +4096,26 @@
       "wind_max": 19,
       "wind_dir": "NE",
       "wave_m": 1.0
+     },
+     "2026-12-05": {
+      "wind_max": 20,
+      "wind_dir": "NNE",
+      "wave_m": 0.9
      }
     },
     "seabreeze_place": "Moreton Island",
     "windfinder": {
-     "2026-11-28": {
-      "wind_max": 32,
-      "gust_max": 40,
-      "wind_dir": "NNE",
-      "wave_m": 1.7
-     },
      "2026-11-29": {
       "wind_max": 29,
       "gust_max": 32,
       "wind_dir": "N",
       "wave_m": 1.7
+     },
+     "2026-11-30": {
+      "wind_max": 32,
+      "gust_max": 36,
+      "wind_dir": "SE",
+      "wave_m": 1.3
      }
     },
     "windfinder_place": "Tangalooma Point"
@@ -4046,28 +4125,6 @@
     "kind": "ocean",
     "spot": "Eagers Creek entrance",
     "tides": {
-     "2026-11-28": [
-      {
-       "type": "low",
-       "time": "4:22 am",
-       "height_m": 0.36
-      },
-      {
-       "type": "high",
-       "time": "11:11 am",
-       "height_m": 2.61
-      },
-      {
-       "type": "low",
-       "time": "6:04 pm",
-       "height_m": 0.54
-      },
-      {
-       "type": "high",
-       "time": "11:34 pm",
-       "height_m": 1.72
-      }
-     ],
      "2026-11-29": [
       {
        "type": "low",
@@ -4194,16 +4251,33 @@
        "time": "11:16 pm",
        "height_m": 0.47
       }
+     ],
+     "2026-12-05": [
+      {
+       "type": "high",
+       "time": "5:51 am",
+       "height_m": 2.2
+      },
+      {
+       "type": "low",
+       "time": "12:01 pm",
+       "height_m": 0.75
+      },
+      {
+       "type": "high",
+       "time": "5:39 pm",
+       "height_m": 1.89
+      },
+      {
+       "type": "low",
+       "time": "11:58 pm",
+       "height_m": 0.43
+      }
      ]
     },
     "swell": {
-     "2026-11-28": {
-      "max_m": 1.7,
-      "dir": "E",
-      "period_s": 9
-     },
      "2026-11-29": {
-      "max_m": 1.7,
+      "max_m": 1.6,
       "dir": "E",
       "period_s": 9
      },
@@ -4213,8 +4287,8 @@
       "period_s": 9
      },
      "2026-12-01": {
-      "max_m": 2.2,
-      "dir": "SSE",
+      "max_m": 2.3,
+      "dir": "SE",
       "period_s": 7
      },
      "2026-12-02": {
@@ -4230,20 +4304,20 @@
      "2026-12-04": {
       "max_m": 1.1,
       "dir": "E",
-      "period_s": 8
+      "period_s": 7
      },
      "2026-12-05": {
-      "max_m": 1.2,
+      "max_m": 1.1,
+      "dir": "E",
+      "period_s": 7
+     },
+     "2026-12-06": {
+      "max_m": 1,
       "dir": "E",
       "period_s": 7
      }
     },
     "windy": {
-     "2026-11-28": {
-      "wind_max": 28,
-      "gust_max": 38,
-      "wind_dir": "NNE"
-     },
      "2026-11-29": {
       "wind_max": 28,
       "gust_max": 40,
@@ -4252,7 +4326,7 @@
      "2026-11-30": {
       "wind_max": 29,
       "gust_max": 40,
-      "wind_dir": "SE"
+      "wind_dir": "SSE"
      },
      "2026-12-01": {
       "wind_max": 34,
@@ -4263,14 +4337,14 @@
       "wind_max": 21,
       "gust_max": 29,
       "wind_dir": "ESE"
+     },
+     "2026-12-03": {
+      "wind_max": 21,
+      "gust_max": 28,
+      "wind_dir": "NE"
      }
     },
     "seabreeze": {
-     "2026-11-28": {
-      "wind_max": 30,
-      "wind_dir": "NNE",
-      "wave_m": 1.6
-     },
      "2026-11-29": {
       "wind_max": 30,
       "wind_dir": "N",
@@ -4300,27 +4374,35 @@
       "wind_max": 19,
       "wind_dir": "NE",
       "wave_m": 1.0
+     },
+     "2026-12-05": {
+      "wind_max": 20,
+      "wind_dir": "NNE",
+      "wave_m": 0.9
      }
     },
     "seabreeze_place": "Moreton Island",
     "windfinder": {
-     "2026-11-28": {
-      "wind_max": 32,
-      "gust_max": 40,
-      "wind_dir": "NNE",
-      "wave_m": 1.7
-     },
      "2026-11-29": {
       "wind_max": 29,
       "gust_max": 32,
       "wind_dir": "N",
       "wave_m": 1.7
+     },
+     "2026-11-30": {
+      "wind_max": 32,
+      "gust_max": 36,
+      "wind_dir": "SE",
+      "wave_m": 1.3
      }
     },
     "windfinder_place": "Tangalooma Point"
    }
   ],
-  "fetched": "2026-11-28T12:09:09Z"
+  "fetched": "2026-11-28T15:09:07Z"
  },
- "errors": {}
+ "errors": {
+  "ecmwf": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-27.122&longitude=153.408&models=ecmwf_ifs&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_direc",
+  "icon": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-27.122&longitude=153.408&models=icon_seamless&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_d"
+ }
 }
