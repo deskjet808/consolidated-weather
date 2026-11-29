@@ -3,7 +3,7 @@
 // the icons, the background pictures it has already shown, and the Google fonts.
 // The page is fetched fresh whenever there's a connection, so updates arrive; the stored copy is used only when the
 // network fails, or is too slow to answer (a weak signal that never quite connects).
-const APP = "cw-app-v1", FONTS = "cw-fonts-v1";
+const APP = "cw-app-v2", FONTS = "cw-fonts-v1";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./img/icon-192.png", "./img/icon-512.png", "./img/apple-touch-icon.png", "./img/favicon-32.png"];
 const BASE = new URL("./", self.location).href;  // the app's folder, e.g. https://deskjet808.github.io/consolidated-weather/
 const PAGE = BASE + "index.html";

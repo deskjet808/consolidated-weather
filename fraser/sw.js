@@ -1,7 +1,7 @@
 // Fraser Weather: keeps the app's own files on the phone so it opens with no signal.
 // The forecasts themselves are saved by the page (localStorage); this only stores the page, its manifest and icons.
 // The page is fetched fresh whenever there's a connection, so updates arrive; the stored copy is used only offline.
-const CACHE = "fraser-app-v2";
+const CACHE = "fraser-app-v3";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "../img/icon-192.png", "../img/icon-512.png", "../img/apple-touch-icon.png", "../img/favicon-32.png"];
 
 self.addEventListener("install", e => {
