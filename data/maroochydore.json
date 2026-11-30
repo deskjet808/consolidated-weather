@@ -1,6 +1,6 @@
 {
  "id": "maroochydore",
- "generated": "2026-11-30T12:11:31Z",
+ "generated": "2026-11-30T12:16:01Z",
  "sources": [
   {
    "source": "bom",
@@ -98,7 +98,7 @@
      "text": null
     }
    ],
-   "fetched": "2026-11-30T12:11:08Z"
+   "fetched": "2026-11-30T12:15:35Z"
   },
   {
    "source": "willyweather",
@@ -859,7 +859,7 @@
      null
     ]
    },
-   "fetched": "2026-11-30T12:11:10Z"
+   "fetched": "2026-11-30T12:15:37Z"
   },
   {
    "source": "weatherzone",
@@ -1236,7 +1236,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-11-30T12:11:20Z"
+   "fetched": "2026-11-30T12:15:50Z"
   },
   {
    "source": "windy",
@@ -1801,7 +1801,7 @@
      null
     ]
    },
-   "fetched": "2026-11-30T12:11:26Z"
+   "fetched": "2026-11-30T12:15:57Z"
   },
   {
    "source": "ecmwf",
@@ -2692,7 +2692,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-11-30T12:11:26Z"
+   "fetched": "2026-11-30T12:15:57Z"
   },
   {
    "source": "icon",
@@ -3566,7 +3566,7 @@
      "Mostly sunny"
     ]
    },
-   "fetched": "2026-11-30T12:11:26Z"
+   "fetched": "2026-11-30T12:15:57Z"
   },
   {
    "source": "foreca",
@@ -3789,22 +3789,22 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-11-30T12:11:31Z"
+   "fetched": "2026-11-30T12:16:01Z"
   }
  ],
  "observations": {
   "source": "bom_obs",
   "station": "Sunshine Coast Airport",
   "distance_km": 6.3,
-  "time": "2026-11-30T22:00:00+10:00",
-  "temp": 24.5,
-  "feels_like": 23.4,
-  "humidity": 77,
+  "time": "2026-11-30T22:10:00+10:00",
+  "temp": 24.6,
+  "feels_like": 23,
+  "humidity": 76,
   "wind_dir": "SE",
-  "wind_kmh": 26,
-  "gust_kmh": 37,
+  "wind_kmh": 28,
+  "gust_kmh": 39,
   "rain_since_9am": 0,
-  "fetched": "2026-11-30T12:10:50Z"
+  "fetched": "2026-11-30T12:15:16Z"
  },
  "marine": {
   "source": "willyweather, windy, seabreeze, windfinder",
@@ -4324,7 +4324,7 @@
     "windfinder_place": "Mooloolaba (Tide)"
    }
   ],
-  "fetched": "2026-11-30T12:11:08Z"
+  "fetched": "2026-11-30T12:15:34Z"
  },
  "errors": {}
 }

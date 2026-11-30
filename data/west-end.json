@@ -1,6 +1,6 @@
 {
  "id": "west-end",
- "generated": "2026-11-30T12:12:37Z",
+ "generated": "2026-11-30T12:17:09Z",
  "sources": [
   {
    "source": "bom",
@@ -98,7 +98,7 @@
      "text": null
     }
    ],
-   "fetched": "2026-11-30T12:12:14Z"
+   "fetched": "2026-11-30T12:16:46Z"
   },
   {
    "source": "willyweather",
@@ -859,7 +859,7 @@
      null
     ]
    },
-   "fetched": "2026-11-30T12:12:16Z"
+   "fetched": "2026-11-30T12:16:48Z"
   },
   {
    "source": "weatherzone",
@@ -1237,7 +1237,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-11-30T12:12:26Z"
+   "fetched": "2026-11-30T12:16:59Z"
   },
   {
    "source": "windy",
@@ -1802,7 +1802,7 @@
      null
     ]
    },
-   "fetched": "2026-11-30T12:12:33Z"
+   "fetched": "2026-11-30T12:17:06Z"
   },
   {
    "source": "ecmwf",
@@ -2693,7 +2693,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-11-30T12:12:33Z"
+   "fetched": "2026-11-30T12:17:06Z"
   },
   {
    "source": "icon",
@@ -3567,7 +3567,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-11-30T12:12:33Z"
+   "fetched": "2026-11-30T12:17:06Z"
   },
   {
    "source": "foreca",
@@ -3790,22 +3790,22 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-11-30T12:12:37Z"
+   "fetched": "2026-11-30T12:17:09Z"
   }
  ],
  "observations": {
   "source": "bom_obs",
   "station": "Brisbane",
   "distance_km": 2.7,
-  "time": "2026-11-30T22:00:00+10:00",
-  "temp": 24,
-  "feels_like": 24.6,
+  "time": "2026-11-30T22:10:00+10:00",
+  "temp": 24.1,
+  "feels_like": 24.4,
   "humidity": 64,
   "wind_dir": "SE",
-  "wind_kmh": 9,
-  "gust_kmh": 22,
+  "wind_kmh": 11,
+  "gust_kmh": 20,
   "rain_since_9am": 0,
-  "fetched": "2026-11-30T12:12:14Z"
+  "fetched": "2026-11-30T12:16:46Z"
  },
  "errors": {}
 }

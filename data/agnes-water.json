@@ -1,6 +1,6 @@
 {
  "id": "agnes-water",
- "generated": "2026-11-30T12:12:14Z",
+ "generated": "2026-11-30T12:16:45Z",
  "sources": [
   {
    "source": "bom",
@@ -98,7 +98,7 @@
      "text": null
     }
    ],
-   "fetched": "2026-11-30T12:11:50Z"
+   "fetched": "2026-11-30T12:16:21Z"
   },
   {
    "source": "willyweather",
@@ -859,7 +859,7 @@
      null
     ]
    },
-   "fetched": "2026-11-30T12:11:51Z"
+   "fetched": "2026-11-30T12:16:23Z"
   },
   {
    "source": "weatherzone",
@@ -1237,7 +1237,7 @@
      "Slight chance shower"
     ]
    },
-   "fetched": "2026-11-30T12:12:03Z"
+   "fetched": "2026-11-30T12:16:35Z"
   },
   {
    "source": "windy",
@@ -1802,7 +1802,7 @@
      null
     ]
    },
-   "fetched": "2026-11-30T12:12:09Z"
+   "fetched": "2026-11-30T12:16:41Z"
   },
   {
    "source": "ecmwf",
@@ -2693,7 +2693,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-11-30T12:12:09Z"
+   "fetched": "2026-11-30T12:16:41Z"
   },
   {
    "source": "icon",
@@ -3567,7 +3567,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-11-30T12:12:09Z"
+   "fetched": "2026-11-30T12:16:42Z"
   },
   {
    "source": "foreca",
@@ -3790,22 +3790,22 @@
      "Partly cloudy and light rain"
     ]
    },
-   "fetched": "2026-11-30T12:12:14Z"
+   "fetched": "2026-11-30T12:16:45Z"
   }
  ],
  "observations": {
   "source": "bom_obs",
   "station": "Gladstone",
   "distance_km": 76.1,
-  "time": "2026-11-30T22:00:00+10:00",
-  "temp": 24.9,
-  "feels_like": 28.7,
-  "humidity": 99,
+  "time": "2026-11-30T22:10:00+10:00",
+  "temp": 24.8,
+  "feels_like": 28.5,
+  "humidity": 98,
   "wind_dir": "ESE",
   "wind_kmh": 13,
   "gust_kmh": 17,
   "rain_since_9am": 0,
-  "fetched": "2026-11-30T12:11:31Z"
+  "fetched": "2026-11-30T12:16:02Z"
  },
  "marine": {
   "source": "willyweather, windy, seabreeze, windfinder",
@@ -4325,7 +4325,7 @@
     "windfinder_place": "Town of 1770 / Agnes Water"
    }
   ],
-  "fetched": "2026-11-30T12:11:49Z"
+  "fetched": "2026-11-30T12:16:20Z"
  },
  "errors": {}
 }

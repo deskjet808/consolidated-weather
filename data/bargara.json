@@ -1,6 +1,6 @@
 {
  "id": "bargara",
- "generated": "2026-11-30T12:10:49Z",
+ "generated": "2026-11-30T12:15:16Z",
  "sources": [
   {
    "source": "bom",
@@ -98,7 +98,7 @@
      "text": null
     }
    ],
-   "fetched": "2026-11-30T12:10:27Z"
+   "fetched": "2026-11-30T12:14:50Z"
   },
   {
    "source": "willyweather",
@@ -859,7 +859,7 @@
      null
     ]
    },
-   "fetched": "2026-11-30T12:10:28Z"
+   "fetched": "2026-11-30T12:14:53Z"
   },
   {
    "source": "weatherzone",
@@ -941,12 +941,12 @@
    "hourly": {
     "start": "2026-11-30T23",
     "temp": [
-     22.7,
-     22.5,
-     22.3,
-     21.8,
-     21.4,
-     21.2,
+     23.1,
+     22.9,
+     22.6,
+     22,
+     21.6,
+     21.3,
      21.1,
      21.8,
      23.2,
@@ -1237,7 +1237,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-11-30T12:10:39Z"
+   "fetched": "2026-11-30T12:15:05Z"
   },
   {
    "source": "windy",
@@ -1802,7 +1802,7 @@
      null
     ]
    },
-   "fetched": "2026-11-30T12:10:45Z"
+   "fetched": "2026-11-30T12:15:12Z"
   },
   {
    "source": "ecmwf",
@@ -2693,7 +2693,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-11-30T12:10:45Z"
+   "fetched": "2026-11-30T12:15:12Z"
   },
   {
    "source": "icon",
@@ -3567,7 +3567,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-11-30T12:10:46Z"
+   "fetched": "2026-11-30T12:15:12Z"
   },
   {
    "source": "foreca",
@@ -3790,22 +3790,22 @@
      "Partly cloudy and showers"
     ]
    },
-   "fetched": "2026-11-30T12:10:49Z"
+   "fetched": "2026-11-30T12:15:16Z"
   }
  ],
  "observations": {
   "source": "bom_obs",
   "station": "Bundaberg",
   "distance_km": 17.4,
-  "time": "2026-11-30T22:00:00+10:00",
-  "temp": 24,
-  "feels_like": 27.1,
+  "time": "2026-11-30T22:10:00+10:00",
+  "temp": 24.1,
+  "feels_like": 27.6,
   "humidity": 93,
-  "wind_dir": "S",
-  "wind_kmh": 11,
-  "gust_kmh": 15,
+  "wind_dir": "SSE",
+  "wind_kmh": 9,
+  "gust_kmh": 13,
   "rain_since_9am": 11.8,
-  "fetched": "2026-11-30T12:10:08Z"
+  "fetched": "2026-11-30T12:14:32Z"
  },
  "marine": {
   "source": "willyweather, windy, seabreeze, windfinder",
@@ -4325,7 +4325,7 @@
     "windfinder_place": "Bundaberg (Tide)"
    }
   ],
-  "fetched": "2026-11-30T12:10:26Z"
+  "fetched": "2026-11-30T12:14:50Z"
  },
  "errors": {}
 }
