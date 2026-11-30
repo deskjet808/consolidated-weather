@@ -1,6 +1,6 @@
 {
  "id": "brisbane-airport",
- "generated": "2026-11-30T10:10:47Z",
+ "generated": "2026-11-30T10:08:54Z",
  "sources": [
   {
    "source": "bom",
@@ -98,7 +98,7 @@
      "text": null
     }
    ],
-   "fetched": "2026-11-30T10:10:21Z"
+   "fetched": "2026-11-30T10:08:26Z"
   },
   {
    "source": "willyweather",
@@ -859,7 +859,7 @@
      null
     ]
    },
-   "fetched": "2026-11-30T10:10:24Z"
+   "fetched": "2026-11-30T10:08:29Z"
   },
   {
    "source": "weatherzone",
@@ -939,8 +939,9 @@
    ],
    "point": "Brisbane Ap",
    "hourly": {
-    "start": "2026-11-30T21",
+    "start": "2026-11-30T20",
     "temp": [
+     24.4,
      24,
      23.6,
      23.1,
@@ -1011,10 +1012,10 @@
      25.4,
      24.8,
      24,
-     23.4,
-     23
+     23.4
     ],
     "chance": [
+     5,
      11,
      28,
      11,
@@ -1077,7 +1078,6 @@
      23,
      10,
      6,
-     5,
      5,
      5,
      5,
@@ -1180,36 +1180,15 @@
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
-     "Clear",
      "Mostly clear",
      "Clear",
-     "Clear",
-     "Clear",
      "Mostly clear",
-     "Mostly clear",
-     "Clear",
-     "Clear",
      "Clear",
      "Clear",
      "Clear",
      "Mostly clear",
      "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
      "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Mostly clear",
-     "Mostly clear",
      "Clear",
      "Clear",
      "Clear",
@@ -1223,9 +1202,30 @@
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
-     "Clear",
+     "Mostly clear",
+     "Mostly clear",
      "Mostly clear",
      "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Clear",
+     "Mostly clear",
      "Clear",
      "Clear",
      "Clear",
@@ -1237,7 +1237,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-11-30T10:10:37Z"
+   "fetched": "2026-11-30T10:08:41Z"
   },
   {
    "source": "windy",
@@ -1802,7 +1802,7 @@
      null
     ]
    },
-   "fetched": "2026-11-30T10:10:44Z"
+   "fetched": "2026-11-30T10:08:49Z"
   },
   {
    "source": "ecmwf",
@@ -2693,7 +2693,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-11-30T10:10:44Z"
+   "fetched": "2026-11-30T10:08:50Z"
   },
   {
    "source": "icon",
@@ -3567,7 +3567,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-11-30T10:10:44Z"
+   "fetched": "2026-11-30T10:08:50Z"
   },
   {
    "source": "foreca",
@@ -3798,7 +3798,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-11-30T10:10:47Z"
+   "fetched": "2026-11-30T10:08:54Z"
   }
  ],
  "observations": {
@@ -3813,7 +3813,7 @@
   "wind_kmh": 20,
   "gust_kmh": 32,
   "rain_since_9am": 0,
-  "fetched": "2026-11-30T10:10:21Z"
+  "fetched": "2026-11-30T10:08:25Z"
  },
  "errors": {}
 }
