@@ -1,6 +1,6 @@
 {
  "id": "bribie-island-north",
- "generated": "2026-11-30T02:11:41Z",
+ "generated": "2026-11-30T02:16:43Z",
  "sources": [
   {
    "source": "bom",
@@ -88,7 +88,7 @@
      "text": null
     }
    ],
-   "fetched": "2026-11-30T02:11:12Z"
+   "fetched": "2026-11-30T02:16:19Z"
   },
   {
    "source": "willyweather",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-11-30T02:11:14Z"
+   "fetched": "2026-11-30T02:16:21Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-11-30T02:11:30Z"
+   "fetched": "2026-11-30T02:16:32Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-11-30T02:11:37Z"
+   "fetched": "2026-11-30T02:16:39Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Mostly sunny"
     ]
    },
-   "fetched": "2026-11-30T02:11:37Z"
+   "fetched": "2026-11-30T02:16:39Z"
   },
   {
    "source": "icon",
@@ -3509,7 +3509,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-11-30T02:11:37Z"
+   "fetched": "2026-11-30T02:16:39Z"
   },
   {
    "source": "foreca",
@@ -3518,7 +3518,7 @@
    "days": [
     {
      "date": "2026-11-30",
-     "tmax": 31,
+     "tmax": 29,
      "tmin": 24,
      "rain_min": 2.1,
      "rain_max": 2.1,
@@ -3621,7 +3621,7 @@
    "hourly": {
     "start": "2026-11-30T12",
     "temp": [
-     31,
+     29,
      28,
      27,
      28,
@@ -3773,22 +3773,22 @@
      "Clear"
     ]
    },
-   "fetched": "2026-11-30T02:11:41Z"
+   "fetched": "2026-11-30T02:16:43Z"
   }
  ],
  "observations": {
   "source": "bom_obs",
   "station": "Beerburrum",
   "distance_km": 18.1,
-  "time": "2026-11-30T12:00:00+10:00",
-  "temp": 31.8,
-  "feels_like": 34.9,
-  "humidity": 53,
-  "wind_dir": "SSE",
-  "wind_kmh": 6,
-  "gust_kmh": 9,
+  "time": "2026-11-30T12:10:00+10:00",
+  "temp": 32.3,
+  "feels_like": 35.7,
+  "humidity": 51,
+  "wind_dir": "S",
+  "wind_kmh": 4,
+  "gust_kmh": 13,
   "rain_since_9am": 0,
-  "fetched": "2026-11-30T02:10:53Z"
+  "fetched": "2026-11-30T02:16:00Z"
  },
  "marine": {
   "source": "willyweather, windy, seabreeze, windfinder",
@@ -4308,7 +4308,7 @@
     "windfinder_place": "Pelican Waters"
    }
   ],
-  "fetched": "2026-11-30T02:11:11Z"
+  "fetched": "2026-11-30T02:16:18Z"
  },
  "errors": {}
 }
