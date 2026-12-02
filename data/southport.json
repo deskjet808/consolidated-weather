@@ -1,6 +1,6 @@
 {
  "id": "southport",
- "generated": "2026-12-02T19:42:34Z",
+ "generated": "2026-12-02T22:39:39Z",
  "sources": [
   {
    "source": "bom",
@@ -88,7 +88,7 @@
      "text": null
     }
    ],
-   "fetched": "2026-12-02T19:42:10Z"
+   "fetched": "2026-12-02T22:39:16Z"
   },
   {
    "source": "willyweather",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-02T19:42:13Z"
+   "fetched": "2026-12-02T22:39:18Z"
   },
   {
    "source": "weatherzone",
@@ -873,7 +873,7 @@
      "rain_min": 0,
      "rain_max": 1,
      "rain_text": "< 1mm",
-     "chance": 5,
+     "chance": 10,
      "text": "Mostly sunny"
     },
     {
@@ -894,7 +894,7 @@
      "rain_max": 1,
      "rain_text": "< 1mm",
      "chance": 20,
-     "text": "Mostly sunny"
+     "text": "Sunny"
     },
     {
      "date": "2026-12-07",
@@ -903,7 +903,7 @@
      "rain_min": 1,
      "rain_max": 5,
      "rain_text": "1-5mm",
-     "chance": 70,
+     "chance": 60,
      "text": "Late shower"
     },
     {
@@ -913,8 +913,8 @@
      "rain_min": 1,
      "rain_max": 5,
      "rain_text": "1-5mm",
-     "chance": 80,
-     "text": "Possible thunderstorm"
+     "chance": 90,
+     "text": "Late thunder"
     },
     {
      "date": "2026-12-09",
@@ -923,39 +923,36 @@
      "rain_min": 1,
      "rain_max": 5,
      "rain_text": "1-5mm",
-     "chance": 90,
+     "chance": 60,
      "text": "Possible thunderstorm"
     }
    ],
    "hourly": {
-    "start": "2026-12-03T06",
+    "start": "2026-12-03T09",
     "temp": [
-     20.9,
-     23.3,
-     25.2,
-     26.2,
-     27.3,
-     28,
-     28.7,
+     26.3,
+     27.5,
      28.1,
-     27.9,
-     27.1,
+     28.7,
+     28.2,
+     28,
+     27.2,
      26.6,
      25.7,
-     24.5,
+     24.3,
      23.5,
      23.1,
      22.6,
      22.2,
      22,
      21.9,
-     21.2,
+     21.3,
      21,
-     20.6,
+     20.7,
      20.5,
      20.5,
-     21.6,
-     23.8,
+     21.7,
+     23.9,
      25.7,
      27,
      28,
@@ -963,17 +960,17 @@
      29.7,
      29.2,
      29,
-     28.3,
-     27.4,
+     28.4,
+     27.5,
      26.5,
      25.1,
      24.1,
      23.7,
      23.2,
      22.9,
-     22.7,
+     22.8,
      22.6,
-     22.2,
+     22.3,
      21.9,
      21.7,
      21.5,
@@ -982,26 +979,29 @@
      24.7,
      26.9,
      28.5,
-     29.7,
-     30.8,
+     29.8,
+     31,
      31.7,
      31.2,
      30.9,
-     29.9,
-     29,
-     28,
-     26.5,
+     30,
+     29.2,
+     28.2,
+     26.7,
      25.5,
-     25.1,
+     25,
      24.6,
-     24.3,
+     24.4,
      24.3,
      24.2,
      23.9,
      23.7,
      23.5,
      23.4,
-     23.4
+     23.4,
+     24.3,
+     26.1,
+     27.6
     ],
     "chance": [
      5,
@@ -1042,36 +1042,36 @@
      5,
      5,
      5,
-     5,
-     5,
-     5,
-     5,
-     5,
-     5,
-     5,
-     13,
-     5,
-     5,
-     5,
-     5,
-     5,
-     5,
-     5,
-     5,
-     5,
-     7,
-     13,
-     6,
-     14,
-     11,
-     23,
-     23,
-     5,
-     5,
-     7,
      7,
      9,
      8,
+     5,
+     13,
+     7,
+     9,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     7,
+     5,
+     6,
+     6,
+     9,
+     13,
+     14,
+     5,
+     5,
+     5,
+     7,
+     9,
+     8,
+     5,
+     5,
+     5,
      5,
      5,
      5,
@@ -1134,11 +1134,11 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
      0.1,
+     0.1,
+     0,
+     0,
+     0,
      0,
      0,
      0,
@@ -1153,11 +1153,8 @@
     ],
     "text": [
      "Mostly clear",
+     "Clear",
      "Mostly clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
      "Clear",
      "Clear",
      "Clear",
@@ -1166,7 +1163,7 @@
      "Clear",
      "Mostly clear",
      "Mostly clear",
-     "Clear",
+     "Mostly clear",
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
@@ -1176,44 +1173,17 @@
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
-     "Clear",
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
-     "Mostly clear",
-     "Clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Clear",
-     "Mostly clear",
-     "Mostly clear",
      "Clear",
      "Clear",
      "Clear",
      "Clear",
      "Clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Mostly clear",
      "Clear",
      "Mostly clear",
      "Mostly clear",
@@ -1223,10 +1193,40 @@
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
-     "Mostly clear"
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Mostly clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Mostly clear",
+     "Clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Clear",
+     "Clear",
+     "Clear"
     ]
    },
-   "fetched": "2026-12-02T19:42:23Z"
+   "fetched": "2026-12-02T22:39:28Z"
   },
   {
    "source": "windy",
@@ -1255,8 +1255,8 @@
      "rain_text": "0 mm",
      "chance": null,
      "text": null,
-     "wind_max": 23,
-     "gust_max": 33,
+     "wind_max": 24,
+     "gust_max": 34,
      "wind_dir": "NNE"
     },
     {
@@ -1268,8 +1268,8 @@
      "rain_text": "1.1 mm",
      "chance": null,
      "text": null,
-     "wind_max": 19,
-     "gust_max": 30,
+     "wind_max": 23,
+     "gust_max": 35,
      "wind_dir": "NNE"
     },
     {
@@ -1282,7 +1282,7 @@
      "chance": null,
      "text": null,
      "wind_max": 21,
-     "gust_max": 29,
+     "gust_max": 30,
      "wind_dir": "NE"
     },
     {
@@ -1294,8 +1294,8 @@
      "rain_text": "5.2 mm",
      "chance": null,
      "text": null,
-     "wind_max": 22,
-     "gust_max": 35,
+     "wind_max": 25,
+     "gust_max": 38,
      "wind_dir": "NNE"
     }
    ],
@@ -1791,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2026-12-02T19:42:30Z"
+   "fetched": "2026-12-02T22:39:35Z"
   },
   {
    "source": "ecmwf",
@@ -2682,7 +2682,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-02T19:42:30Z"
+   "fetched": "2026-12-02T22:39:35Z"
   },
   {
    "source": "icon",
@@ -3508,7 +3508,7 @@
      "Mostly sunny"
     ]
    },
-   "fetched": "2026-12-02T19:42:30Z"
+   "fetched": "2026-12-02T22:39:35Z"
   },
   {
    "source": "foreca",
@@ -3518,12 +3518,12 @@
     {
      "date": "2026-12-03",
      "tmax": 28,
-     "tmin": 19,
+     "tmin": 21,
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
      "chance": null,
-     "text": "Clear"
+     "text": "Mostly clear"
     },
     {
      "date": "2026-12-04",
@@ -3533,45 +3533,45 @@
      "rain_max": 0,
      "rain_text": "0 mm",
      "chance": null,
-     "text": "Partly cloudy"
+     "text": "Mostly clear"
     },
     {
      "date": "2026-12-05",
      "tmax": 32,
      "tmin": 20,
-     "rain_min": 0,
-     "rain_max": 0,
-     "rain_text": "0 mm",
-     "chance": null,
-     "text": "Clear"
-    },
-    {
-     "date": "2026-12-06",
-     "tmax": 30,
-     "tmin": 22,
-     "rain_min": 0.3,
-     "rain_max": 0.3,
-     "rain_text": "0.3 mm",
+     "rain_min": 0.2,
+     "rain_max": 0.2,
+     "rain_text": "0.2 mm",
      "chance": null,
      "text": "Partly cloudy and light rain"
     },
     {
-     "date": "2026-12-07",
-     "tmax": 32,
-     "tmin": 22,
-     "rain_min": 3.1,
-     "rain_max": 3.1,
-     "rain_text": "3.1 mm",
+     "date": "2026-12-06",
+     "tmax": 29,
+     "tmin": 21,
+     "rain_min": 0.8,
+     "rain_max": 0.8,
+     "rain_text": "0.8 mm",
      "chance": null,
-     "text": "Partly cloudy, possible thunderstorms with rain"
+     "text": "Partly cloudy and showers"
+    },
+    {
+     "date": "2026-12-07",
+     "tmax": 31,
+     "tmin": 21,
+     "rain_min": 0.5,
+     "rain_max": 0.5,
+     "rain_text": "0.5 mm",
+     "chance": null,
+     "text": "Clear"
     },
     {
      "date": "2026-12-08",
-     "tmax": 25,
+     "tmax": 27,
      "tmin": 21,
-     "rain_min": 1.1,
-     "rain_max": 1.1,
-     "rain_text": "1.1 mm",
+     "rain_min": 0.7,
+     "rain_max": 0.7,
+     "rain_text": "0.7 mm",
      "chance": null,
      "text": "Cloudy and showers"
     },
@@ -3579,71 +3579,68 @@
      "date": "2026-12-09",
      "tmax": 27,
      "tmin": 21,
-     "rain_min": 0.4,
-     "rain_max": 0.4,
-     "rain_text": "0.4 mm",
+     "rain_min": 0,
+     "rain_max": 0,
+     "rain_text": "0 mm",
      "chance": null,
-     "text": "Partly cloudy"
+     "text": "Mostly clear"
     },
     {
      "date": "2026-12-10",
      "tmax": 29,
      "tmin": 22,
-     "rain_min": 1.1,
-     "rain_max": 1.1,
-     "rain_text": "1.1 mm",
+     "rain_min": 0,
+     "rain_max": 0,
+     "rain_text": "0 mm",
      "chance": null,
-     "text": "Partly cloudy, possible thunderstorms with rain"
+     "text": "Clear"
     },
     {
      "date": "2026-12-11",
      "tmax": 28,
      "tmin": 22,
-     "rain_min": null,
-     "rain_max": null,
-     "rain_text": null,
+     "rain_min": 0,
+     "rain_max": 0,
+     "rain_text": "0 mm",
      "chance": null,
-     "text": "Partly cloudy"
+     "text": "Cloudy"
     },
     {
      "date": "2026-12-12",
      "tmax": 28,
      "tmin": 23,
-     "rain_min": 2.6,
-     "rain_max": 2.6,
-     "rain_text": "2.6 mm",
+     "rain_min": 5.8,
+     "rain_max": 5.8,
+     "rain_text": "5.8 mm",
      "chance": null,
-     "text": "Cloudy and showers"
+     "text": "Partly cloudy and showers"
     }
    ],
    "hourly": {
-    "start": "2026-12-03T05",
+    "start": "2026-12-03T08",
     "temp": [
-     19,
-     20,
-     23,
      25,
      27,
      28,
      28,
-     28,
+     27,
      28,
      27,
      27,
      27,
      26,
-     25,
+     24,
      23,
-     23,
+     22,
      22,
      21,
      21,
      20,
      20,
-     20,
      19,
      19,
-     20,
+     19,
+     19,
      22,
      24,
      26,
@@ -3652,26 +3649,23 @@
      30,
      30,
      30,
-     29,
+     30,
      29,
      28,
      27,
-     25,
+     26,
      24,
      23,
      23,
      22,
-     21
+     22
     ],
     "chance": [
-     5,
-     5,
-     5,
-     5,
-     5,
-     5,
-     5,
-     5,
+     4,
+     4,
+     3,
+     4,
+     4,
      5,
      5,
      5,
@@ -3685,33 +3679,30 @@
      4,
      4,
      3,
-     4,
-     4,
-     5,
-     4,
-     4,
-     4,
-     4,
      3,
      3,
-     4,
+     3,
+     2,
+     2,
+     2,
+     3,
      4,
      5,
      5,
      5,
      5,
      4,
+     4,
+     3,
+     3,
      3,
      3,
      3,
      4,
      4,
-     5
+     6
     ],
     "mm": [
-     0,
-     0,
-     0,
      0,
      0,
      0,
@@ -3754,41 +3745,17 @@
      0
     ],
     "text": [
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
      "Mostly clear",
-     "Partly cloudy",
-     "Partly cloudy",
+     "Mostly clear",
+     "Mostly clear",
      "Mostly clear",
      "Clear",
      "Clear",
      "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
+     "Mostly clear",
+     "Mostly clear",
      "Mostly clear",
      "Cloudy",
-     "Mostly clear",
-     "Clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Partly cloudy",
-     "Partly cloudy",
      "Partly cloudy",
      "Partly cloudy",
      "Partly cloudy",
@@ -3796,25 +3763,46 @@
      "Cloudy",
      "Partly cloudy",
      "Mostly clear",
-     "Partly cloudy"
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Partly cloudy",
+     "Mostly clear",
+     "Partly cloudy",
+     "Mostly clear",
+     "Mostly clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Partly cloudy",
+     "Cloudy",
+     "Cloudy",
+     "Clear"
     ]
    },
-   "fetched": "2026-12-02T19:42:34Z"
+   "fetched": "2026-12-02T22:39:39Z"
   }
  ],
  "observations": {
   "source": "bom_obs",
   "station": "Canungra (Defence)",
   "distance_km": 23.2,
-  "time": "2026-12-03T05:30:00+10:00",
-  "temp": 14.6,
-  "feels_like": 16.1,
-  "humidity": 100,
-  "wind_dir": "CALM",
-  "wind_kmh": 0,
-  "gust_kmh": 0,
+  "time": "2026-12-03T08:30:00+10:00",
+  "temp": 25.4,
+  "feels_like": 26.9,
+  "humidity": 67,
+  "wind_dir": "NNW",
+  "wind_kmh": 9,
+  "gust_kmh": 19,
   "rain_since_9am": 0,
-  "fetched": "2026-12-02T19:41:51Z"
+  "fetched": "2026-12-02T22:38:57Z"
  },
  "marine": {
   "source": "willyweather, windy, seabreeze, windfinder",
@@ -3981,23 +3969,23 @@
       "wind_dir": "NNE"
      },
      "2026-12-04": {
-      "wind_max": 23,
-      "gust_max": 33,
+      "wind_max": 24,
+      "gust_max": 34,
       "wind_dir": "NNE"
      },
      "2026-12-05": {
-      "wind_max": 19,
-      "gust_max": 30,
+      "wind_max": 23,
+      "gust_max": 35,
       "wind_dir": "NNE"
      },
      "2026-12-06": {
       "wind_max": 21,
-      "gust_max": 29,
+      "gust_max": 30,
       "wind_dir": "NE"
      },
      "2026-12-07": {
-      "wind_max": 22,
-      "gust_max": 35,
+      "wind_max": 25,
+      "gust_max": 38,
       "wind_dir": "NNE"
      }
     },
@@ -4005,7 +3993,7 @@
      "2026-12-03": {
       "wind_max": 26,
       "wind_dir": "NNE",
-      "wave_m": 0.9
+      "wave_m": 1.0
      },
      "2026-12-04": {
       "wind_max": 30,
@@ -4020,7 +4008,7 @@
      "2026-12-06": {
       "wind_max": 24,
       "wind_dir": "NE",
-      "wave_m": 0.8
+      "wave_m": 0.7
      },
      "2026-12-07": {
       "wind_max": 30,
@@ -4030,7 +4018,7 @@
      "2026-12-08": {
       "wind_max": 39,
       "wind_dir": "SSE",
-      "wave_m": 1.4
+      "wave_m": 1.3
      },
      "2026-12-09": {
       "wind_max": 28,
@@ -4044,7 +4032,7 @@
       "wind_max": 22,
       "gust_max": 22,
       "wind_dir": "NNE",
-      "wave_m": 1.0
+      "wave_m": 1.1
      },
      "2026-12-04": {
       "wind_max": 25,
@@ -4237,17 +4225,17 @@
       "period_s": 7
      },
      "2026-12-08": {
-      "max_m": 1.2,
-      "dir": "SE",
-      "period_s": 7
-     },
-     "2026-12-09": {
-      "max_m": 1.2,
+      "max_m": 1.5,
       "dir": "SE",
       "period_s": 8
      },
+     "2026-12-09": {
+      "max_m": 1.3,
+      "dir": "ESE",
+      "period_s": 8
+     },
      "2026-12-10": {
-      "max_m": 1.1,
+      "max_m": 1,
       "dir": "ESE",
       "period_s": 7
      }
@@ -4259,23 +4247,23 @@
       "wind_dir": "NNE"
      },
      "2026-12-04": {
-      "wind_max": 23,
-      "gust_max": 33,
+      "wind_max": 24,
+      "gust_max": 34,
       "wind_dir": "NNE"
      },
      "2026-12-05": {
-      "wind_max": 19,
-      "gust_max": 30,
+      "wind_max": 23,
+      "gust_max": 35,
       "wind_dir": "NNE"
      },
      "2026-12-06": {
       "wind_max": 21,
-      "gust_max": 29,
+      "gust_max": 30,
       "wind_dir": "NE"
      },
      "2026-12-07": {
-      "wind_max": 22,
-      "gust_max": 35,
+      "wind_max": 25,
+      "gust_max": 38,
       "wind_dir": "NNE"
      }
     },
@@ -4283,7 +4271,7 @@
      "2026-12-03": {
       "wind_max": 26,
       "wind_dir": "NNE",
-      "wave_m": 0.9
+      "wave_m": 1.0
      },
      "2026-12-04": {
       "wind_max": 30,
@@ -4298,7 +4286,7 @@
      "2026-12-06": {
       "wind_max": 24,
       "wind_dir": "NE",
-      "wave_m": 0.8
+      "wave_m": 0.7
      },
      "2026-12-07": {
       "wind_max": 30,
@@ -4308,7 +4296,7 @@
      "2026-12-08": {
       "wind_max": 39,
       "wind_dir": "SSE",
-      "wave_m": 1.4
+      "wave_m": 1.3
      },
      "2026-12-09": {
       "wind_max": 28,
@@ -4334,7 +4322,7 @@
     "windfinder_place": "Narrow Neck"
    }
   ],
-  "fetched": "2026-12-02T19:42:10Z"
+  "fetched": "2026-12-02T22:39:16Z"
  },
  "errors": {}
 }
