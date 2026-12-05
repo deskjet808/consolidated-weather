@@ -1,22 +1,12 @@
 {
  "id": "maroochydore",
- "generated": "2026-12-05T12:40:35Z",
+ "generated": "2026-12-05T15:44:59Z",
  "sources": [
   {
    "source": "bom",
    "name": "BOM official",
    "url": "https://www.bom.gov.au/",
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 31,
-     "tmin": null,
-     "rain_min": 0,
-     "rain_max": null,
-     "rain_text": "0 mm",
-     "chance": 10,
-     "text": "Clear."
-    },
     {
      "date": "2026-12-06",
      "tmax": 31,
@@ -98,23 +88,13 @@
      "text": null
     }
    ],
-   "fetched": "2026-12-05T12:40:10Z"
+   "fetched": "2026-12-05T15:43:14Z"
   },
   {
    "source": "willyweather",
    "name": "WillyWeather",
    "url": "https://www.willyweather.com.au/qld/sunshine-coast/maroochydore.html",
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 31,
-     "tmin": 18,
-     "rain_min": 0,
-     "rain_max": 1,
-     "rain_text": "< 1 mm",
-     "chance": 15,
-     "text": "Clear"
-    },
     {
      "date": "2026-12-06",
      "tmax": 31,
@@ -174,35 +154,21 @@
      "rain_text": "1–10 mm",
      "chance": 55,
      "text": "Shower or two"
+    },
+    {
+     "date": "2026-12-12",
+     "tmax": 30,
+     "tmin": 22,
+     "rain_min": 1,
+     "rain_max": 5,
+     "rain_text": "1–5 mm",
+     "chance": 45,
+     "text": "Shower or two"
     }
    ],
    "hourly": {
-    "start": "2026-12-05T00",
+    "start": "2026-12-06T00",
     "temp": [
-     20,
-     19.5,
-     19.1,
-     18.7,
-     18.3,
-     18.6,
-     20.4,
-     23.5,
-     25.9,
-     27.5,
-     29.4,
-     30.2,
-     30.9,
-     31.2,
-     31,
-     30.4,
-     29.4,
-     28,
-     26.3,
-     24.7,
-     23.9,
-     23.3,
-     22.8,
-     22.4,
      21.9,
      21.9,
      21.7,
@@ -346,34 +312,34 @@
      25.2,
      24.7,
      24.4,
-     24
+     24,
+     23.5,
+     23.3,
+     23,
+     22.8,
+     22.6,
+     22.4,
+     23.4,
+     25.7,
+     27.4,
+     28.5,
+     29.4,
+     29.9,
+     30.1,
+     30,
+     29.7,
+     29.3,
+     28.6,
+     27.7,
+     26.6,
+     25.5,
+     24.9,
+     24.3,
+     23.9,
+     23.6
     ],
     "chance": [
      null,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     10,
-     10,
-     10,
-     10,
-     10,
-     10,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
      5,
      5,
      5,
@@ -516,7 +482,31 @@
      15,
      15,
      10,
-     10
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     15,
+     15
     ],
     "mm": [
      null,
@@ -859,23 +849,13 @@
      null
     ]
    },
-   "fetched": "2026-12-05T12:40:13Z"
+   "fetched": "2026-12-05T15:43:16Z"
   },
   {
    "source": "weatherzone",
    "name": "Weatherzone",
    "url": "https://www.weatherzone.com/au/qld/southeast-coast/maroochydore",
    "days": [
-    {
-     "date": "2026-12-05",
-     "tmax": 30.3,
-     "tmin": 18.8,
-     "rain_min": 0,
-     "rain_max": 1,
-     "rain_text": "< 1mm",
-     "chance": 5,
-     "text": "Sunny"
-    },
     {
      "date": "2026-12-06",
      "tmax": 29.5,
@@ -935,27 +915,34 @@
      "rain_text": "5-10mm",
      "chance": 90,
      "text": "Possible thunderstorm"
+    },
+    {
+     "date": "2026-12-12",
+     "tmax": 30.3,
+     "tmin": 22.2,
+     "rain_min": 1,
+     "rain_max": 5,
+     "rain_text": "1-5mm",
+     "chance": 90,
+     "text": "Possible thunderstorm"
     }
    ],
    "hourly": {
-    "start": "2026-12-05T23",
+    "start": "2026-12-06T02",
     "temp": [
-     22.9,
+     22,
+     21.7,
+     21.5,
+     21.4,
      22.7,
-     22.5,
-     22.2,
-     21.8,
-     21.6,
-     21.6,
-     22.8,
-     24.8,
-     26.4,
+     24.7,
+     26.3,
      27.2,
      27.8,
      27.8,
      28,
      28.1,
-     28,
+     28.1,
      27.6,
      26.9,
      26,
@@ -981,8 +968,8 @@
      28.8,
      28.8,
      28.4,
-     27.7,
-     26.7,
+     27.9,
+     26.8,
      25.8,
      25.3,
      25,
@@ -991,35 +978,35 @@
      23.7,
      22.8,
      22.7,
-     22.7,
+     22.9,
      22.5,
      22.3,
      22.2,
      22.8,
-     23.7,
+     23.9,
      24.5,
-     25,
+     25.1,
      25.6,
      25.8,
      25.8,
      26,
      25.8,
      25.4,
-     24.7,
+     24.5,
      24.1,
-     23.8,
-     23.6,
+     23.7,
+     23.5,
      23.4,
      23.4,
-     23.3
+     23.4,
+     23.2,
+     22.9,
+     22.7
     ],
     "chance": [
      5,
      5,
      5,
-     5,
-     5,
-     6,
      5,
      5,
      5,
@@ -1065,12 +1052,12 @@
      22,
      23,
      29,
-     30,
+     34,
      63,
      63,
      24,
      42,
-     30,
+     25,
      46,
      47,
      31,
@@ -1085,7 +1072,10 @@
      31,
      29,
      30,
-     39
+     39,
+     30,
+     31,
+     28
     ],
     "mm": [
      0,
@@ -1133,9 +1123,6 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
      0.1,
      0.1,
      0.1,
@@ -1144,7 +1131,7 @@
      0.1,
      0.1,
      0.1,
-     0.1,
+     0,
      0.1,
      0.1,
      0.1,
@@ -1158,15 +1145,15 @@
      0.1,
      0.2,
      0.1,
+     0.1,
+     0.1,
+     0,
      0.1,
      0.1
     ],
     "text": [
      "Clear",
      "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
@@ -1233,10 +1220,13 @@
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
-     "Slight chance shower"
+     "Slight chance shower",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear"
     ]
    },
-   "fetched": "2026-12-05T12:40:25Z"
+   "fetched": "2026-12-05T15:43:27Z"
   },
   {
    "source": "windy",
@@ -1244,22 +1234,9 @@
    "url": "https://www.windy.com/-26.656/153.089",
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 28.2,
-     "tmin": 17.2,
-     "rain_min": 0,
-     "rain_max": 0,
-     "rain_text": "0 mm",
-     "chance": null,
-     "text": null,
-     "wind_max": 21,
-     "gust_max": 34,
-     "wind_dir": "NNE"
-    },
-    {
      "date": "2026-12-06",
-     "tmax": 28.9,
-     "tmin": 21.7,
+     "tmax": 29,
+     "tmin": 22.4,
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
@@ -1307,51 +1284,40 @@
      "wind_max": 23,
      "gust_max": 34,
      "wind_dir": "NNE"
+    },
+    {
+     "date": "2026-12-10",
+     "tmax": 32.4,
+     "tmin": 22.7,
+     "rain_min": 9.5,
+     "rain_max": 9.5,
+     "rain_text": "9.5 mm",
+     "chance": null,
+     "text": null,
+     "wind_max": 18,
+     "gust_max": 34,
+     "wind_dir": "NNW"
     }
    ],
    "point": "mblue model",
    "hourly": {
-    "start": "2026-12-05T01",
+    "start": "2026-12-06T01",
     "temp": [
-     18.1,
-     17.8,
-     17.5,
-     17.2,
-     19.2,
-     21.2,
-     23.2,
-     24.6,
-     25.9,
-     27.3,
-     27.6,
-     27.9,
-     28.2,
-     27.9,
-     27.5,
-     27.2,
-     26.4,
-     25.7,
-     24.9,
-     24.3,
-     23.7,
-     23.1,
      22.7,
-     22.2,
-     21.8,
-     21.8,
-     21.7,
-     21.7,
-     22.9,
-     24.2,
-     25.4,
-     26.4,
-     27.4,
-     28.4,
+     22.6,
+     22.5,
+     22.4,
+     23.6,
+     24.7,
+     25.9,
+     26.8,
+     27.7,
      28.6,
      28.7,
      28.9,
+     29,
      28.4,
-     27.8,
+     27.9,
      27.3,
      26.5,
      25.8,
@@ -1431,8 +1397,32 @@
      25,
      24.6,
      24.1,
-     24.1,
-     24.1
+     23.7,
+     23.3,
+     22.9,
+     22.8,
+     22.8,
+     22.7,
+     23.9,
+     25,
+     26.2,
+     27.8,
+     29.3,
+     30.9,
+     31.4,
+     31.9,
+     32.4,
+     31,
+     29.6,
+     28.2,
+     27.5,
+     26.9,
+     26.2,
+     25.8,
+     25.3,
+     24.9,
+     24.9,
+     24.9
     ],
     "chance": [
      null,
@@ -1602,30 +1592,6 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
      0.07,
      0.07,
      0.07,
@@ -1676,7 +1642,31 @@
      0.83,
      2.43,
      2.43,
-     2.43
+     2.43,
+     0.03,
+     0.03,
+     0.03,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1.43,
+     1.43,
+     1.43,
+     1.7,
+     1.7,
+     1.7
     ],
     "text": [
      null,
@@ -1801,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2026-12-05T12:40:32Z"
+   "fetched": "2026-12-05T15:43:34Z"
   },
   {
    "source": "ecmwf",
@@ -3574,16 +3564,6 @@
    "url": "https://www.foreca.com/en/102207268/maroochydore/10-day-forecast",
    "days": [
     {
-     "date": "2026-12-05",
-     "tmax": 29,
-     "tmin": 23,
-     "rain_min": 0,
-     "rain_max": 0,
-     "rain_text": "0 mm",
-     "chance": null,
-     "text": "Clear"
-    },
-    {
      "date": "2026-12-06",
      "tmax": 29,
      "tmin": 21,
@@ -3597,59 +3577,59 @@
      "date": "2026-12-07",
      "tmax": 29,
      "tmin": 21,
-     "rain_min": 2.5,
-     "rain_max": 2.5,
-     "rain_text": "2.5 mm",
+     "rain_min": 1.1,
+     "rain_max": 1.1,
+     "rain_text": "1.1 mm",
      "chance": null,
-     "text": "Mostly clear"
+     "text": "Partly cloudy and light rain"
     },
     {
      "date": "2026-12-08",
      "tmax": 26,
      "tmin": 22,
-     "rain_min": 7.1,
-     "rain_max": 7.1,
-     "rain_text": "7.1 mm",
+     "rain_min": 8,
+     "rain_max": 8,
+     "rain_text": "8 mm",
      "chance": null,
      "text": "Overcast and showers"
     },
     {
      "date": "2026-12-09",
-     "tmax": 28,
+     "tmax": 29,
      "tmin": 22,
-     "rain_min": 1.5,
-     "rain_max": 1.5,
-     "rain_text": "1.5 mm",
+     "rain_min": 2,
+     "rain_max": 2,
+     "rain_text": "2 mm",
      "chance": null,
-     "text": "Partly cloudy"
+     "text": "Partly cloudy and light rain"
     },
     {
      "date": "2026-12-10",
      "tmax": 31,
      "tmin": 21,
-     "rain_min": 14,
-     "rain_max": 14,
-     "rain_text": "14 mm",
+     "rain_min": 3.1,
+     "rain_max": 3.1,
+     "rain_text": "3.1 mm",
      "chance": null,
      "text": "Partly cloudy, possible thunderstorms with rain"
     },
     {
      "date": "2026-12-11",
-     "tmax": 29,
-     "tmin": 22,
-     "rain_min": 4.5,
-     "rain_max": 4.5,
-     "rain_text": "4.5 mm",
+     "tmax": 30,
+     "tmin": 23,
+     "rain_min": 1.8,
+     "rain_max": 1.8,
+     "rain_text": "1.8 mm",
      "chance": null,
-     "text": "Cloudy, thunderstorms with rain"
+     "text": "Partly cloudy, possible thunderstorms with rain"
     },
     {
      "date": "2026-12-12",
      "tmax": 30,
      "tmin": 23,
-     "rain_min": 1.5,
-     "rain_max": 1.5,
-     "rain_text": "1.5 mm",
+     "rain_min": 0.8,
+     "rain_max": 0.8,
+     "rain_text": "0.8 mm",
      "chance": null,
      "text": "Partly cloudy, possible thunderstorms with rain"
     },
@@ -3657,9 +3637,9 @@
      "date": "2026-12-13",
      "tmax": 30,
      "tmin": 23,
-     "rain_min": 0.5,
-     "rain_max": 0.5,
-     "rain_text": "0.5 mm",
+     "rain_min": 0.4,
+     "rain_max": 0.4,
+     "rain_text": "0.4 mm",
      "chance": null,
      "text": "Mostly clear"
     },
@@ -3667,28 +3647,35 @@
      "date": "2026-12-14",
      "tmax": 30,
      "tmin": 23,
-     "rain_min": 0.7,
-     "rain_max": 0.7,
-     "rain_text": "0.7 mm",
+     "rain_min": 0.3,
+     "rain_max": 0.3,
+     "rain_text": "0.3 mm",
+     "chance": null,
+     "text": "Partly cloudy"
+    },
+    {
+     "date": "2026-12-15",
+     "tmax": 29,
+     "tmin": 23,
+     "rain_min": 0.4,
+     "rain_max": 0.4,
+     "rain_text": "0.4 mm",
      "chance": null,
      "text": "Partly cloudy"
     }
    ],
    "hourly": {
-    "start": "2026-12-05T22",
+    "start": "2026-12-06T01",
     "temp": [
-     23,
-     23,
-     23,
      23,
      22,
      22,
      21,
      22,
-     23,
+     24,
      26,
      27,
-     29,
+     28,
      29,
      29,
      29,
@@ -3698,16 +3685,37 @@
      27,
      26,
      25,
+     25,
      24,
      24,
      24,
      24,
+     24,
+     23,
+     23,
+     22,
+     21,
+     22,
+     23,
+     25,
+     26,
+     28,
+     28,
+     28,
+     29,
+     29,
+     28,
+     27,
+     27,
+     26,
+     25,
+     24,
+     24,
+     24,
+     23,
      23
     ],
     "chance": [
-     5,
-     5,
-     5,
      5,
      5,
      5,
@@ -3730,7 +3738,31 @@
      2,
      2,
      1,
-     7
+     7,
+     12,
+     17,
+     20,
+     23,
+     27,
+     26,
+     26,
+     26,
+     23,
+     20,
+     17,
+     14,
+     10,
+     7,
+     8,
+     8,
+     9,
+     8,
+     6,
+     5,
+     9,
+     12,
+     15,
+     38
     ],
     "mm": [
      0,
@@ -3740,25 +3772,46 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
      0.01,
-     0.01
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.02,
+     0.05,
+     0.08,
+     0.07,
+     0.09,
+     0.1,
+     0.07,
+     0.03,
+     0.06,
+     0.07,
+     0.07,
+     0.01,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
     ],
     "text": [
      "Clear",
@@ -3768,12 +3821,8 @@
      "Clear",
      "Clear",
      "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
      "Mostly clear",
-     "Clear",
-     "Clear",
+     "Mostly clear",
      "Clear",
      "Clear",
      "Clear",
@@ -3786,25 +3835,50 @@
      "Clear",
      "Mostly clear",
      "Mostly clear",
-     "Mostly clear"
+     "Mostly clear",
+     "Mostly clear",
+     "Partly cloudy and light rain",
+     "Partly cloudy and light rain",
+     "Partly cloudy and light rain",
+     "Partly cloudy and light rain",
+     "Cloudy and light rain",
+     "Partly cloudy and light rain",
+     "Mostly clear",
+     "Partly cloudy and light rain",
+     "Partly cloudy and light rain",
+     "Cloudy and light rain",
+     "Cloudy",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Partly cloudy",
+     "Clear",
+     "Clear"
     ]
    },
-   "fetched": "2026-12-05T12:40:35Z"
+   "fetched": "2026-12-05T15:44:59Z"
   }
  ],
  "observations": {
   "source": "bom_obs",
   "station": "Sunshine Coast Airport",
   "distance_km": 6.3,
-  "time": "2026-12-05T22:30:00+10:00",
-  "temp": 22.7,
-  "feels_like": 25.1,
-  "humidity": 89,
+  "time": "2026-12-06T01:30:00+10:00",
+  "temp": 22.3,
+  "feels_like": 24.7,
+  "humidity": 91,
   "wind_dir": "NNW",
   "wind_kmh": 9,
-  "gust_kmh": 11,
+  "gust_kmh": 9,
   "rain_since_9am": 0,
-  "fetched": "2026-12-05T12:39:49Z"
+  "fetched": "2026-12-05T15:42:56Z"
  },
  "marine": {
   "source": "willyweather, windy, seabreeze, windfinder",
@@ -3814,28 +3888,6 @@
     "kind": "river",
     "spot": "Picnic Point",
     "tides": {
-     "2026-12-05": [
-      {
-       "type": "low",
-       "time": "12:53 am",
-       "height_m": 0.34
-      },
-      {
-       "type": "high",
-       "time": "6:46 am",
-       "height_m": 1.64
-      },
-      {
-       "type": "low",
-       "time": "1:43 pm",
-       "height_m": 0.62
-      },
-      {
-       "type": "high",
-       "time": "6:23 pm",
-       "height_m": 1.36
-      }
-     ],
      "2026-12-06": [
       {
        "type": "low",
@@ -3967,14 +4019,31 @@
        "time": "10:23 pm",
        "height_m": 1.24
       }
+     ],
+     "2026-12-12": [
+      {
+       "type": "low",
+       "time": "4:57 am",
+       "height_m": 0.33
+      },
+      {
+       "type": "high",
+       "time": "11:03 am",
+       "height_m": 1.8
+      },
+      {
+       "type": "low",
+       "time": "6:28 pm",
+       "height_m": 0.54
+      },
+      {
+       "type": "high",
+       "time": "11:02 pm",
+       "height_m": 1.22
+      }
      ]
     },
     "windy": {
-     "2026-12-05": {
-      "wind_max": 21,
-      "gust_max": 33,
-      "wind_dir": "NNE"
-     },
      "2026-12-06": {
       "wind_max": 21,
       "gust_max": 32,
@@ -3994,14 +4063,14 @@
       "wind_max": 23,
       "gust_max": 32,
       "wind_dir": "NNE"
+     },
+     "2026-12-10": {
+      "wind_max": 18,
+      "gust_max": 36,
+      "wind_dir": "NNW"
      }
     },
     "seabreeze": {
-     "2026-12-05": {
-      "wind_max": 26,
-      "wind_dir": "NE",
-      "wave_m": 1.2
-     },
      "2026-12-06": {
       "wind_max": 22,
       "wind_dir": "NE",
@@ -4031,20 +4100,25 @@
       "wind_max": 22,
       "wind_dir": "NNE",
       "wave_m": 0.8
+     },
+     "2026-12-12": {
+      "wind_max": 22,
+      "wind_dir": "ENE",
+      "wave_m": 0.9
      }
     },
     "seabreeze_place": "Maroochydore",
     "windfinder": {
-     "2026-12-05": {
-      "wind_max": 22,
-      "gust_max": 29,
-      "wind_dir": "NNE",
-      "wave_m": 1.3
-     },
      "2026-12-06": {
       "wind_max": 18,
       "gust_max": 22,
       "wind_dir": "NE",
+      "wave_m": 1.1
+     },
+     "2026-12-07": {
+      "wind_max": 22,
+      "gust_max": 25,
+      "wind_dir": "NNE",
       "wave_m": 1.2
      }
     },
@@ -4055,28 +4129,6 @@
     "kind": "ocean",
     "spot": "Maroochydore Beach",
     "tides": {
-     "2026-12-05": [
-      {
-       "type": "high",
-       "time": "5:44 am",
-       "height_m": 1.64
-      },
-      {
-       "type": "low",
-       "time": "11:51 am",
-       "height_m": 0.62
-      },
-      {
-       "type": "high",
-       "time": "5:21 pm",
-       "height_m": 1.36
-      },
-      {
-       "type": "low",
-       "time": "11:40 pm",
-       "height_m": 0.3
-      }
-     ],
      "2026-12-06": [
       {
        "type": "high",
@@ -4203,16 +4255,33 @@
        "time": "9:21 pm",
        "height_m": 1.24
       }
+     ],
+     "2026-12-12": [
+      {
+       "type": "low",
+       "time": "3:05 am",
+       "height_m": 0.33
+      },
+      {
+       "type": "high",
+       "time": "10:01 am",
+       "height_m": 1.8
+      },
+      {
+       "type": "low",
+       "time": "4:36 pm",
+       "height_m": 0.54
+      },
+      {
+       "type": "high",
+       "time": "10:00 pm",
+       "height_m": 1.22
+      }
      ]
     },
     "swell": {
-     "2026-12-05": {
-      "max_m": 1.1,
-      "dir": "E",
-      "period_s": 8
-     },
      "2026-12-06": {
-      "max_m": 1.1,
+      "max_m": 1,
       "dir": "E",
       "period_s": 8
      },
@@ -4222,37 +4291,37 @@
       "period_s": 7
      },
      "2026-12-08": {
-      "max_m": 2.7,
+      "max_m": 2.8,
       "dir": "SSE",
       "period_s": 8
      },
      "2026-12-09": {
       "max_m": 2.6,
       "dir": "SSE",
-      "period_s": 8
+      "period_s": 9
      },
      "2026-12-10": {
-      "max_m": 1.7,
-      "dir": "SE",
-      "period_s": 8
+      "max_m": 1.8,
+      "dir": "NNE",
+      "period_s": 5
      },
      "2026-12-11": {
       "max_m": 1.6,
       "dir": "NNE",
-      "period_s": 6
+      "period_s": 5
      },
      "2026-12-12": {
-      "max_m": 1.3,
+      "max_m": 1.1,
       "dir": "SSE",
       "period_s": 10
+     },
+     "2026-12-13": {
+      "max_m": 1,
+      "dir": "SSE",
+      "period_s": 12
      }
     },
     "windy": {
-     "2026-12-05": {
-      "wind_max": 21,
-      "gust_max": 32,
-      "wind_dir": "NNE"
-     },
      "2026-12-06": {
       "wind_max": 21,
       "gust_max": 30,
@@ -4265,21 +4334,21 @@
      },
      "2026-12-08": {
       "wind_max": 28,
-      "gust_max": 34,
+      "gust_max": 35,
       "wind_dir": "SSE"
      },
      "2026-12-09": {
       "wind_max": 23,
       "gust_max": 33,
       "wind_dir": "NNE"
+     },
+     "2026-12-10": {
+      "wind_max": 18,
+      "gust_max": 35,
+      "wind_dir": "NNW"
      }
     },
     "seabreeze": {
-     "2026-12-05": {
-      "wind_max": 26,
-      "wind_dir": "NE",
-      "wave_m": 1.2
-     },
      "2026-12-06": {
       "wind_max": 22,
       "wind_dir": "NE",
@@ -4309,27 +4378,35 @@
       "wind_max": 22,
       "wind_dir": "NNE",
       "wave_m": 0.8
+     },
+     "2026-12-12": {
+      "wind_max": 22,
+      "wind_dir": "ENE",
+      "wave_m": 0.9
      }
     },
     "seabreeze_place": "Maroochydore",
     "windfinder": {
-     "2026-12-05": {
-      "wind_max": 22,
-      "gust_max": 29,
-      "wind_dir": "NE",
-      "wave_m": 1.3
-     },
      "2026-12-06": {
       "wind_max": 18,
       "gust_max": 22,
       "wind_dir": "NE",
       "wave_m": 1.1
+     },
+     "2026-12-07": {
+      "wind_max": 22,
+      "gust_max": 25,
+      "wind_dir": "NE",
+      "wave_m": 1.2
      }
     },
     "windfinder_place": "Mooloolaba (Tide)"
    }
   ],
-  "fetched": "2026-12-05T12:40:10Z"
+  "fetched": "2026-12-05T15:43:14Z"
  },
- "errors": {}
+ "errors": {
+  "ecmwf": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-26.656&longitude=153.089&models=ecmwf_ifs&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_direc",
+  "icon": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-26.656&longitude=153.089&models=icon_seamless&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_d"
+ }
 }
