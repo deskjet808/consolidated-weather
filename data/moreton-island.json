@@ -1,6 +1,6 @@
 {
  "id": "moreton-island",
- "generated": "2026-12-07T21:43:12Z",
+ "generated": "2026-12-07T21:52:58Z",
  "sources": [
   {
    "source": "bom",
@@ -88,7 +88,7 @@
      "text": null
     }
    ],
-   "fetched": "2026-12-07T21:41:48Z"
+   "fetched": "2026-12-07T21:52:33Z"
   },
   {
    "source": "willyweather",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-07T21:41:50Z"
+   "fetched": "2026-12-07T21:52:35Z"
   },
   {
    "source": "weatherzone",
@@ -933,48 +933,48 @@
     "temp": [
      22.2,
      22.9,
-     23.6,
+     23.5,
      23.9,
      24.4,
      23.9,
-     23.8,
      23.7,
-     23,
-     22.8,
-     22.4,
-     22.3,
+     23.6,
+     22.9,
+     22.5,
+     22.2,
      22.1,
      22.1,
+     22,
      22.2,
      22.2,
-     22.3,
      22.2,
      22.2,
      22.2,
+     22.1,
      22.1,
      22.2,
      23.1,
-     24.4,
-     25,
+     24.3,
+     24.9,
      25.4,
-     26.1,
-     26.4,
+     26,
+     26.3,
      27,
      26.8,
-     26.7,
+     26.6,
      26.2,
      25.5,
      25.2,
-     24.6,
-     24.4,
-     24.3,
+     24.5,
+     23.9,
      24.2,
-     24,
+     24.1,
      23.7,
-     23.4,
-     23.1,
+     23.6,
+     23.2,
+     23,
      22.9,
-     22.9,
+     22.7,
      22.8,
      22.7,
      23.3,
@@ -987,12 +987,12 @@
      27.4,
      27.2,
      26.8,
-     26,
-     25.5,
-     25,
-     24.8,
+     26.1,
+     25.6,
+     25.1,
+     24.9,
      24.7,
-     24.5,
+     24.6,
      24.4,
      24.3,
      24.1,
@@ -1007,48 +1007,48 @@
     "chance": [
      61,
      90,
-     36,
+     38,
      26,
      71,
      51,
-     63,
-     13,
-     34,
-     28,
-     16,
-     45,
-     43,
-     33,
-     44,
+     62,
+     25,
+     39,
+     32,
      23,
-     22,
+     43,
+     37,
+     25,
+     34,
+     23,
+     25,
      32,
      33,
      34,
      21,
-     67,
-     76,
+     56,
      61,
-     42,
-     11,
-     5,
+     55,
+     52,
+     17,
+     12,
      5,
      6,
      5,
-     6,
+     19,
      14,
-     40,
+     22,
      20,
-     44,
-     33,
-     34,
-     48,
+     38,
+     45,
+     43,
+     22,
      6,
      5,
-     25,
-     11,
+     6,
      5,
      5,
+     7,
      5,
      5,
      5,
@@ -1057,16 +1057,16 @@
      5,
      5,
      5,
-     15,
-     16,
+     6,
+     9,
      18,
      19,
-     10,
-     23,
-     25,
-     24,
+     17,
+     19,
+     18,
+     13,
      39,
-     14,
+     10,
      12,
      5,
      7,
@@ -1085,13 +1085,11 @@
      0,
      0.4,
      0.3,
-     0.1,
-     0,
-     0,
-     0,
-     0,
+     0.2,
      0.1,
      0.1,
+     0,
+     0,
      0.1,
      0.1,
      0,
@@ -1101,7 +1099,8 @@
      0.1,
      0,
      0.2,
-     0.3,
+     0.2,
+     0.1,
      0.1,
      0,
      0,
@@ -1111,11 +1110,10 @@
      0,
      0,
      0,
-     0,
      0.1,
-     0.7,
-     0.4,
-     0.3,
+     1.2,
+     3.4,
+     0.6,
      0.4,
      0,
      0,
@@ -1131,13 +1129,12 @@
      0,
      0,
      0,
-     0,
-     0,
+     0.1,
+     0.1,
      0.1,
      0.2,
      0.2,
-     0.2,
-     0.2,
+     0.3,
      0.1,
      0.4,
      0,
@@ -1167,7 +1164,7 @@
      "Slight chance shower",
      "Slight chance shower",
      "Mostly cloudy",
-     "Slight chance shower",
+     "Mostly cloudy",
      "Mostly clear",
      "Mostly cloudy",
      "Mostly clear",
@@ -1177,23 +1174,27 @@
      "Chance shower",
      "Shower",
      "Chance shower",
+     "Chance shower",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly cloudy",
+     "Slight chance storm",
+     "Mostly cloudy",
+     "Mostly cloudy",
+     "Slight chance storm",
      "Slight chance shower",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
+     "Slight chance shower",
+     "Mostly cloudy",
+     "Mostly cloudy",
+     "Mostly clear. Windy",
+     "Mostly clear. Windy",
+     "Mostly clear. Windy",
      "Mostly clear",
      "Mostly clear",
      "Mostly cloudy",
-     "Slight chance storm",
-     "Mostly cloudy",
-     "Slight chance storm. Windy",
-     "Mostly cloudy. Windy",
-     "Mostly cloudy. Windy",
-     "Slight chance storm. Windy",
-     "Mostly cloudy. Windy",
-     "Mostly clear. Windy",
-     "Mostly clear. Windy",
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
@@ -1214,6 +1215,7 @@
      "Mostly clear",
      "Mostly cloudy",
      "Slight chance storm",
+     "Mostly cloudy",
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
@@ -1222,12 +1224,11 @@
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
+     "Mostly cloudy",
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-07T21:42:01Z"
+   "fetched": "2026-12-07T21:52:48Z"
   },
   {
    "source": "windy",
@@ -1244,7 +1245,7 @@
      "chance": null,
      "text": null,
      "wind_max": 43,
-     "gust_max": 58,
+     "gust_max": 59,
      "wind_dir": "S"
     },
     {
@@ -1257,7 +1258,7 @@
      "chance": null,
      "text": null,
      "wind_max": 33,
-     "gust_max": 45,
+     "gust_max": 46,
      "wind_dir": "NNW"
     },
     {
@@ -1270,7 +1271,7 @@
      "chance": null,
      "text": null,
      "wind_max": 33,
-     "gust_max": 46,
+     "gust_max": 48,
      "wind_dir": "NNW"
     },
     {
@@ -1792,7 +1793,7 @@
      null
     ]
    },
-   "fetched": "2026-12-07T21:42:07Z"
+   "fetched": "2026-12-07T21:52:54Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2684,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-07T21:43:08Z"
+   "fetched": "2026-12-07T21:52:54Z"
   },
   {
    "source": "icon",
@@ -3509,7 +3510,7 @@
      "Mostly sunny"
     ]
    },
-   "fetched": "2026-12-07T21:43:08Z"
+   "fetched": "2026-12-07T21:52:54Z"
   },
   {
    "source": "foreca",
@@ -3792,22 +3793,22 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-07T21:43:12Z"
+   "fetched": "2026-12-07T21:52:58Z"
   }
  ],
  "observations": {
   "source": "bom_obs",
   "station": "Cape Moreton",
   "distance_km": 11.6,
-  "time": "2026-12-08T07:30:00+10:00",
+  "time": "2026-12-08T07:40:00+10:00",
   "temp": 21.8,
-  "feels_like": 16.9,
+  "feels_like": 17.1,
   "humidity": 87,
   "wind_dir": "SSE",
-  "wind_kmh": 44,
-  "gust_kmh": 61,
+  "wind_kmh": 43,
+  "gust_kmh": 59,
   "rain_since_9am": 1.4,
-  "fetched": "2026-12-07T21:41:29Z"
+  "fetched": "2026-12-07T21:52:13Z"
  },
  "marine": {
   "source": "willyweather, windy, seabreeze, windfinder",
@@ -3974,17 +3975,17 @@
       "wind_dir": "SSE"
      },
      "2026-12-09": {
-      "wind_max": 26,
-      "gust_max": 44,
+      "wind_max": 25,
+      "gust_max": 43,
       "wind_dir": "NNW"
      },
      "2026-12-10": {
-      "wind_max": 29,
-      "gust_max": 41,
+      "wind_max": 27,
+      "gust_max": 40,
       "wind_dir": "NNW"
      },
      "2026-12-11": {
-      "wind_max": 15,
+      "wind_max": 14,
       "gust_max": 23,
       "wind_dir": "N"
      },
@@ -3998,7 +3999,7 @@
      "2026-12-08": {
       "wind_max": 44,
       "wind_dir": "SE",
-      "wave_m": 2.4
+      "wave_m": 2.6
      },
      "2026-12-09": {
       "wind_max": 31,
@@ -4253,21 +4254,21 @@
     "windy": {
      "2026-12-08": {
       "wind_max": 43,
-      "gust_max": 55,
+      "gust_max": 54,
       "wind_dir": "S"
      },
      "2026-12-09": {
-      "wind_max": 30,
+      "wind_max": 29,
       "gust_max": 42,
       "wind_dir": "NNW"
      },
      "2026-12-10": {
-      "wind_max": 33,
-      "gust_max": 46,
+      "wind_max": 30,
+      "gust_max": 45,
       "wind_dir": "NNW"
      },
      "2026-12-11": {
-      "wind_max": 22,
+      "wind_max": 21,
       "gust_max": 25,
       "wind_dir": "NNW"
      },
@@ -4281,7 +4282,7 @@
      "2026-12-08": {
       "wind_max": 44,
       "wind_dir": "SE",
-      "wave_m": 2.4
+      "wave_m": 2.6
      },
      "2026-12-09": {
       "wind_max": 31,
@@ -4332,7 +4333,7 @@
     "windfinder_place": "Tangalooma Point"
    }
   ],
-  "fetched": "2026-12-07T21:41:48Z"
+  "fetched": "2026-12-07T21:52:32Z"
  },
  "errors": {}
 }

@@ -1,6 +1,6 @@
 {
  "id": "west-end",
- "generated": "2026-12-07T21:49:37Z",
+ "generated": "2026-12-07T21:58:28Z",
  "sources": [
   {
    "source": "bom",
@@ -88,7 +88,7 @@
      "text": null
     }
    ],
-   "fetched": "2026-12-07T21:47:12Z"
+   "fetched": "2026-12-07T21:57:04Z"
   },
   {
    "source": "willyweather",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-07T21:47:14Z"
+   "fetched": "2026-12-07T21:57:07Z"
   },
   {
    "source": "weatherzone",
@@ -903,8 +903,8 @@
      "rain_min": 0,
      "rain_max": 1,
      "rain_text": "< 1mm",
-     "chance": 40,
-     "text": "Clearing shower"
+     "chance": 30,
+     "text": "Mostly sunny"
     },
     {
      "date": "2026-12-13",
@@ -1227,7 +1227,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-07T21:47:27Z"
+   "fetched": "2026-12-07T21:57:17Z"
   },
   {
    "source": "windy",
@@ -1245,7 +1245,7 @@
      "text": null,
      "wind_max": 14,
      "gust_max": 34,
-     "wind_dir": "SE"
+     "wind_dir": "SSE"
     },
     {
      "date": "2026-12-09",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-07T21:47:33Z"
+   "fetched": "2026-12-07T21:57:24Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-07T21:49:34Z"
+   "fetched": "2026-12-07T21:58:24Z"
   },
   {
    "source": "icon",
@@ -3509,7 +3509,7 @@
      "Mostly sunny"
     ]
    },
-   "fetched": "2026-12-07T21:49:34Z"
+   "fetched": "2026-12-07T21:58:24Z"
   },
   {
    "source": "foreca",
@@ -3792,22 +3792,22 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-07T21:49:37Z"
+   "fetched": "2026-12-07T21:58:28Z"
   }
  ],
  "observations": {
   "source": "bom_obs",
   "station": "Brisbane",
   "distance_km": 2.7,
-  "time": "2026-12-08T07:40:00+10:00",
-  "temp": 22.8,
-  "feels_like": 24.3,
-  "humidity": 73,
-  "wind_dir": "SSE",
-  "wind_kmh": 6,
-  "gust_kmh": 13,
+  "time": "2026-12-08T07:50:00+10:00",
+  "temp": 22.9,
+  "feels_like": 24.2,
+  "humidity": 72,
+  "wind_dir": "S",
+  "wind_kmh": 7,
+  "gust_kmh": 15,
   "rain_since_9am": 31,
-  "fetched": "2026-12-07T21:47:12Z"
+  "fetched": "2026-12-07T21:57:03Z"
  },
  "errors": {}
 }
