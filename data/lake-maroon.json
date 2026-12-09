@@ -1,6 +1,6 @@
 {
  "id": "lake-maroon",
- "generated": "2026-12-09T19:02:26Z",
+ "generated": "2026-12-09T22:15:52Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-09T19:00:02Z"
+   "fetched": "2026-12-09T22:15:28Z"
   },
   {
    "source": "weatherzone",
@@ -883,7 +883,7 @@
      "rain_min": 0,
      "rain_max": 1,
      "rain_text": "< 1mm",
-     "chance": 20,
+     "chance": 10,
      "text": "Sunny"
     },
     {
@@ -894,7 +894,7 @@
      "rain_max": 1,
      "rain_text": "< 1mm",
      "chance": 30,
-     "text": "Mostly sunny"
+     "text": "Fog then sunny"
     },
     {
      "date": "2026-12-14",
@@ -903,8 +903,8 @@
      "rain_min": 0,
      "rain_max": 1,
      "rain_text": "< 1mm",
-     "chance": 50,
-     "text": "Fog then sunny"
+     "chance": 30,
+     "text": "Mostly sunny"
     },
     {
      "date": "2026-12-15",
@@ -929,12 +929,8 @@
    ],
    "point": "Beaudesert",
    "hourly": {
-    "start": "2026-12-10T05",
+    "start": "2026-12-10T09",
     "temp": [
-     19.1,
-     20.7,
-     22.8,
-     25.4,
      28,
      30,
      31.4,
@@ -1002,13 +998,13 @@
      21.4,
      21.1,
      21.1,
-     21
+     21,
+     21.2,
+     22,
+     23.4,
+     25.2
     ],
     "chance": [
-     5,
-     5,
-     5,
-     5,
      5,
      5,
      38,
@@ -1076,13 +1072,13 @@
      5,
      5,
      5,
+     5,
+     5,
+     5,
+     5,
      5
     ],
     "mm": [
-     0,
-     0,
-     0,
-     0,
      0,
      0,
      0,
@@ -1150,13 +1146,13 @@
      0,
      0,
      0,
+     0,
+     0,
+     0,
+     0,
      0
     ],
     "text": [
-     "Fog",
-     "Mostly cloudy",
-     "Mostly clear",
-     "Mostly clear",
      "Mostly clear",
      "Mostly clear",
      "Slight chance shower",
@@ -1224,10 +1220,14 @@
      "Fog",
      "Fog",
      "Fog",
-     "Fog"
+     "Fog",
+     "Fog",
+     "Mostly cloudy",
+     "Mostly cloudy",
+     "Mostly cloudy"
     ]
    },
-   "fetched": "2026-12-09T19:00:15Z"
+   "fetched": "2026-12-09T22:15:41Z"
   },
   {
    "source": "windy",
@@ -1243,9 +1243,9 @@
      "rain_text": "0.9 mm",
      "chance": null,
      "text": null,
-     "wind_max": 13,
-     "gust_max": 30,
-     "wind_dir": "NNE"
+     "wind_max": 10,
+     "gust_max": 28,
+     "wind_dir": "N"
     },
     {
      "date": "2026-12-11",
@@ -1256,8 +1256,8 @@
      "rain_text": "0.4 mm",
      "chance": null,
      "text": null,
-     "wind_max": 12,
-     "gust_max": 23,
+     "wind_max": 11,
+     "gust_max": 22,
      "wind_dir": "NNW"
     },
     {
@@ -1269,8 +1269,8 @@
      "rain_text": "0 mm",
      "chance": null,
      "text": null,
-     "wind_max": 13,
-     "gust_max": 31,
+     "wind_max": 12,
+     "gust_max": 30,
      "wind_dir": "N"
     },
     {
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-09T19:00:22Z"
+   "fetched": "2026-12-09T22:15:48Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Light drizzle"
     ]
    },
-   "fetched": "2026-12-09T19:00:22Z"
+   "fetched": "2026-12-09T22:15:48Z"
   },
   {
    "source": "icon",
@@ -3496,7 +3496,7 @@
      null
     ]
    },
-   "fetched": "2026-12-09T19:02:22Z"
+   "fetched": "2026-12-09T22:15:48Z"
   },
   {
    "source": "foreca",
@@ -3505,28 +3505,18 @@
    "days": [
     {
      "date": "2026-12-10",
-     "tmax": 33,
-     "tmin": 18,
+     "tmax": 32,
+     "tmin": 22,
      "rain_min": 0.6,
      "rain_max": 0.6,
      "rain_text": "0.6 mm",
      "chance": null,
-     "text": "Partly cloudy, possible thunderstorms with rain"
+     "text": "Cloudy and showers"
     },
     {
      "date": "2026-12-11",
      "tmax": 31,
-     "tmin": 20,
-     "rain_min": 0.6,
-     "rain_max": 0.6,
-     "rain_text": "0.6 mm",
-     "chance": null,
-     "text": "Partly cloudy, possible thunderstorms with rain"
-    },
-    {
-     "date": "2026-12-12",
-     "tmax": 34,
-     "tmin": 20,
+     "tmin": 21,
      "rain_min": 0.2,
      "rain_max": 0.2,
      "rain_text": "0.2 mm",
@@ -3534,9 +3524,19 @@
      "text": "Partly cloudy and light rain"
     },
     {
+     "date": "2026-12-12",
+     "tmax": 34,
+     "tmin": 20,
+     "rain_min": 0.1,
+     "rain_max": 0.1,
+     "rain_text": "0.1 mm",
+     "chance": null,
+     "text": "Partly cloudy and light rain"
+    },
+    {
      "date": "2026-12-13",
-     "tmax": 32,
-     "tmin": 21,
+     "tmax": 33,
+     "tmin": 22,
      "rain_min": 0.4,
      "rain_max": 0.4,
      "rain_text": "0.4 mm",
@@ -3545,8 +3545,8 @@
     },
     {
      "date": "2026-12-14",
-     "tmax": 31,
-     "tmin": 21,
+     "tmax": 33,
+     "tmin": 22,
      "rain_min": 0.4,
      "rain_max": 0.4,
      "rain_text": "0.4 mm",
@@ -3556,183 +3556,174 @@
     {
      "date": "2026-12-15",
      "tmax": 33,
-     "tmin": 21,
-     "rain_min": 0.5,
-     "rain_max": 0.5,
-     "rain_text": "0.5 mm",
+     "tmin": 22,
+     "rain_min": 0.7,
+     "rain_max": 0.7,
+     "rain_text": "0.7 mm",
      "chance": null,
      "text": "Partly cloudy"
     },
     {
      "date": "2026-12-16",
      "tmax": 31,
-     "tmin": 22,
-     "rain_min": 10.7,
-     "rain_max": 10.7,
-     "rain_text": "10.7 mm",
+     "tmin": 21,
+     "rain_min": 8.3,
+     "rain_max": 8.3,
+     "rain_text": "8.3 mm",
      "chance": null,
-     "text": "Cloudy, thunderstorms with rain"
+     "text": "Cloudy and showers"
     },
     {
      "date": "2026-12-17",
-     "tmax": 29,
+     "tmax": 30,
      "tmin": 21,
-     "rain_min": 6.1,
-     "rain_max": 6.1,
-     "rain_text": "6.1 mm",
+     "rain_min": 2.5,
+     "rain_max": 2.5,
+     "rain_text": "2.5 mm",
      "chance": null,
      "text": "Cloudy, thunderstorms with rain"
     },
     {
      "date": "2026-12-18",
-     "tmax": 28,
+     "tmax": 29,
      "tmin": 20,
-     "rain_min": 6.9,
-     "rain_max": 6.9,
-     "rain_text": "6.9 mm",
+     "rain_min": 6.4,
+     "rain_max": 6.4,
+     "rain_text": "6.4 mm",
      "chance": null,
-     "text": "Overcast, thunderstorms with rain"
+     "text": "Overcast and showers"
     },
     {
      "date": "2026-12-19",
-     "tmax": 26,
-     "tmin": 19,
-     "rain_min": 7.4,
-     "rain_max": 7.4,
-     "rain_text": "7.4 mm",
+     "tmax": 27,
+     "tmin": 20,
+     "rain_min": 9.7,
+     "rain_max": 9.7,
+     "rain_text": "9.7 mm",
      "chance": null,
      "text": "Cloudy and showers"
     }
    ],
    "hourly": {
-    "start": "2026-12-10T05",
+    "start": "2026-12-10T08",
     "temp": [
-     18,
-     20,
-     22,
-     24,
      26,
-     29,
-     30,
-     32,
-     32,
-     33,
-     33,
-     33,
-     31,
+     26,
      28,
+     30,
+     31,
+     32,
+     32,
+     32,
+     32,
+     30,
+     28,
+     26,
      25,
-     24,
-     24,
-     22,
-     22,
-     22,
+     23,
+     23,
      22,
      22,
      22,
      21,
-     20,
+     21,
+     21,
+     21,
      22,
-     24,
+     23,
      26,
      28,
      29,
+     30,
+     31,
+     31,
      31,
      31,
      30,
-     29,
-     29,
-     29,
-     29,
-     27,
-     25,
+     30,
+     28,
+     26,
      24,
      23,
-     22,
+     23,
      22
     ],
     "chance": [
      5,
      5,
      5,
-     5,
-     5,
-     5,
-     7,
-     10,
-     12,
-     18,
-     24,
-     31,
-     26,
-     21,
-     17,
-     13,
-     9,
-     5,
-     7,
-     9,
-     11,
      14,
-     18,
-     21,
-     17,
-     12,
-     8,
-     8,
-     9,
-     9,
-     21,
-     33,
+     24,
+     34,
      45,
-     55,
-     65,
-     75,
-     62,
+     57,
+     69,
+     58,
      48,
-     35,
+     37,
+     33,
+     28,
+     23,
+     17,
+     10,
+     4,
+     4,
+     5,
+     5,
+     5,
+     4,
+     4,
+     7,
+     11,
+     15,
+     23,
+     31,
+     39,
+     49,
+     59,
+     69,
+     58,
+     48,
+     38,
      32,
-     30,
-     27,
-     20
+     26,
+     20,
+     17
     ],
     "mm": [
      0,
      0,
      0,
      0,
-     0,
-     0,
-     0,
      0.01,
-     0.07,
-     0.36,
      0.16,
+     0.35,
      0.01,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.09,
-     0.27,
-     0.22,
+     0.04,
      0.01,
+     0,
+     0.02,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.01,
+     0.03,
+     0.02,
+     0.04,
+     0.07,
      0,
      0,
      0,
@@ -3742,20 +3733,16 @@
      0
     ],
     "text": [
-     "Fog",
-     "Fog",
-     "Mostly clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Partly cloudy",
-     "Partly cloudy and light rain",
-     "Cloudy, thunderstorms with rain",
-     "Partly cloudy and light rain",
-     "Partly cloudy",
      "Cloudy",
-     "Partly cloudy",
+     "Cloudy",
+     "Cloudy",
+     "Cloudy",
+     "Cloudy",
+     "Partly cloudy and light rain",
+     "Cloudy and showers",
+     "Cloudy",
+     "Cloudy",
+     "Cloudy",
      "Cloudy",
      "Cloudy",
      "Cloudy",
@@ -3770,16 +3757,17 @@
      "Cloudy",
      "Cloudy",
      "Partly cloudy",
-     "Mostly clear",
+     "Cloudy",
+     "Cloudy",
+     "Partly cloudy",
      "Clear",
      "Mostly clear",
      "Mostly clear",
+     "Mostly clear",
+     "Partly cloudy",
      "Partly cloudy and light rain",
-     "Partly cloudy, possible thunderstorms with rain",
-     "Partly cloudy and light rain",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
+     "Clear",
+     "Clear",
      "Clear",
      "Clear",
      "Clear",
@@ -3787,7 +3775,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-09T19:02:26Z"
+   "fetched": "2026-12-09T22:15:52Z"
   }
  ],
  "observations": {
@@ -3813,9 +3801,9 @@
     "spot": "Lake Maroon",
     "windy": {
      "2026-12-10": {
-      "wind_max": 11,
-      "gust_max": 25,
-      "wind_dir": "N"
+      "wind_max": 12,
+      "gust_max": 26,
+      "wind_dir": "NNE"
      },
      "2026-12-11": {
       "wind_max": 12,
@@ -3823,9 +3811,9 @@
       "wind_dir": "N"
      },
      "2026-12-12": {
-      "wind_max": 13,
+      "wind_max": 12,
       "gust_max": 32,
-      "wind_dir": "NE"
+      "wind_dir": "N"
      },
      "2026-12-13": {
       "wind_max": 14,
@@ -3834,13 +3822,13 @@
      },
      "2026-12-14": {
       "wind_max": 13,
-      "gust_max": 28,
+      "gust_max": 27,
       "wind_dir": "N"
      }
     }
    }
   ],
-  "fetched": "2026-12-09T18:59:58Z"
+  "fetched": "2026-12-09T22:15:25Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r6uxde/observations",
