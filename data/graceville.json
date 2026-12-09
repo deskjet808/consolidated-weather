@@ -1,6 +1,6 @@
 {
  "id": "graceville",
- "generated": "2026-12-09T04:41:50Z",
+ "generated": "2026-12-09T04:44:39Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-09T04:40:28Z"
+   "fetched": "2026-12-09T04:43:18Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-09T04:40:40Z"
+   "fetched": "2026-12-09T04:43:28Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-09T04:40:47Z"
+   "fetched": "2026-12-09T04:43:35Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Light drizzle"
     ]
    },
-   "fetched": "2026-12-09T04:41:47Z"
+   "fetched": "2026-12-09T04:44:35Z"
   },
   {
    "source": "icon",
@@ -3557,7 +3557,7 @@
      null
     ]
    },
-   "fetched": "2026-12-09T04:41:47Z"
+   "fetched": "2026-12-09T04:44:35Z"
   },
   {
    "source": "foreca",
@@ -3812,7 +3812,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-09T04:41:50Z"
+   "fetched": "2026-12-09T04:44:39Z"
   }
  ],
  "observations": {
