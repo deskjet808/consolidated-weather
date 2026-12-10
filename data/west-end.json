@@ -1,6 +1,6 @@
 {
  "id": "west-end",
- "generated": "2026-12-10T08:10:33Z",
+ "generated": "2026-12-10T08:17:23Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-10T08:09:10Z"
+   "fetched": "2026-12-10T08:15:01Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-10T08:09:22Z"
+   "fetched": "2026-12-10T08:15:13Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-10T08:09:29Z"
+   "fetched": "2026-12-10T08:15:19Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-10T08:10:29Z"
+   "fetched": "2026-12-10T08:17:20Z"
   },
   {
    "source": "icon",
@@ -3557,7 +3557,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-10T08:10:29Z"
+   "fetched": "2026-12-10T08:17:20Z"
   },
   {
    "source": "foreca",
@@ -3796,7 +3796,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-10T08:10:33Z"
+   "fetched": "2026-12-10T08:17:23Z"
   }
  ],
  "observations": {

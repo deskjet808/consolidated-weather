@@ -1,6 +1,6 @@
 {
  "id": "agnes-water",
- "generated": "2026-12-10T08:09:08Z",
+ "generated": "2026-12-10T08:14:59Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-10T08:08:45Z"
+   "fetched": "2026-12-10T08:14:35Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-10T08:08:57Z"
+   "fetched": "2026-12-10T08:14:48Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-10T08:09:04Z"
+   "fetched": "2026-12-10T08:14:55Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-10T08:09:04Z"
+   "fetched": "2026-12-10T08:14:55Z"
   },
   {
    "source": "icon",
@@ -3557,7 +3557,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-10T08:09:04Z"
+   "fetched": "2026-12-10T08:14:55Z"
   },
   {
    "source": "foreca",
@@ -3668,7 +3668,7 @@
    "hourly": {
     "start": "2026-12-10T18",
     "temp": [
-     25,
+     26,
      25,
      24,
      24,
@@ -3796,7 +3796,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-10T08:09:08Z"
+   "fetched": "2026-12-10T08:14:59Z"
   }
  ],
  "observations": {
@@ -4331,7 +4331,7 @@
     "windfinder_place": "Town of 1770 / Agnes Water"
    }
   ],
-  "fetched": "2026-12-10T08:08:42Z"
+  "fetched": "2026-12-10T08:14:33Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7sn28/observations",
