@@ -1,6 +1,6 @@
 {
  "id": "bribie-island-north",
- "generated": "2026-12-13T07:39:38Z",
+ "generated": "2026-12-13T10:41:48Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-13T07:39:17Z"
+   "fetched": "2026-12-13T10:39:25Z"
   },
   {
    "source": "weatherzone",
@@ -929,11 +929,8 @@
    ],
    "point": "Caloundra",
    "hourly": {
-    "start": "2026-12-13T18",
+    "start": "2026-12-13T21",
     "temp": [
-     27.6,
-     26.9,
-     26.2,
      25.7,
      25.2,
      24.8,
@@ -1002,7 +999,10 @@
      31,
      30.5,
      30,
-     29.4
+     29.4,
+     28.5,
+     27.6,
+     27
     ],
     "chance": [
      5,
@@ -1012,9 +1012,6 @@
      5,
      5,
      5,
-     5,
-     5,
-     5,
      13,
      13,
      5,
@@ -1076,6 +1073,9 @@
      5,
      5,
      5,
+     14,
+     14,
+     14,
      14
     ],
     "mm": [
@@ -1192,15 +1192,15 @@
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
@@ -1227,7 +1227,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-13T07:39:28Z"
+   "fetched": "2026-12-13T10:39:38Z"
   },
   {
    "source": "windy",
@@ -1249,21 +1249,21 @@
     },
     {
      "date": "2026-12-14",
-     "tmax": 31,
-     "tmin": 21.9,
+     "tmax": 31.7,
+     "tmin": 22.1,
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
      "chance": null,
      "text": null,
-     "wind_max": 21,
+     "wind_max": 20,
      "gust_max": 28,
      "wind_dir": "NNE"
     },
     {
      "date": "2026-12-15",
-     "tmax": 32.4,
-     "tmin": 21.7,
+     "tmax": 32,
+     "tmin": 21.6,
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
@@ -1275,29 +1275,29 @@
     },
     {
      "date": "2026-12-16",
-     "tmax": 34,
-     "tmin": 22.1,
+     "tmax": 34.1,
+     "tmin": 22,
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
      "chance": null,
      "text": null,
-     "wind_max": 17,
-     "gust_max": 26,
+     "wind_max": 18,
+     "gust_max": 27,
      "wind_dir": "NNE"
     },
     {
      "date": "2026-12-17",
-     "tmax": 30.6,
-     "tmin": 23.4,
+     "tmax": 30.3,
+     "tmin": 23.2,
      "rain_min": 0.1,
      "rain_max": 0.1,
      "rain_text": "0.1 mm",
      "chance": null,
      "text": null,
      "wind_max": 13,
-     "gust_max": 24,
-     "wind_dir": "ESE"
+     "gust_max": 25,
+     "wind_dir": "E"
     }
    ],
    "point": "mblue model",
@@ -1320,110 +1320,110 @@
      31.9,
      30.9,
      29.9,
-     28.4,
-     26.9,
+     28.6,
+     27.3,
+     26,
      25.4,
      24.9,
-     24.4,
-     23.9,
+     24.3,
+     23.8,
      23.4,
-     23,
-     22.5,
-     22.3,
+     22.9,
+     22.6,
+     22.4,
      22.1,
-     21.9,
-     23.6,
-     25.2,
-     26.9,
-     28,
-     29.2,
-     30.3,
-     30.5,
-     30.8,
+     23.7,
+     25.4,
+     27,
+     28.2,
+     29.5,
+     30.7,
      31,
-     30.3,
-     29.7,
-     29,
+     31.4,
+     31.7,
+     30.8,
+     30,
+     29.1,
      27.7,
-     26.3,
+     26.4,
      25,
      24.5,
      24,
      23.5,
-     23,
+     23.1,
      22.6,
-     22.1,
+     22.2,
      22,
      21.8,
-     21.7,
+     21.6,
      23.4,
-     25.1,
-     26.8,
-     28.1,
-     29.5,
-     30.8,
-     31.3,
-     31.9,
-     32.4,
-     31.5,
-     30.6,
-     29.7,
+     25.2,
+     27,
      28.2,
-     26.8,
+     29.5,
+     30.7,
+     31.1,
+     31.6,
+     32,
+     31.2,
+     30.4,
+     29.6,
+     28.2,
+     26.7,
      25.3,
      24.8,
      24.3,
      23.8,
      23.4,
-     22.9,
-     22.5,
+     23,
+     22.6,
      22.4,
      22.2,
-     22.1,
-     23.8,
-     25.6,
-     27.3,
+     22,
+     23.7,
+     25.5,
+     27.2,
      28.8,
      30.4,
-     31.9,
-     32.6,
-     33.3,
-     34,
-     33.1,
-     32.2,
-     31.3,
-     29.6,
-     27.9,
-     26.2,
-     25.6,
-     25,
-     24.4,
-     24.1,
-     23.9,
-     23.6,
-     23.5,
+     32,
+     32.7,
+     33.4,
+     34.1,
+     33,
+     32,
+     30.9,
+     29.3,
+     27.6,
+     26,
+     25.4,
+     24.9,
+     24.3,
+     24,
+     23.8,
      23.5,
      23.4,
-     24.8,
-     26.1,
-     27.5,
-     28.2,
-     28.8,
-     29.5,
-     29.9,
-     30.2,
-     30.6,
-     29.9,
-     29.1,
-     28.4,
+     23.3,
+     23.2,
+     24.6,
+     25.9,
      27.3,
-     26.3,
-     25.2,
-     24.8,
-     24.3,
-     23.9,
-     23.9,
-     23.9
+     27.9,
+     28.6,
+     29.2,
+     29.6,
+     29.9,
+     30.3,
+     29.6,
+     29,
+     28.3,
+     27.2,
+     26,
+     24.9,
+     24.4,
+     24,
+     23.5,
+     23.5,
+     23.5
     ],
     "chance": [
      null,
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-13T07:39:34Z"
+   "fetched": "2026-12-13T10:39:44Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Light drizzle"
     ]
    },
-   "fetched": "2026-12-13T07:39:34Z"
+   "fetched": "2026-12-13T10:41:45Z"
   },
   {
    "source": "icon",
@@ -3557,7 +3557,7 @@
      null
     ]
    },
-   "fetched": "2026-12-13T07:39:35Z"
+   "fetched": "2026-12-13T10:41:45Z"
   },
   {
    "source": "foreca",
@@ -3577,12 +3577,12 @@
     {
      "date": "2026-12-14",
      "tmax": 30,
-     "tmin": 22,
+     "tmin": 23,
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
      "chance": null,
-     "text": "Mostly clear"
+     "text": "Clear"
     },
     {
      "date": "2026-12-15",
@@ -3592,109 +3592,106 @@
      "rain_max": 0,
      "rain_text": "0 mm",
      "chance": null,
-     "text": "Mostly clear"
+     "text": "Clear"
     },
     {
      "date": "2026-12-16",
      "tmax": 31,
      "tmin": 23,
-     "rain_min": 0.2,
-     "rain_max": 0.2,
-     "rain_text": "0.2 mm",
+     "rain_min": 1.2,
+     "rain_max": 1.2,
+     "rain_text": "1.2 mm",
      "chance": null,
-     "text": "Partly cloudy, possible thunderstorms with rain"
+     "text": "Partly cloudy and showers"
     },
     {
      "date": "2026-12-17",
-     "tmax": 30,
-     "tmin": 24,
-     "rain_min": 0,
-     "rain_max": 0,
-     "rain_text": "0 mm",
+     "tmax": 31,
+     "tmin": 23,
+     "rain_min": 0.8,
+     "rain_max": 0.8,
+     "rain_text": "0.8 mm",
      "chance": null,
-     "text": "Partly cloudy"
+     "text": "Partly cloudy and showers"
     },
     {
      "date": "2026-12-18",
      "tmax": 28,
      "tmin": 23,
-     "rain_min": 4.1,
-     "rain_max": 4.1,
-     "rain_text": "4.1 mm",
+     "rain_min": 0.9,
+     "rain_max": 0.9,
+     "rain_text": "0.9 mm",
      "chance": null,
-     "text": "Cloudy and showers"
+     "text": "Cloudy"
     },
     {
      "date": "2026-12-19",
-     "tmax": 26,
-     "tmin": 22,
-     "rain_min": 19.6,
-     "rain_max": 19.6,
-     "rain_text": "19.6 mm",
+     "tmax": 27,
+     "tmin": 21,
+     "rain_min": 17.3,
+     "rain_max": 17.3,
+     "rain_text": "17.3 mm",
      "chance": null,
      "text": "Overcast and rain"
     },
     {
      "date": "2026-12-20",
-     "tmax": 25,
+     "tmax": 26,
      "tmin": 22,
-     "rain_min": 18.9,
-     "rain_max": 18.9,
-     "rain_text": "18.9 mm",
+     "rain_min": 10.8,
+     "rain_max": 10.8,
+     "rain_text": "10.8 mm",
      "chance": null,
-     "text": "Overcast and rain"
+     "text": "Cloudy and showers"
     },
     {
      "date": "2026-12-21",
      "tmax": 26,
      "tmin": 22,
-     "rain_min": 13.5,
-     "rain_max": 13.5,
-     "rain_text": "13.5 mm",
+     "rain_min": 2.8,
+     "rain_max": 2.8,
+     "rain_text": "2.8 mm",
      "chance": null,
-     "text": "Cloudy and showers"
+     "text": "Partly cloudy and showers"
     },
     {
      "date": "2026-12-22",
      "tmax": 27,
      "tmin": 22,
-     "rain_min": 5.2,
-     "rain_max": 5.2,
-     "rain_text": "5.2 mm",
+     "rain_min": 0.7,
+     "rain_max": 0.7,
+     "rain_text": "0.7 mm",
      "chance": null,
-     "text": "Partly cloudy and showers"
+     "text": "Partly cloudy and light rain"
     }
    ],
    "point": "Welsby",
    "hourly": {
-    "start": "2026-12-13T17",
+    "start": "2026-12-13T20",
     "temp": [
-     27,
-     26,
-     26,
-     26,
      25,
      25,
      25,
      25,
-     24,
+     25,
+     25,
      24,
      24,
      23,
-     22,
+     23,
      24,
      26,
      28,
      29,
      30,
-     29,
+     30,
      30,
      30,
      29,
      29,
      28,
      27,
-     26,
+     27,
      26,
      26,
      25,
@@ -3702,42 +3699,36 @@
      25
     ],
     "chance": [
-     6,
-     6,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
      5,
      5,
      5,
      5,
      4,
-     3,
-     2,
-     2,
-     2,
-     2,
-     3,
-     4,
-     5,
-     5,
-     4,
-     4,
      4,
      3,
-     3,
-     3,
-     3,
-     3,
-     4,
-     4,
-     5,
-     4,
-     3,
-     2,
      3
     ],
     "mm": [
-     0,
-     0,
-     0,
      0,
      0,
      0,
@@ -3770,38 +3761,35 @@
     "text": [
      "Cloudy",
      "Cloudy",
+     "Partly cloudy",
      "Cloudy",
+     "Partly cloudy",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Clear",
+     "Partly cloudy",
      "Cloudy",
-     "Cloudy",
-     "Partly cloudy",
      "Mostly clear",
-     "Clear",
-     "Mostly clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Partly cloudy",
-     "Mostly clear",
-     "Clear",
-     "Clear",
-     "Mostly clear",
-     "Clear",
-     "Clear",
-     "Mostly clear",
-     "Partly cloudy",
-     "Partly cloudy",
-     "Clear",
      "Mostly clear",
      "Clear"
     ]
    },
-   "fetched": "2026-12-13T07:39:38Z"
+   "fetched": "2026-12-13T10:41:48Z"
   }
  ],
  "observations": {
@@ -3978,12 +3966,12 @@
     },
     "windy": {
      "2026-12-13": {
-      "wind_max": 9,
+      "wind_max": 10,
       "gust_max": 28,
       "wind_dir": "NE"
      },
      "2026-12-14": {
-      "wind_max": 10,
+      "wind_max": 11,
       "gust_max": 29,
       "wind_dir": "NNE"
      },
@@ -4012,7 +4000,7 @@
      "2026-12-14": {
       "wind_max": 30,
       "wind_dir": "NNE",
-      "wave_m": 1.1
+      "wave_m": 1.0
      },
      "2026-12-15": {
       "wind_max": 30,
@@ -4022,7 +4010,7 @@
      "2026-12-16": {
       "wind_max": 28,
       "wind_dir": "NE",
-      "wave_m": 1.1
+      "wave_m": 1.2
      },
      "2026-12-17": {
       "wind_max": 20,
@@ -4037,7 +4025,7 @@
      "2026-12-19": {
       "wind_max": 28,
       "wind_dir": "ESE",
-      "wave_m": 1.6
+      "wave_m": 1.3
      }
     },
     "seabreeze_place": "Bribie Island North",
@@ -4050,7 +4038,7 @@
      },
      "2026-12-14": {
       "wind_max": 18,
-      "gust_max": 25,
+      "gust_max": 22,
       "wind_dir": "ENE",
       "wave_m": null
      }
@@ -4225,8 +4213,8 @@
      },
      "2026-12-15": {
       "max_m": 1.2,
-      "dir": "NE",
-      "period_s": 4
+      "dir": "SSE",
+      "period_s": 12
      },
      "2026-12-16": {
       "max_m": 1.3,
@@ -4239,19 +4227,19 @@
       "period_s": 7
      },
      "2026-12-18": {
-      "max_m": 1.1,
+      "max_m": 1,
       "dir": "ESE",
       "period_s": 7
      },
      "2026-12-19": {
-      "max_m": 1.3,
-      "dir": "SE",
-      "period_s": 5
+      "max_m": 1.2,
+      "dir": "SSE",
+      "period_s": 4
      },
      "2026-12-20": {
-      "max_m": 1.7,
+      "max_m": 2.2,
       "dir": "SE",
-      "period_s": 6
+      "period_s": 7
      }
     },
     "windy": {
@@ -4276,9 +4264,9 @@
       "wind_dir": "NE"
      },
      "2026-12-17": {
-      "wind_max": 20,
-      "gust_max": 32,
-      "wind_dir": "ESE"
+      "wind_max": 21,
+      "gust_max": 33,
+      "wind_dir": "E"
      }
     },
     "seabreeze": {
@@ -4290,7 +4278,7 @@
      "2026-12-14": {
       "wind_max": 30,
       "wind_dir": "NNE",
-      "wave_m": 1.1
+      "wave_m": 1.0
      },
      "2026-12-15": {
       "wind_max": 30,
@@ -4300,7 +4288,7 @@
      "2026-12-16": {
       "wind_max": 28,
       "wind_dir": "NE",
-      "wave_m": 1.1
+      "wave_m": 1.2
      },
      "2026-12-17": {
       "wind_max": 20,
@@ -4315,7 +4303,7 @@
      "2026-12-19": {
       "wind_max": 28,
       "wind_dir": "ESE",
-      "wave_m": 1.6
+      "wave_m": 1.3
      }
     },
     "seabreeze_place": "Bribie Island North",
@@ -4328,7 +4316,7 @@
      },
      "2026-12-14": {
       "wind_max": 22,
-      "gust_max": 29,
+      "gust_max": 25,
       "wind_dir": "NE",
       "wave_m": null
      }
@@ -4336,7 +4324,7 @@
     "windfinder_place": "Pelican Waters"
    }
   ],
-  "fetched": "2026-12-13T07:39:15Z"
+  "fetched": "2026-12-13T10:39:23Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7hzh6/observations",
