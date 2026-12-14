@@ -1,6 +1,6 @@
 {
  "id": "manly",
- "generated": "2026-12-14T23:16:42Z",
+ "generated": "2026-12-14T23:31:24Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-14T23:14:21Z"
+   "fetched": "2026-12-14T23:28:59Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-14T23:14:32Z"
+   "fetched": "2026-12-14T23:29:13Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-14T23:14:38Z"
+   "fetched": "2026-12-14T23:29:20Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-14T23:16:38Z"
+   "fetched": "2026-12-14T23:31:20Z"
   },
   {
    "source": "icon",
@@ -3496,7 +3496,7 @@
      null
     ]
    },
-   "fetched": "2026-12-14T23:16:39Z"
+   "fetched": "2026-12-14T23:31:20Z"
   },
   {
    "source": "foreca",
@@ -3771,7 +3771,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-14T23:16:42Z"
+   "fetched": "2026-12-14T23:31:24Z"
   }
  ],
  "observations": {
@@ -4028,7 +4028,7 @@
     "windfinder_place": "Manly Harbour"
    }
   ],
-  "fetched": "2026-12-14T23:14:19Z"
+  "fetched": "2026-12-14T23:28:57Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7hgvf/observations",

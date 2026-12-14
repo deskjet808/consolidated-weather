@@ -1,6 +1,6 @@
 {
  "id": "lake-atkinson",
- "generated": "2026-12-14T23:09:02Z",
+ "generated": "2026-12-14T23:19:26Z",
  "sources": [
   {
    "source": "bom",
@@ -103,7 +103,7 @@
      "rain_max": 1,
      "rain_text": "< 1 mm",
      "chance": 10,
-     "text": "Mostly sunny"
+     "text": "Sunny"
     },
     {
      "date": "2026-12-16",
@@ -850,7 +850,7 @@
      null
     ]
    },
-   "fetched": "2026-12-14T23:08:42Z"
+   "fetched": "2026-12-14T23:19:04Z"
   },
   {
    "source": "weatherzone",
@@ -1228,7 +1228,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-14T23:08:52Z"
+   "fetched": "2026-12-14T23:19:16Z"
   },
   {
    "source": "windy",
@@ -1793,7 +1793,7 @@
      null
     ]
    },
-   "fetched": "2026-12-14T23:08:58Z"
+   "fetched": "2026-12-14T23:19:22Z"
   },
   {
    "source": "ecmwf",
@@ -2684,7 +2684,7 @@
      "Mostly sunny"
     ]
    },
-   "fetched": "2026-12-14T23:08:58Z"
+   "fetched": "2026-12-14T23:19:23Z"
   },
   {
    "source": "icon",
@@ -3497,7 +3497,7 @@
      null
     ]
    },
-   "fetched": "2026-12-14T23:08:59Z"
+   "fetched": "2026-12-14T23:19:23Z"
   },
   {
    "source": "foreca",
@@ -3609,7 +3609,7 @@
    "hourly": {
     "start": "2026-12-15T09",
     "temp": [
-     29,
+     30,
      31,
      32,
      33,
@@ -3773,7 +3773,7 @@
      "Partly cloudy and light rain"
     ]
    },
-   "fetched": "2026-12-14T23:09:02Z"
+   "fetched": "2026-12-14T23:19:26Z"
   }
  ],
  "observations": {
@@ -3841,7 +3841,7 @@
     "windfinder_place": "Gatton"
    }
   ],
-  "fetched": "2026-12-14T23:08:39Z"
+  "fetched": "2026-12-14T23:19:01Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7hkh9/observations",

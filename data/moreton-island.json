@@ -1,6 +1,6 @@
 {
  "id": "moreton-island",
- "generated": "2026-12-14T23:18:24Z",
+ "generated": "2026-12-14T23:34:08Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-14T23:17:03Z"
+   "fetched": "2026-12-14T23:31:45Z"
   },
   {
    "source": "weatherzone",
@@ -934,7 +934,7 @@
      27.3,
      27.5,
      28,
-     27.7,
+     27.8,
      27.5,
      27.1,
      26.3,
@@ -1227,7 +1227,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-14T23:17:14Z"
+   "fetched": "2026-12-14T23:31:58Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-14T23:17:20Z"
+   "fetched": "2026-12-14T23:32:04Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Light drizzle"
     ]
    },
-   "fetched": "2026-12-14T23:18:21Z"
+   "fetched": "2026-12-14T23:34:05Z"
   },
   {
    "source": "icon",
@@ -3496,7 +3496,7 @@
      null
     ]
    },
-   "fetched": "2026-12-14T23:18:21Z"
+   "fetched": "2026-12-14T23:34:05Z"
   },
   {
    "source": "foreca",
@@ -3771,7 +3771,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-14T23:18:24Z"
+   "fetched": "2026-12-14T23:34:08Z"
   }
  ],
  "observations": {
@@ -4301,7 +4301,7 @@
     "windfinder_place": "Tangalooma Point"
    }
   ],
-  "fetched": "2026-12-14T23:17:01Z"
+  "fetched": "2026-12-14T23:31:43Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7jjdy/observations",
