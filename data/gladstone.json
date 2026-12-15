@@ -1,6 +1,6 @@
 {
  "id": "gladstone",
- "generated": "2026-12-15T03:11:25Z",
+ "generated": "2026-12-15T06:10:30Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-15T03:09:03Z"
+   "fetched": "2026-12-15T06:09:10Z"
   },
   {
    "source": "weatherzone",
@@ -898,7 +898,7 @@
     },
     {
      "date": "2026-12-19",
-     "tmax": 30,
+     "tmax": 31,
      "tmin": 24,
      "rain_min": 1,
      "rain_max": 5,
@@ -908,7 +908,7 @@
     },
     {
      "date": "2026-12-20",
-     "tmax": 30,
+     "tmax": 31,
      "tmin": 23,
      "rain_min": 1,
      "rain_max": 5,
@@ -918,8 +918,8 @@
     },
     {
      "date": "2026-12-21",
-     "tmax": 30,
-     "tmin": 22,
+     "tmax": 31,
+     "tmin": 23,
      "rain_min": 1,
      "rain_max": 5,
      "rain_text": "1-5mm",
@@ -928,23 +928,20 @@
     }
    ],
    "hourly": {
-    "start": "2026-12-15T14",
+    "start": "2026-12-15T17",
     "temp": [
-     29.5,
-     29,
-     28.4,
-     27.6,
+     27.4,
      26.6,
      25.7,
      25.2,
-     24.9,
+     25,
      24.7,
      24.4,
      24.1,
      23.9,
-     23.6,
+     23.7,
      23.5,
-     23.3,
+     23.4,
      23.5,
      24.6,
      26,
@@ -981,8 +978,8 @@
      29.5,
      29.1,
      28.5,
-     27.8,
-     26.8,
+     27.7,
+     26.7,
      25.8,
      25.2,
      24.8,
@@ -995,13 +992,16 @@
      23.2,
      23.2,
      24.3,
-     25.8,
+     25.9,
      27.4,
      28.4,
      29.1,
      29.6,
      29.8,
-     29.9
+     29.9,
+     29.6,
+     29.1,
+     28.6
     ],
     "chance": [
      5,
@@ -1013,16 +1013,13 @@
      5,
      5,
      5,
-     5,
-     5,
-     5,
-     5,
-     5,
+     7,
      13,
+     12,
      15,
-     9,
-     20,
-     5,
+     21,
+     13,
+     7,
      5,
      5,
      5,
@@ -1069,11 +1066,14 @@
      5,
      9,
      8,
-     5,
+     10,
      8,
      8,
      9,
      7,
+     5,
+     5,
+     5,
      5,
      5
     ],
@@ -1152,9 +1152,7 @@
      0
     ],
     "text": [
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
+     "Mostly cloudy",
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
@@ -1171,8 +1169,6 @@
      "Mostly clear",
      "Mostly clear",
      "Clear",
-     "Clear",
-     "Mostly clear",
      "Mostly clear",
      "Clear",
      "Clear",
@@ -1182,6 +1178,7 @@
      "Clear",
      "Clear",
      "Clear",
+     "Mostly clear",
      "Clear",
      "Clear",
      "Clear",
@@ -1223,10 +1220,13 @@
      "Mostly clear",
      "Mostly cloudy",
      "Mostly cloudy",
-     "Mostly cloudy"
+     "Mostly cloudy",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear"
     ]
    },
-   "fetched": "2026-12-15T03:09:14Z"
+   "fetched": "2026-12-15T06:09:20Z"
   },
   {
    "source": "windy",
@@ -1235,7 +1235,7 @@
    "days": [
     {
      "date": "2026-12-15",
-     "tmax": 33,
+     "tmax": 33.2,
      "tmin": 24.6,
      "rain_min": 0,
      "rain_max": 0,
@@ -1243,7 +1243,7 @@
      "chance": null,
      "text": null,
      "wind_max": 22,
-     "gust_max": 32,
+     "gust_max": 33,
      "wind_dir": "ENE"
     },
     {
@@ -1255,8 +1255,8 @@
      "rain_text": "0 mm",
      "chance": null,
      "text": null,
-     "wind_max": 20,
-     "gust_max": 30,
+     "wind_max": 21,
+     "gust_max": 36,
      "wind_dir": "NE"
     },
     {
@@ -1268,8 +1268,8 @@
      "rain_text": "0 mm",
      "chance": null,
      "text": null,
-     "wind_max": 22,
-     "gust_max": 29,
+     "wind_max": 23,
+     "gust_max": 36,
      "wind_dir": "ENE"
     },
     {
@@ -1281,21 +1281,21 @@
      "rain_text": "0 mm",
      "chance": null,
      "text": null,
-     "wind_max": 19,
-     "gust_max": 26,
+     "wind_max": 21,
+     "gust_max": 28,
      "wind_dir": "ENE"
     },
     {
      "date": "2026-12-19",
      "tmax": 29.2,
      "tmin": 24.6,
-     "rain_min": 1.7,
-     "rain_max": 1.7,
-     "rain_text": "1.7 mm",
+     "rain_min": 0.3,
+     "rain_max": 0.3,
+     "rain_text": "0.3 mm",
      "chance": null,
      "text": null,
      "wind_max": 25,
-     "gust_max": 35,
+     "gust_max": 38,
      "wind_dir": "E"
     }
    ],
@@ -1313,23 +1313,23 @@
      29.5,
      30.8,
      32,
-     32.3,
-     32.7,
-     33,
-     32.3,
-     31.6,
-     30.9,
-     29.8,
-     28.6,
-     27.5,
-     27,
-     26.5,
+     32.4,
+     32.8,
+     33.2,
+     32.2,
+     31.3,
+     30.3,
+     29.3,
+     28.2,
+     27.2,
+     26.8,
+     26.4,
      26,
-     25.8,
-     25.5,
-     25.3,
-     25.4,
-     25.5,
+     25.9,
+     25.7,
+     25.6,
+     25.6,
+     25.6,
      25.6,
      26,
      26.5,
@@ -1658,15 +1658,15 @@
      0,
      0,
      0,
+     0.07,
+     0.07,
+     0.07,
+     0.03,
+     0.03,
+     0.03,
      0,
      0,
-     0,
-     0.32,
-     0.32,
-     0.32,
-     0.24,
-     0.24,
-     0.24
+     0
     ],
     "text": [
      null,
@@ -1791,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2026-12-15T03:09:21Z"
+   "fetched": "2026-12-15T06:09:27Z"
   },
   {
    "source": "ecmwf",
@@ -2682,7 +2682,7 @@
      "Light drizzle"
     ]
    },
-   "fetched": "2026-12-15T03:11:21Z"
+   "fetched": "2026-12-15T06:10:27Z"
   },
   {
    "source": "icon",
@@ -2747,7 +2747,7 @@
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
-     "chance": 11,
+     "chance": 5,
      "text": "Cloudy",
      "wind_max": 18,
      "gust_max": 37,
@@ -2760,7 +2760,7 @@
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
-     "chance": 23,
+     "chance": 20,
      "text": "Cloudy",
      "wind_max": 25,
      "gust_max": 48,
@@ -2949,6 +2949,18 @@
      null,
      null,
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      null
     ],
     "chance": [
@@ -2981,6 +2993,7 @@
      0,
      0,
      0,
+     0,
      3,
      0,
      0,
@@ -3052,85 +3065,96 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
      1,
-     1,
-     2,
      2,
      3,
+     4,
      5,
-     6,
+     5,
+     5,
+     5,
+     4,
+     4,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     3,
+     4,
      7,
-     8,
      9,
+     11,
+     14,
+     15,
      10,
      11,
      12,
      13,
      14,
      15,
-     15,
+     16,
      16,
      17,
      18,
+     18,
      19,
      19,
      20,
-     21,
-     21,
-     21,
-     22,
-     22,
-     22,
-     23,
-     23,
-     23,
-     23,
-     23,
-     23,
-     23,
-     22,
-     22,
-     21,
+     20,
+     20,
+     20,
      20,
      20,
      19,
      18,
+     17,
+     16,
+     14,
+     13,
+     12,
+     11,
+     10,
+     10,
+     10,
+     10,
+     11,
+     12,
+     13,
+     15,
+     16,
      18,
-     18,
-     18,
-     18,
-     19,
      20,
      21,
      23,
      24,
+     25,
      26,
+     27,
      28,
      29,
+     29,
+     30,
+     31,
      31,
      32,
+     32,
+     33,
+     33,
+     33,
      33,
      33,
      33,
      32,
+     32,
+     32,
+     31,
      31,
      30,
-     28,
-     26,
-     25,
-     23,
-     21,
-     20,
-     19,
-     18
+     30,
+     30
     ],
     "mm": [
      0.1,
@@ -3311,6 +3335,18 @@
      null,
      null,
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      null
     ],
     "text": [
@@ -3492,10 +3528,22 @@
      null,
      null,
      null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      null
     ]
    },
-   "fetched": "2026-12-15T03:11:22Z"
+   "fetched": "2026-12-15T06:10:27Z"
   },
   {
    "source": "foreca",
@@ -3504,7 +3552,7 @@
    "days": [
     {
      "date": "2026-12-15",
-     "tmax": 33,
+     "tmax": 31,
      "tmin": 26,
      "rain_min": 0,
      "rain_max": 0,
@@ -3604,21 +3652,18 @@
     }
    ],
    "hourly": {
-    "start": "2026-12-15T13",
+    "start": "2026-12-15T16",
     "temp": [
-     33,
-     33,
-     32,
-     31,
-     30,
      30,
      29,
+     29,
      28,
-     28,
+     27,
+     27,
      27,
      26,
      26,
-     26,
+     25,
      25,
      25,
      25,
@@ -3643,9 +3688,6 @@
      26
     ],
     "chance": [
-     5,
-     5,
-     5,
      5,
      5,
      5,
@@ -3689,9 +3731,6 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
      0.01,
      0,
      0,
@@ -3717,9 +3756,6 @@
      0
     ],
     "text": [
-     "Mostly clear",
-     "Mostly clear",
-     "Clear",
      "Clear",
      "Clear",
      "Clear",
@@ -3754,7 +3790,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-15T03:11:25Z"
+   "fetched": "2026-12-15T06:10:30Z"
   }
  ],
  "observations": {
@@ -3932,28 +3968,28 @@
     "windy": {
      "2026-12-15": {
       "wind_max": 22,
-      "gust_max": 33,
+      "gust_max": 34,
       "wind_dir": "ENE"
      },
      "2026-12-16": {
-      "wind_max": 20,
-      "gust_max": 32,
-      "wind_dir": "ENE"
+      "wind_max": 21,
+      "gust_max": 36,
+      "wind_dir": "NE"
      },
      "2026-12-17": {
-      "wind_max": 22,
-      "gust_max": 31,
+      "wind_max": 23,
+      "gust_max": 37,
       "wind_dir": "ENE"
      },
      "2026-12-18": {
-      "wind_max": 19,
-      "gust_max": 28,
+      "wind_max": 21,
+      "gust_max": 29,
       "wind_dir": "ENE"
      },
      "2026-12-19": {
       "wind_max": 25,
-      "gust_max": 38,
-      "wind_dir": "ENE"
+      "gust_max": 39,
+      "wind_dir": "E"
      }
     },
     "seabreeze": {
@@ -3963,8 +3999,8 @@
       "wave_m": 0.9
      },
      "2026-12-16": {
-      "wind_max": 22,
-      "wind_dir": "NE",
+      "wind_max": 20,
+      "wind_dir": "ENE",
       "wave_m": 0.9
      },
      "2026-12-17": {
@@ -3973,22 +4009,22 @@
       "wave_m": 0.8
      },
      "2026-12-18": {
-      "wind_max": 20,
+      "wind_max": 22,
       "wind_dir": "ENE",
       "wave_m": 0.7
      },
      "2026-12-19": {
-      "wind_max": 28,
+      "wind_max": 30,
       "wind_dir": "E",
-      "wave_m": 0.8
+      "wave_m": 0.9
      },
      "2026-12-20": {
-      "wind_max": 31,
+      "wind_max": 33,
       "wind_dir": "E",
-      "wave_m": 1.3
+      "wave_m": 1.2
      },
      "2026-12-21": {
-      "wind_max": 33,
+      "wind_max": 35,
       "wind_dir": "E",
       "wave_m": 1.3
      }
@@ -4004,14 +4040,14 @@
      "2026-12-16": {
       "wind_max": 18,
       "gust_max": 18,
-      "wind_dir": "NE",
+      "wind_dir": "ENE",
       "wave_m": 0.8
      }
     },
     "windfinder_place": "Gladstone (Tide)"
    }
   ],
-  "fetched": "2026-12-15T03:09:01Z"
+  "fetched": "2026-12-15T06:09:08Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7g81n/observations",
