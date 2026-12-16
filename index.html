@@ -328,6 +328,20 @@ html.offline #err{display:none}
 .hlegend{display:flex;gap:6px 14px;flex-wrap:wrap;font:.76rem var(--body);color:var(--muted)}
 .hlegend i{display:inline-block;width:14px;height:8px;border-radius:2px;margin-right:5px;vertical-align:middle}
 /* Tides: right-now line, day curve, launch hint, week list */
+/* Sunrise and sunset quality (Sunsethue) */
+.shead{margin:0;font-size:.95rem}
+.shead b{font-weight:700}
+.sevs{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px}
+.sev{border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:3px;background:var(--surface);min-width:0}
+.sev.next{border-color:var(--warm);box-shadow:inset 0 0 0 1px var(--warm)}
+.sev-k{font-size:.78rem;color:var(--muted);font-weight:600}
+.sev-t{font-size:.82rem;color:var(--muted)}
+.sev-q{display:flex;align-items:baseline;gap:6px}
+.sev-q b{font-size:1.35rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.sev-q span{font-weight:600;font-size:.9rem}
+.qbar{height:6px;border-radius:3px;background:color-mix(in srgb,var(--muted) 22%,transparent);overflow:hidden}
+.qbar i{display:block;height:100%;border-radius:3px}
+.sev-m{font-size:.76rem;color:var(--muted);line-height:1.35}
 .ttabs{display:flex;gap:6px;flex-wrap:wrap}
 .ttabs button{font:600 .85rem var(--body);color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 13px}
 .ttabs button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
@@ -2086,6 +2100,17 @@ html.scenic .tablebox tr.median td{background:color-mix(in srgb,var(--accent-sof
     </div>
     <details class="about"><summary>About this</summary><p>Each hour is the middle figure (median) of every source with an hourly forecast for it: the Bureau of Meteorology (about 3 days), Weatherzone (3 days), WillyWeather, ECMWF and ICON (about 7 days), Windy (about 5 days, temperature and rain only) and Foreca (today and tomorrow). Windy forecasts every 3 hours, so its temperature is joined in a straight line across the hours between, and every hour has the same set of sources. The shaded band around the temperature line runs from the lowest to the highest source, and the thin line on each rain bar from the lowest to the highest chance, so a wide band means the sources disagree. The picture for each hour is the one most sources show, except that storms show when at least half of them forecast storms, and showers only when the middle chance of rain is 30% or more. The note under the chart names the sources for the day in view. In the cards, rainy hours have a blue outline and stormy hours a purple one.</p>
     <p>Wind and gusts are in km/h, with an arrow pointing the way the wind blows. They are the Bureau of Meteorology's hourly forecast for its first 3 days or so, then Open-Meteo's (its best weather model for the place) out to a week; a dotted line in the chart marks the change. The wind figure is green under 15 km/h, amber from 15 to 25 and red above 25, as in the boating section. Cloud cover is how much of the sky is covered by cloud, from Open-Meteo. Weather data by Open-Meteo.com (CC BY 4.0).</p></details>
+  </section>
+
+  <section aria-labelledby="sunh" id="sunSec" hidden>
+    <h2 id="sunh"><i data-ui="sunrise"></i>Sunrise and sunset</h2>
+    <div class="hbox">
+      <p class="shead" id="shead"></p>
+      <div class="sevs" id="sevs"></div>
+      <p class="note" id="snote"></p>
+    </div>
+    <details class="about"><summary>About this</summary><p>How good each sunrise and sunset is likely to look, from <a href="https://sunsethue.com/" target="_blank" rel="noopener">Sunsethue</a>. Its score, from 0% to 100%, combines how colourful the sky should get, how long the colour lasts and how much of the sky it covers. It works this out from the German ICON weather model's cloud forecast: whether the low sun can reach the clouds, and whether clouds out towards the horizon would block it. The words go Poor, Fair, Good, Great and Excellent as the score rises.</p>
+    <p>It's a rough guide, best within about a day: the forecast is updated four times a day and covers about three days ahead, on a grid about 25 km across, so nearby places share one forecast. It doesn't include smoke or haze, which can make a sunset redder than forecast. Golden hour is when the low sun gives warm, soft light; blue hour is the deep blue twilight after sunset or before sunrise. Sunrise and sunset quality forecasts by Sunsethue (sunsethue.com).</p></details>
   </section>
 
   <section aria-labelledby="tideh" id="tideSec" hidden>
@@ -3967,6 +3992,51 @@ html.scenic .tablebox tr.median td{background:color-mix(in srgb,var(--accent-sof
     note.textContent=`Forecasts made ${ahead}, checked against ${where}: ${ds.length} days, ${dm(ds[0])} to ${dm(ds[ds.length-1])}.`;}
   document.querySelectorAll("#scoreLead button").forEach(b=>b.addEventListener("click",()=>{scoreLead=b.dataset.lead;renderScore();}));
   PLUG.render.push(renderScore);
+
+  // Sunrise and sunset quality from Sunsethue, kept for every featured place in data/sunsethue.json by
+  // scraper/sunsethue.py (places in the same 25 km grid square share a forecast). One file serves every place,
+  // so it is fetched at most every 10 minutes. Searched places aren't covered, so the section hides for them.
+  let shFile=null,shAt=0;
+  PLUG.extras.push({key:"sunsethue",load:async L=>{
+    if(L.kind!=="full")return null;
+    if(!shFile||Date.now()-shAt>10*60e3){
+      const r=await fetch(SRC+"data/sunsethue.json",timed({cache:"no-cache"}));
+      if(r.status===404)shFile={};else{if(!r.ok)throw new Error("sunsethue "+r.status);shFile=await r.json();}
+      shAt=Date.now();}
+    const ck=shFile.places&&shFile.places[L.id],c=ck&&shFile.cells&&shFile.cells[ck];
+    return{generated:shFile.generated||null,events:c?Object.values(c.events||{}):[]};}});
+  const SH_TONE={poor:"var(--muted)",fair:"var(--warn)",good:"var(--warm)",great:"#e0567c",excellent:"#b9369a"};
+  function renderSun(){
+    const L=state.loc,sec=$("sunSec"),S=state.data&&state.data.sunsethue,now=Date.now();
+    // Upcoming events, and the one under way until 20 minutes after the sun crosses the horizon
+    const ev=((S&&S.events)||[]).filter(e=>e&&e.time&&Date.parse(e.time)>now-20*60e3)
+      .sort((a,b)=>Date.parse(a.time)-Date.parse(b.time)).slice(0,6);
+    sec.hidden=!(L&&L.kind==="full"&&ev.length);if(sec.hidden)return;
+    const [d0,d1]=dates(),pct=q=>Math.round(q*100);
+    const when=e=>{const k=e.date||localDate(Date.parse(e.time)),set=e.type==="sunset";
+      return k===d0?(set?"Tonight":"This morning"):k===d1?"Tomorrow "+(set?"evening":"morning")
+        :new Date(k+"T12:00:00").toLocaleDateString("en-AU",{weekday:"long"})+" "+(set?"evening":"morning");};
+    const word=e=>(e.quality_text||"").toLowerCase();
+    const has=e=>e.model!==false&&isNum(e.quality);
+    const span=a=>Array.isArray(a)&&a.length===2?hm(a[0])+"–"+hm(a[1]):"";
+    $("sevs").innerHTML=ev.map((e,i)=>{const ok=has(e),w=word(e),tone=SH_TONE[w]||"var(--warm)";
+      const meta=[ok&&isNum(e.cloud_cover)?`Cloud ${pct(e.cloud_cover)}%`:"",span(e.golden)?"Golden hour "+span(e.golden):""].filter(Boolean).join(" · ");
+      return`<div class="sev${i===0?" next":""}"><span class="sev-k">${esc(when(e))} · ${e.type==="sunset"?"sunset":"sunrise"}</span>
+        <span class="sev-t">${hm(e.time)}</span>
+        ${ok?`<span class="sev-q"><b style="color:${tone}">${pct(e.quality)}%</b><span>${esc(e.quality_text||"")}</span></span>
+        <span class="qbar" role="img" aria-label="${pct(e.quality)}% out of 100%"><i style="width:${Math.max(3,pct(e.quality))}%;background:${tone}"></i></span>`
+        :`<span class="sev-q"><span>No forecast yet</span></span>`}
+        ${meta?`<span class="sev-m">${meta}</span>`:""}</div>`;}).join("");
+    // The headline: the next one, and the best one coming up if it is clearly better
+    const first=ev[0],scored=ev.filter(has),best=scored.slice().sort((a,b)=>b.quality-a.quality)[0];
+    const lc=s=>/^(Tonight|This|Tomorrow)/.test(s)?s[0].toLowerCase()+s.slice(1):s;
+    let h=has(first)?`${esc(when(first))}'s ${first.type} looks <b>${esc(word(first))}</b> (${pct(first.quality)}%).`
+      :`No forecast yet for ${esc(lc(when(first)))}'s ${first.type}.`;
+    if(best&&best!==first&&best.quality-(has(first)?first.quality:0)>=0.15)
+      h+=` Best coming up: <b>${esc(lc(when(best)))}'s ${best.type}</b>, ${pct(best.quality)}% ${esc(word(best))}.`;
+    $("shead").innerHTML=h;
+    $("snote").innerHTML=`Forecast by <a href="https://sunsethue.com/" target="_blank" rel="noopener">Sunsethue</a>`+(S.generated?`, checked ${esc(ago(S.generated))}`:"")+". 100% is the most colourful sky it forecasts.";}
+  PLUG.render.push(renderSun);
   $("refresh").addEventListener("click",()=>{if(state.loc)load();});
   // Coming back to the page (a phone tab left open overnight): fetch again if the figures are over 15 minutes old
   document.addEventListener("visibilitychange",()=>{

@@ -32,7 +32,8 @@ concurrency:
 
 jobs:
   scrape:
-    runs-on: ubuntu-latest
+    # Pinned rather than ubuntu-latest: Playwright 1.47 knows 24.04's system packages, not newer releases'
+    runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -54,12 +55,19 @@ jobs:
           PW_CACHED: ${{ steps.pw-cache.outputs.cache-hit }}
         run: |
           pip install requests==2.32.3 playwright==1.47.0 beautifulsoup4==4.12.3 tzdata
-          # The browser comes from the cache when it can; its system libraries are installed every run
-          if [ "$PW_CACHED" = "true" ]; then
-            python -m playwright install-deps chromium
-          else
-            python -m playwright install --with-deps chromium
-          fi
+          # The browser comes from the cache when it can; its system libraries are installed every run.
+          # That step uses apt, whose package servers now and then refuse a request or serve a half-updated
+          # list, so it gets three tries. If it still fails, carry on: the runner already has most of the
+          # libraries, and the Scrape step fails anyway if Chromium really can't start.
+          [ "$PW_CACHED" = "true" ] || python -m playwright install chromium
+          ok=""
+          for i in 1 2 3; do
+            if python -m playwright install-deps chromium; then ok=1; break; fi
+            echo "Browser libraries didn't install (try $i of 3); trying again shortly"
+            sleep $((i * 20))
+            sudo apt-get update -q || true
+          done
+          [ -n "$ok" ] || echo "::warning::Browser libraries didn't install after 3 tries; carrying on with what the runner has"
       - name: Scrape
         # A push (e.g. a new location) only fills in what's due or missing; tick "all" on a manual run to refresh everything
         env:
