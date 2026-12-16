@@ -1,0 +1,54 @@
+name: Sunrise and sunset quality
+# Sunsethue's sunrise and sunset quality forecasts for every place, into data/sunsethue.json.
+# Needs the repository secret SUNSETHUE_API_KEY (free from sunsethue.com/dev-api/portal); without it the run
+# just says so and passes, so it never sends failure emails before the key is added.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scraper/sunsethue.py", ".github/workflows/sunsethue.yml"]
+  schedule:
+    # Sunsethue's model finishes about 05:00, 11:00, 17:00 and 23:00 UTC; run a little after each.
+    # Each run spends only its share of the day's free credits (see scraper/sunsethue.py).
+    - cron: "25 5,11,17,23 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sunsethue
+  cancel-in-progress: false
+
+jobs:
+  sunsethue:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install requests==2.32.3 tzdata
+      - name: Fetch sunrise and sunset forecasts
+        env:
+          SUNSETHUE_API_KEY: ${{ secrets.SUNSETHUE_API_KEY }}
+        run: python scraper/sunsethue.py
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/sunsethue.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "Update sunrise and sunset quality $(date -u +%Y-%m-%dT%H:%MZ)"
+          # The forecast scraper commits every 30 minutes too; this file is only ever written here
+          for i in 1 2 3 4 5; do
+            if git pull --rebase -X theirs origin main && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          exit 1
