@@ -1,6 +1,6 @@
 {
  "id": "kgari",
- "generated": "2026-12-17T19:09:49Z",
+ "generated": "2026-12-17T19:20:11Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-17T19:09:28Z"
+   "fetched": "2026-12-17T19:17:40Z"
   },
   {
    "source": "weatherzone",
@@ -936,8 +936,8 @@
      27.5,
      28.4,
      29.4,
-     29.9,
-     30.3,
+     29.8,
+     30.2,
      30.4,
      30.2,
      29.4,
@@ -989,16 +989,16 @@
      27.4,
      27.5,
      26.9,
-     26.8,
+     26.7,
      26.1,
-     25.4,
-     24.9,
+     25.3,
+     24.8,
      24.5,
      24.3,
-     24.4,
+     24.3,
      24,
      23.6,
-     23.5,
+     23.4,
      23,
      22.6,
      22.6,
@@ -1227,7 +1227,7 @@
      "Intermittent rain"
     ]
    },
-   "fetched": "2026-12-17T19:09:39Z"
+   "fetched": "2026-12-17T19:17:51Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-17T19:09:45Z"
+   "fetched": "2026-12-17T19:17:58Z"
   },
   {
    "source": "ecmwf",
@@ -1801,78 +1801,78 @@
     {
      "date": "2026-12-18",
      "tmax": 28.9,
-     "tmin": 21.8,
+     "tmin": 21.9,
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
      "chance": 0,
      "text": "Cloudy",
-     "wind_max": 13,
+     "wind_max": 15,
      "gust_max": 34,
-     "wind_dir": "NNE"
+     "wind_dir": "NE"
     },
     {
      "date": "2026-12-19",
      "tmax": 27.4,
-     "tmin": 22.7,
+     "tmin": 22.8,
      "rain_min": 0.5,
      "rain_max": 0.5,
      "rain_text": "0.5 mm",
      "chance": 47,
      "text": "Light drizzle",
-     "wind_max": 20,
+     "wind_max": 21,
      "gust_max": 44,
-     "wind_dir": "ESE"
+     "wind_dir": "E"
     },
     {
      "date": "2026-12-20",
      "tmax": 25,
-     "tmin": 20.9,
+     "tmin": 20.7,
      "rain_min": 10.3,
      "rain_max": 10.3,
      "rain_text": "10.3 mm",
      "chance": 96,
      "text": "Showers",
-     "wind_max": 23,
+     "wind_max": 24,
      "gust_max": 56,
      "wind_dir": "SE"
     },
     {
      "date": "2026-12-21",
      "tmax": 27.1,
-     "tmin": 21.8,
+     "tmin": 21.3,
      "rain_min": 6.1,
      "rain_max": 6.1,
      "rain_text": "6.1 mm",
      "chance": 88,
      "text": "Drizzle",
-     "wind_max": 22,
+     "wind_max": 24,
      "gust_max": 56,
      "wind_dir": "ESE"
     },
     {
      "date": "2026-12-22",
      "tmax": 27.1,
-     "tmin": 21.8,
+     "tmin": 22.1,
      "rain_min": 4.2,
      "rain_max": 4.2,
      "rain_text": "4.2 mm",
      "chance": 80,
      "text": "Light drizzle",
-     "wind_max": 20,
+     "wind_max": 17,
      "gust_max": 48,
      "wind_dir": "E"
     },
     {
      "date": "2026-12-23",
      "tmax": 26.8,
-     "tmin": 22.4,
+     "tmin": 22.3,
      "rain_min": 8.7,
      "rain_max": 8.7,
      "rain_text": "8.7 mm",
      "chance": 94,
      "text": "Drizzle",
-     "wind_max": 14,
+     "wind_max": 13,
      "gust_max": 37,
      "wind_dir": "ENE"
     },
@@ -1887,7 +1887,7 @@
      "text": "Heavy drizzle",
      "wind_max": 10,
      "gust_max": 40,
-     "wind_dir": "NNW"
+     "wind_dir": "N"
     },
     {
      "date": "2026-12-25",
@@ -2683,7 +2683,7 @@
      "Light drizzle"
     ]
    },
-   "fetched": "2026-12-17T19:09:45Z"
+   "fetched": "2026-12-17T19:20:07Z"
   },
   {
    "source": "icon",
@@ -3509,7 +3509,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-17T19:09:46Z"
+   "fetched": "2026-12-17T19:20:07Z"
   },
   {
    "source": "foreca",
@@ -3519,7 +3519,7 @@
     {
      "date": "2026-12-18",
      "tmax": 30,
-     "tmin": 22,
+     "tmin": 23,
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
@@ -3620,7 +3620,7 @@
    "hourly": {
     "start": "2026-12-18T05",
     "temp": [
-     22,
+     24,
      24,
      25,
      27,
@@ -3800,7 +3800,7 @@
      "Cloudy and showers"
     ]
    },
-   "fetched": "2026-12-17T19:09:49Z"
+   "fetched": "2026-12-17T19:20:11Z"
   }
  ],
  "observations": {
@@ -4084,7 +4084,7 @@
     "seabreeze_place": "Eurong"
    }
   ],
-  "fetched": "2026-12-17T19:09:27Z"
+  "fetched": "2026-12-17T19:17:37Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7kyu7/observations",
