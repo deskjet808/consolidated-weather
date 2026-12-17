@@ -1,6 +1,6 @@
 {
  "id": "gladstone",
- "generated": "2026-12-17T12:42:54Z",
+ "generated": "2026-12-17T15:48:08Z",
  "sources": [
   {
    "source": "bom",
@@ -96,16 +96,6 @@
    "url": "https://www.willyweather.com.au/qld/fitzroy/gladstone.html",
    "days": [
     {
-     "date": "2026-12-17",
-     "tmax": 31,
-     "tmin": 23,
-     "rain_min": 0,
-     "rain_max": 1,
-     "rain_text": "< 1 mm",
-     "chance": 5,
-     "text": "Partly cloudy"
-    },
-    {
      "date": "2026-12-18",
      "tmax": 31,
      "tmin": 23,
@@ -164,35 +154,21 @@
      "rain_text": "5–15 mm",
      "chance": 75,
      "text": "Showers"
+    },
+    {
+     "date": "2026-12-24",
+     "tmax": 32,
+     "tmin": 23,
+     "rain_min": 1,
+     "rain_max": 10,
+     "rain_text": "1–10 mm",
+     "chance": 70,
+     "text": "Shower or two"
     }
    ],
    "hourly": {
-    "start": "2026-12-17T00",
+    "start": "2026-12-18T00",
     "temp": [
-     24.5,
-     24.9,
-     24.3,
-     24.1,
-     23.7,
-     23.5,
-     24.9,
-     27.1,
-     28.7,
-     29.9,
-     30.5,
-     31.1,
-     31.4,
-     31.5,
-     31,
-     30.4,
-     29.5,
-     28.5,
-     27.2,
-     26.2,
-     25.7,
-     25.3,
-     25.1,
-     24.9,
      24.5,
      24.5,
      24,
@@ -336,34 +312,34 @@
      25.9,
      25.7,
      25.5,
-     25.2
+     25.2,
+     24.8,
+     24.5,
+     24.1,
+     23.9,
+     23.6,
+     23.2,
+     24.2,
+     26.3,
+     28.6,
+     30.4,
+     31.3,
+     31.9,
+     32.1,
+     32.1,
+     31.5,
+     31.1,
+     30.3,
+     29.3,
+     28,
+     27.2,
+     26.7,
+     26.3,
+     26.1,
+     25.7
     ],
     "chance": [
      null,
-     5,
-     5,
-     5,
-     5,
-     5,
-     5,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
      0,
      0,
      0,
@@ -506,7 +482,31 @@
      20,
      20,
      20,
-     20
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     15,
+     15,
+     15,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     20,
+     20,
+     20,
+     20,
+     20,
+     20,
+     25,
+     25
     ],
     "mm": [
      null,
@@ -849,23 +849,13 @@
      null
     ]
    },
-   "fetched": "2026-12-17T12:41:32Z"
+   "fetched": "2026-12-17T15:46:27Z"
   },
   {
    "source": "weatherzone",
    "name": "Weatherzone",
    "url": "https://www.weatherzone.com/au/qld/capricornia/gladstone",
    "days": [
-    {
-     "date": "2026-12-17",
-     "tmax": 31,
-     "tmin": 23,
-     "rain_min": 0,
-     "rain_max": 1,
-     "rain_text": "< 1mm",
-     "chance": 5,
-     "text": "Mostly sunny"
-    },
     {
      "date": "2026-12-18",
      "tmax": 31,
@@ -925,14 +915,21 @@
      "rain_text": "1-5mm",
      "chance": 80,
      "text": "Possible thunderstorm"
+    },
+    {
+     "date": "2026-12-24",
+     "tmax": 32,
+     "tmin": 23,
+     "rain_min": 5,
+     "rain_max": 10,
+     "rain_text": "5-10mm",
+     "chance": 90,
+     "text": "Possible thunderstorm"
     }
    ],
    "hourly": {
-    "start": "2026-12-17T23",
+    "start": "2026-12-18T02",
     "temp": [
-     24.5,
-     24,
-     23.8,
      23.5,
      23.2,
      23,
@@ -1001,12 +998,12 @@
      25,
      24.3,
      23.8,
-     23.4
+     23.4,
+     23.2,
+     23,
+     22.8
     ],
     "chance": [
-     5,
-     5,
-     5,
      6,
      5,
      5,
@@ -1075,7 +1072,10 @@
      51,
      55,
      66,
-     64
+     64,
+     58,
+     57,
+     58
     ],
     "mm": [
      0,
@@ -1105,9 +1105,6 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
      0.1,
      0,
      0,
@@ -1148,13 +1145,13 @@
      0.1,
      0.1,
      0.1,
+     0.2,
+     0.2,
+     0.2,
      0.2,
      0.2
     ],
     "text": [
-     "Mostly clear",
-     "Mostly cloudy",
-     "Mostly cloudy",
      "Mostly cloudy",
      "Mostly cloudy",
      "Mostly cloudy",
@@ -1223,10 +1220,13 @@
      "Chance shower",
      "Chance shower",
      "Chance shower",
+     "Chance shower",
+     "Chance shower",
+     "Chance shower",
      "Chance shower"
     ]
    },
-   "fetched": "2026-12-17T12:41:44Z"
+   "fetched": "2026-12-17T15:46:37Z"
   },
   {
    "source": "windy",
@@ -1234,22 +1234,9 @@
    "url": "https://www.windy.com/-23.843/151.256",
    "days": [
     {
-     "date": "2026-12-17",
-     "tmax": 33.2,
-     "tmin": 24.6,
-     "rain_min": 0,
-     "rain_max": 0,
-     "rain_text": "0 mm",
-     "chance": null,
-     "text": null,
-     "wind_max": 22,
-     "gust_max": 33,
-     "wind_dir": "ENE"
-    },
-    {
      "date": "2026-12-18",
      "tmax": 30.9,
-     "tmin": 24.5,
+     "tmin": 24.7,
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
@@ -1269,7 +1256,7 @@
      "chance": null,
      "text": null,
      "wind_max": 23,
-     "gust_max": 34,
+     "gust_max": 33,
      "wind_dir": "E"
     },
     {
@@ -1282,7 +1269,7 @@
      "chance": null,
      "text": null,
      "wind_max": 27,
-     "gust_max": 44,
+     "gust_max": 41,
      "wind_dir": "ESE"
     },
     {
@@ -1297,47 +1284,36 @@
      "wind_max": 28,
      "gust_max": 42,
      "wind_dir": "E"
+    },
+    {
+     "date": "2026-12-22",
+     "tmax": 29.7,
+     "tmin": 23.7,
+     "rain_min": 12.4,
+     "rain_max": 12.4,
+     "rain_text": "12.4 mm",
+     "chance": null,
+     "text": null,
+     "wind_max": 25,
+     "gust_max": 36,
+     "wind_dir": "E"
     }
    ],
    "point": "mblue model",
    "hourly": {
-    "start": "2026-12-17T01",
+    "start": "2026-12-18T01",
     "temp": [
-     25.1,
-     24.9,
-     24.8,
-     24.6,
-     26,
-     27.4,
-     28.8,
-     30.1,
-     31.3,
-     32.6,
-     32.8,
-     33,
-     33.2,
-     32.1,
-     31,
-     29.9,
-     28.8,
-     27.6,
-     26.5,
-     26.2,
-     26,
-     25.7,
-     25.4,
      25.2,
+     25,
      24.9,
-     24.8,
-     24.6,
-     24.5,
-     25.6,
-     26.8,
-     27.9,
-     28.9,
-     29.8,
-     30.8,
-     30.8,
+     24.7,
+     25.8,
+     26.9,
+     28,
+     29,
+     29.9,
+     30.9,
+     30.9,
      30.9,
      30.9,
      29.8,
@@ -1421,8 +1397,32 @@
      24.8,
      24.5,
      24.3,
-     24.3,
-     24.3
+     24.1,
+     23.9,
+     23.7,
+     23.7,
+     23.7,
+     23.7,
+     24.8,
+     25.9,
+     27,
+     27.9,
+     28.8,
+     29.7,
+     29.5,
+     29.4,
+     29.2,
+     28.1,
+     27,
+     25.9,
+     25.5,
+     25.1,
+     24.7,
+     24.7,
+     24.6,
+     24.6,
+     24.6,
+     24.6
     ],
     "chance": [
      null,
@@ -1589,30 +1589,6 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
      0.03,
      0.03,
      0.03,
@@ -1666,7 +1642,31 @@
      0.07,
      0,
      0,
-     0
+     0,
+     0,
+     0,
+     0,
+     0.47,
+     0.47,
+     0.47,
+     0.6,
+     0.6,
+     0.6,
+     0.77,
+     0.77,
+     0.77,
+     1.43,
+     1.43,
+     1.43,
+     0.77,
+     0.77,
+     0.77,
+     0.03,
+     0.03,
+     0.03,
+     0.07,
+     0.07,
+     0.07
     ],
     "text": [
      null,
@@ -1791,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2026-12-17T12:41:51Z"
+   "fetched": "2026-12-17T15:46:44Z"
   },
   {
    "source": "ecmwf",
@@ -3564,19 +3564,9 @@
    "url": "https://www.foreca.com/en/102165478/gladstone/10-day-forecast",
    "days": [
     {
-     "date": "2026-12-17",
-     "tmax": 32,
-     "tmin": 26,
-     "rain_min": 0,
-     "rain_max": 0,
-     "rain_text": "0 mm",
-     "chance": null,
-     "text": "Mostly clear"
-    },
-    {
      "date": "2026-12-18",
      "tmax": 30,
-     "tmin": 24,
+     "tmin": 23,
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
@@ -3587,54 +3577,44 @@
      "date": "2026-12-19",
      "tmax": 30,
      "tmin": 24,
-     "rain_min": 2.9,
-     "rain_max": 2.9,
-     "rain_text": "2.9 mm",
+     "rain_min": 2.6,
+     "rain_max": 2.6,
+     "rain_text": "2.6 mm",
      "chance": null,
      "text": "Cloudy and showers"
     },
     {
      "date": "2026-12-20",
      "tmax": 30,
-     "tmin": 23,
-     "rain_min": 2.7,
-     "rain_max": 2.7,
-     "rain_text": "2.7 mm",
+     "tmin": 24,
+     "rain_min": 4.6,
+     "rain_max": 4.6,
+     "rain_text": "4.6 mm",
      "chance": null,
-     "text": "Cloudy, thunderstorms with rain"
+     "text": "Partly cloudy and showers"
     },
     {
      "date": "2026-12-21",
      "tmax": 29,
-     "tmin": 22,
-     "rain_min": 4.2,
-     "rain_max": 4.2,
-     "rain_text": "4.2 mm",
+     "tmin": 23,
+     "rain_min": 2.3,
+     "rain_max": 2.3,
+     "rain_text": "2.3 mm",
      "chance": null,
-     "text": "Partly cloudy, possible thunderstorms with rain"
+     "text": "Cloudy and showers"
     },
     {
      "date": "2026-12-22",
      "tmax": 30,
      "tmin": 23,
-     "rain_min": 9.4,
-     "rain_max": 9.4,
-     "rain_text": "9.4 mm",
+     "rain_min": 7,
+     "rain_max": 7,
+     "rain_text": "7 mm",
      "chance": null,
      "text": "Cloudy and showers"
     },
     {
      "date": "2026-12-23",
-     "tmax": 29,
-     "tmin": 24,
-     "rain_min": 8.3,
-     "rain_max": 8.3,
-     "rain_text": "8.3 mm",
-     "chance": null,
-     "text": "Partly cloudy and showers"
-    },
-    {
-     "date": "2026-12-24",
      "tmax": 29,
      "tmin": 24,
      "rain_min": 3.7,
@@ -3644,42 +3624,83 @@
      "text": "Partly cloudy and showers"
     },
     {
+     "date": "2026-12-24",
+     "tmax": 29,
+     "tmin": 25,
+     "rain_min": 5.9,
+     "rain_max": 5.9,
+     "rain_text": "5.9 mm",
+     "chance": null,
+     "text": "Partly cloudy and showers"
+    },
+    {
      "date": "2026-12-25",
      "tmax": 29,
      "tmin": 25,
-     "rain_min": 11.8,
-     "rain_max": 11.8,
-     "rain_text": "11.8 mm",
+     "rain_min": 8.5,
+     "rain_max": 8.5,
+     "rain_text": "8.5 mm",
      "chance": null,
-     "text": "Cloudy and showers"
+     "text": "Partly cloudy and showers"
     },
     {
      "date": "2026-12-26",
      "tmax": 29,
      "tmin": 24,
-     "rain_min": 20.5,
-     "rain_max": 20.5,
-     "rain_text": "20.5 mm",
+     "rain_min": 5.1,
+     "rain_max": 5.1,
+     "rain_text": "5.1 mm",
      "chance": null,
-     "text": "Overcast and rain"
+     "text": "Partly cloudy and showers"
+    },
+    {
+     "date": "2026-12-27",
+     "tmax": 29,
+     "tmin": 25,
+     "rain_min": 8.8,
+     "rain_max": 8.8,
+     "rain_text": "8.8 mm",
+     "chance": null,
+     "text": "Cloudy and showers"
     }
    ],
    "hourly": {
-    "start": "2026-12-17T22",
+    "start": "2026-12-18T01",
     "temp": [
-     26,
-     26,
-     25,
      25,
      25,
      24,
      24,
-     24,
+     23,
      24,
      25,
      27,
-     28,
      29,
+     29,
+     29,
+     30,
+     30,
+     30,
+     30,
+     28,
+     28,
+     27,
+     27,
+     27,
+     27,
+     26,
+     25,
+     25,
+     25,
+     25,
+     25,
+     24,
+     24,
+     25,
+     26,
+     27,
+     28,
+     28,
      29,
      30,
      30,
@@ -3705,9 +3726,6 @@
      5,
      5,
      5,
-     5,
-     5,
-     5,
      4,
      4,
      3,
@@ -3720,7 +3738,31 @@
      7,
      6,
      5,
-     4
+     4,
+     3,
+     2,
+     5,
+     7,
+     9,
+     12,
+     15,
+     18,
+     30,
+     42,
+     53,
+     56,
+     60,
+     63,
+     59,
+     55,
+     52,
+     43,
+     35,
+     27,
+     26,
+     25,
+     24,
+     32
     ],
     "mm": [
      0,
@@ -3748,38 +3790,80 @@
      0,
      0,
      0,
-     0
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.03,
+     0.4,
+     0.33,
+     0.53,
+     0.2,
+     0.06,
+     0.01,
+     0.08,
+     0.07,
+     0.12,
+     0.32,
+     0.07,
+     0.1,
+     0.07,
+     0.05,
+     0.04
     ],
     "text": [
      "Cloudy",
      "Cloudy",
-     "Partly cloudy",
-     "Cloudy",
-     "Cloudy",
-     "Cloudy",
-     "Cloudy",
      "Cloudy",
      "Partly cloudy",
      "Cloudy",
      "Partly cloudy",
-     "Partly cloudy",
+     "Cloudy",
+     "Cloudy",
+     "Cloudy",
+     "Cloudy",
+     "Cloudy",
+     "Cloudy",
+     "Cloudy",
+     "Cloudy",
+     "Overcast",
+     "Overcast",
+     "Overcast",
+     "Overcast",
+     "Overcast",
+     "Overcast",
+     "Cloudy",
+     "Mostly clear",
+     "Mostly clear",
      "Mostly clear",
      "Cloudy",
-     "Partly cloudy",
-     "Partly cloudy",
+     "Overcast",
+     "Overcast",
      "Cloudy",
      "Cloudy",
      "Cloudy",
+     "Overcast",
      "Cloudy",
-     "Cloudy",
-     "Cloudy",
-     "Cloudy",
-     "Partly cloudy",
-     "Partly cloudy",
-     "Clear"
+     "Cloudy and showers",
+     "Cloudy and showers",
+     "Cloudy and showers",
+     "Cloudy and light rain",
+     "Cloudy and light rain",
+     "Overcast",
+     "Cloudy and light rain",
+     "Cloudy and light rain",
+     "Overcast and light rain",
+     "Overcast and showers",
+     "Cloudy and light rain",
+     "Partly cloudy and light rain",
+     "Partly cloudy and light rain",
+     "Partly cloudy and light rain",
+     "Mostly clear"
     ]
    },
-   "fetched": "2026-12-17T12:42:54Z"
+   "fetched": "2026-12-17T15:48:08Z"
   }
  ],
  "observations": {
@@ -3804,28 +3888,6 @@
     "kind": "harbour",
     "spot": "Gladstone Marina",
     "tides": {
-     "2026-12-17": [
-      {
-       "type": "high",
-       "time": "2:33 am",
-       "height_m": 3.02
-      },
-      {
-       "type": "low",
-       "time": "8:10 am",
-       "height_m": 1.79
-      },
-      {
-       "type": "high",
-       "time": "2:43 pm",
-       "height_m": 3.42
-      },
-      {
-       "type": "low",
-       "time": "9:25 pm",
-       "height_m": 1.39
-      }
-     ],
      "2026-12-18": [
       {
        "type": "high",
@@ -3952,94 +4014,83 @@
        "time": "8:48 pm",
        "height_m": 3.55
       }
+     ],
+     "2026-12-24": [
+      {
+       "type": "low",
+       "time": "2:46 am",
+       "height_m": 0.56
+      },
+      {
+       "type": "high",
+       "time": "9:12 am",
+       "height_m": 4.71
+      },
+      {
+       "type": "low",
+       "time": "3:43 pm",
+       "height_m": 0.64
+      },
+      {
+       "type": "high",
+       "time": "9:39 pm",
+       "height_m": 3.6
+      }
      ]
     },
     "windy": {
-     "2026-12-17": {
-      "wind_max": 22,
-      "gust_max": 33,
-      "wind_dir": "ENE"
-     },
      "2026-12-18": {
       "wind_max": 18,
-      "gust_max": 27,
+      "gust_max": 26,
       "wind_dir": "ENE"
      },
      "2026-12-19": {
       "wind_max": 23,
-      "gust_max": 36,
+      "gust_max": 35,
       "wind_dir": "E"
      },
      "2026-12-20": {
       "wind_max": 27,
-      "gust_max": 45,
-      "wind_dir": "SE"
+      "gust_max": 44,
+      "wind_dir": "ESE"
      },
      "2026-12-21": {
       "wind_max": 28,
       "gust_max": 44,
       "wind_dir": "E"
-     }
-    },
-    "seabreeze": {
-     "2026-12-17": {
-      "wind_max": 24,
-      "wind_dir": "ENE",
-      "wave_m": 0.8
-     },
-     "2026-12-18": {
-      "wind_max": 22,
-      "wind_dir": "ENE",
-      "wave_m": 0.8
-     },
-     "2026-12-19": {
-      "wind_max": 30,
-      "wind_dir": "E",
-      "wave_m": 1.1
-     },
-     "2026-12-20": {
-      "wind_max": 35,
-      "wind_dir": "ESE",
-      "wave_m": 1.5
-     },
-     "2026-12-21": {
-      "wind_max": 33,
-      "wind_dir": "E",
-      "wave_m": 1.4
      },
      "2026-12-22": {
-      "wind_max": 30,
-      "wind_dir": "E",
-      "wave_m": 1.1
-     },
-     "2026-12-23": {
-      "wind_max": 24,
-      "wind_dir": "E",
-      "wave_m": 0.9
+      "wind_max": 25,
+      "gust_max": 37,
+      "wind_dir": "E"
      }
     },
-    "seabreeze_place": "Gladstone",
     "windfinder": {
-     "2026-12-17": {
-      "wind_max": 22,
-      "gust_max": 22,
-      "wind_dir": "ENE",
-      "wave_m": 0.8
-     },
      "2026-12-18": {
       "wind_max": 22,
       "gust_max": 25,
       "wind_dir": "ENE",
       "wave_m": 0.8
+     },
+     "2026-12-19": {
+      "wind_max": 25,
+      "gust_max": 29,
+      "wind_dir": "E",
+      "wave_m": 1.0
      }
     },
     "windfinder_place": "Gladstone (Tide)"
    }
   ],
-  "fetched": "2026-12-17T12:41:30Z"
+  "problems": [
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/gladstone-qld-4680"
+  ],
+  "fetched": "2026-12-17T15:46:26Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7g81n/observations",
-  "bom": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7g81n/forecasts/daily"
+  "bom": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7g81n/forecasts/daily",
+  "ecmwf": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-23.843&longitude=151.256&models=ecmwf_ifs&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_direc",
+  "icon": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-23.843&longitude=151.256&models=icon_seamless&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_d"
  }
 }
