@@ -1,6 +1,6 @@
 {
  "id": "townsville",
- "generated": "2026-12-17T14:09:44Z",
+ "generated": "2026-12-17T14:20:50Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-17T14:09:21Z"
+   "fetched": "2026-12-17T14:20:23Z"
   },
   {
    "source": "weatherzone",
@@ -1226,7 +1226,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-17T14:09:33Z"
+   "fetched": "2026-12-17T14:20:40Z"
   },
   {
    "source": "windy",
@@ -1791,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2026-12-17T14:09:40Z"
+   "fetched": "2026-12-17T14:20:47Z"
   },
   {
    "source": "ecmwf",
@@ -2682,7 +2682,7 @@
      "Light drizzle"
     ]
    },
-   "fetched": "2026-12-17T14:09:40Z"
+   "fetched": "2026-12-17T14:20:47Z"
   },
   {
    "source": "icon",
@@ -3447,7 +3447,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-17T14:09:40Z"
+   "fetched": "2026-12-17T14:20:47Z"
   },
   {
    "source": "foreca",
@@ -3488,9 +3488,9 @@
      "date": "2026-12-21",
      "tmax": 30,
      "tmin": 24,
-     "rain_min": 17.9,
-     "rain_max": 17.9,
-     "rain_text": "17.9 mm",
+     "rain_min": 17.2,
+     "rain_max": 17.2,
+     "rain_text": "17.2 mm",
      "chance": null,
      "text": "Cloudy and showers"
     },
@@ -3498,9 +3498,9 @@
      "date": "2026-12-22",
      "tmax": 29,
      "tmin": 25,
-     "rain_min": 39,
-     "rain_max": 39,
-     "rain_text": "39 mm",
+     "rain_min": 36.4,
+     "rain_max": 36.4,
+     "rain_text": "36.4 mm",
      "chance": null,
      "text": "Overcast and rain"
     },
@@ -3508,9 +3508,9 @@
      "date": "2026-12-23",
      "tmax": 30,
      "tmin": 25,
-     "rain_min": 4.5,
-     "rain_max": 4.5,
-     "rain_text": "4.5 mm",
+     "rain_min": 3.2,
+     "rain_max": 3.2,
+     "rain_text": "3.2 mm",
      "chance": null,
      "text": "Partly cloudy, possible thunderstorms with rain"
     },
@@ -3686,26 +3686,26 @@
      0,
      0,
      0,
+     0.01,
+     0,
+     0,
+     0.01,
+     0,
      0.02,
+     0.03,
      0.04,
-     0.05,
-     0.05,
-     0.07,
+     0.09,
+     0.14,
+     0.02,
      0.08,
-     0.13,
-     0.13,
-     0.19,
+     0.08,
+     0.03,
      0.07,
-     0.21,
-     0.51,
-     0.43,
-     0.15,
+     0.03,
      0.06,
      0.16,
-     0.12,
-     0.13,
-     0.04,
-     0.14
+     0.21,
+     0.15
     ],
     "text": [
      "Partly cloudy and light rain",
@@ -3732,33 +3732,33 @@
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Partly cloudy",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
      "Clear",
      "Clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Mostly clear",
-     "Partly cloudy and light rain",
-     "Mostly clear",
-     "Partly cloudy and light rain",
-     "Partly cloudy and light rain",
-     "Partly cloudy and light rain",
-     "Partly cloudy and light rain",
      "Partly cloudy and light rain",
      "Partly cloudy, possible thunderstorms with rain",
-     "Partly cloudy and light rain",
-     "Partly cloudy and showers",
-     "Partly cloudy and showers",
-     "Partly cloudy and light rain",
-     "Partly cloudy and light rain",
-     "Partly cloudy and light rain",
+     "Mostly clear",
      "Partly cloudy and light rain",
      "Partly cloudy and light rain",
      "Partly cloudy",
-     "Partly cloudy and light rain"
+     "Partly cloudy and light rain",
+     "Cloudy",
+     "Cloudy and light rain",
+     "Cloudy and light rain",
+     "Cloudy and light rain",
+     "Cloudy and light rain"
     ]
    },
-   "fetched": "2026-12-17T14:09:44Z"
+   "fetched": "2026-12-17T14:20:50Z"
   }
  ],
  "observations": {
@@ -3960,44 +3960,6 @@
       "wind_dir": "E"
      }
     },
-    "seabreeze": {
-     "2026-12-18": {
-      "wind_max": 22,
-      "wind_dir": "NE",
-      "wave_m": 0.4
-     },
-     "2026-12-19": {
-      "wind_max": 22,
-      "wind_dir": "NE",
-      "wave_m": 0.5
-     },
-     "2026-12-20": {
-      "wind_max": 26,
-      "wind_dir": "E",
-      "wave_m": 0.6
-     },
-     "2026-12-21": {
-      "wind_max": 26,
-      "wind_dir": "E",
-      "wave_m": 0.6
-     },
-     "2026-12-22": {
-      "wind_max": 22,
-      "wind_dir": "ESE",
-      "wave_m": 0.5
-     },
-     "2026-12-23": {
-      "wind_max": 22,
-      "wind_dir": "ENE",
-      "wave_m": 0.4
-     },
-     "2026-12-24": {
-      "wind_max": 22,
-      "wind_dir": "ENE",
-      "wave_m": 0.4
-     }
-    },
-    "seabreeze_place": "Townsville",
     "windfinder": {
      "2026-12-18": {
       "wind_max": 22,
@@ -4239,44 +4201,6 @@
       "wind_dir": "E"
      }
     },
-    "seabreeze": {
-     "2026-12-18": {
-      "wind_max": 22,
-      "wind_dir": "NE",
-      "wave_m": 0.4
-     },
-     "2026-12-19": {
-      "wind_max": 22,
-      "wind_dir": "NE",
-      "wave_m": 0.5
-     },
-     "2026-12-20": {
-      "wind_max": 26,
-      "wind_dir": "E",
-      "wave_m": 0.6
-     },
-     "2026-12-21": {
-      "wind_max": 26,
-      "wind_dir": "E",
-      "wave_m": 0.6
-     },
-     "2026-12-22": {
-      "wind_max": 22,
-      "wind_dir": "ESE",
-      "wave_m": 0.5
-     },
-     "2026-12-23": {
-      "wind_max": 22,
-      "wind_dir": "ENE",
-      "wave_m": 0.4
-     },
-     "2026-12-24": {
-      "wind_max": 22,
-      "wind_dir": "ENE",
-      "wave_m": 0.4
-     }
-    },
-    "seabreeze_place": "Townsville",
     "windfinder": {
      "2026-12-18": {
       "wind_max": 22,
@@ -4294,7 +4218,10 @@
     "windfinder_place": "Townsville_1"
    }
   ],
-  "fetched": "2026-12-17T14:09:18Z"
+  "problems": [
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/townsville-qld-4810"
+  ],
+  "fetched": "2026-12-17T14:20:20Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/rk86kv/observations",

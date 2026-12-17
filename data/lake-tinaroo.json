@@ -1,6 +1,6 @@
 {
  "id": "lake-tinaroo",
- "generated": "2026-12-17T14:10:16Z",
+ "generated": "2026-12-17T14:21:21Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-17T14:09:54Z"
+   "fetched": "2026-12-17T14:21:00Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Mostly cloudy"
     ]
    },
-   "fetched": "2026-12-17T14:10:06Z"
+   "fetched": "2026-12-17T14:21:10Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-17T14:10:13Z"
+   "fetched": "2026-12-17T14:21:17Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Light drizzle"
     ]
    },
-   "fetched": "2026-12-17T14:10:13Z"
+   "fetched": "2026-12-17T14:21:17Z"
   },
   {
    "source": "icon",
@@ -3448,7 +3448,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-17T14:10:13Z"
+   "fetched": "2026-12-17T14:21:17Z"
   },
   {
    "source": "foreca",
@@ -3660,30 +3660,30 @@
      47
     ],
     "mm": [
-     0.01,
-     0.02,
-     0.05,
      0.03,
      0.01,
-     0.02,
-     0.05,
-     0.06,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.04,
      0.1,
-     0.12,
-     0.14,
-     0.18,
-     0.19,
-     0.2,
-     0.22,
-     0.22,
-     0.13,
-     0.11,
+     0.17,
+     0.1,
+     0.07,
+     0.08,
+     0.15,
+     0.17,
+     0.27,
+     0.5,
+     0.29,
+     0.1,
+     0.07,
      0.09,
-     0.05,
-     0.03,
-     0.03,
      0.04,
-     0.04,
+     0.06,
+     0.09,
      0.07,
      0.08,
      0.06,
@@ -3712,11 +3712,12 @@
     "text": [
      "Cloudy",
      "Cloudy",
+     "Partly cloudy",
+     "Fog",
+     "Fog",
+     "Fog",
      "Cloudy",
-     "Fog",
-     "Fog",
-     "Fog",
-     "Overcast",
+     "Partly cloudy",
      "Cloudy and light rain",
      "Overcast and light rain",
      "Partly cloudy and light rain",
@@ -3725,12 +3726,35 @@
      "Partly cloudy and light rain",
      "Partly cloudy and light rain",
      "Partly cloudy and light rain",
+     "Partly cloudy and showers",
      "Partly cloudy and light rain",
      "Partly cloudy and light rain",
      "Partly cloudy and light rain",
      "Partly cloudy and light rain",
+     "Overcast",
+     "Overcast and light rain",
+     "Cloudy and light rain",
+     "Cloudy and light rain",
+     "Overcast and light rain",
+     "Cloudy and light rain",
+     "Cloudy and light rain",
+     "Fog",
+     "Fog",
+     "Fog",
+     "Cloudy",
+     "Overcast",
+     "Overcast and light rain",
      "Partly cloudy and light rain",
-     "Partly cloudy",
+     "Partly cloudy and light rain",
+     "Cloudy and showers",
+     "Overcast, thunderstorms with rain",
+     "Cloudy, thunderstorms with rain",
+     "Cloudy, thunderstorms with rain",
+     "Partly cloudy and showers",
+     "Partly cloudy and showers",
+     "Cloudy and showers",
+     "Cloudy and light rain",
+     "Cloudy",
      "Cloudy",
      "Cloudy",
      "Fog",
@@ -3760,7 +3784,7 @@
      "Fog"
     ]
    },
-   "fetched": "2026-12-17T14:10:16Z"
+   "fetched": "2026-12-17T14:21:21Z"
   }
  ],
  "observations": {
@@ -3829,9 +3853,9 @@
    }
   ],
   "problems": [
-   "Seabreeze: ValueError: no wind and wave graph"
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/lake-tinaroo-qld-4872"
   ],
-  "fetched": "2026-12-17T14:09:51Z"
+  "fetched": "2026-12-17T14:20:57Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/rhzw0c/observations",
