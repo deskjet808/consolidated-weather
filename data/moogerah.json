@@ -1,6 +1,6 @@
 {
  "id": "moogerah",
- "generated": "2026-12-18T19:41:09Z",
+ "generated": "2026-12-18T19:51:24Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-18T19:40:49Z"
+   "fetched": "2026-12-18T19:48:58Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-18T19:40:58Z"
+   "fetched": "2026-12-18T19:49:14Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-18T19:41:05Z"
+   "fetched": "2026-12-18T19:49:21Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Light drizzle"
     ]
    },
-   "fetched": "2026-12-18T19:41:05Z"
+   "fetched": "2026-12-18T19:49:21Z"
   },
   {
    "source": "icon",
@@ -3509,7 +3509,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-18T19:41:05Z"
+   "fetched": "2026-12-18T19:51:21Z"
   },
   {
    "source": "foreca",
@@ -3800,7 +3800,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-18T19:41:09Z"
+   "fetched": "2026-12-18T19:51:24Z"
   }
  ],
  "observations": {
@@ -3856,7 +3856,7 @@
   "problems": [
    "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/moogerah-qld-4309"
   ],
-  "fetched": "2026-12-18T19:40:47Z"
+  "fetched": "2026-12-18T19:48:55Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7h2nz/observations",

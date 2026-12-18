@@ -1,6 +1,6 @@
 {
  "id": "sydney",
- "generated": "2026-12-18T19:41:47Z",
+ "generated": "2026-12-18T19:53:08Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-18T19:41:28Z"
+   "fetched": "2026-12-18T19:51:45Z"
   },
   {
    "source": "weatherzone",
@@ -1226,7 +1226,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-18T19:41:37Z"
+   "fetched": "2026-12-18T19:51:58Z"
   },
   {
    "source": "windy",
@@ -1791,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2026-12-18T19:41:44Z"
+   "fetched": "2026-12-18T19:52:05Z"
   },
   {
    "source": "ecmwf",
@@ -2682,7 +2682,7 @@
      "Heavy drizzle"
     ]
    },
-   "fetched": "2026-12-18T19:41:44Z"
+   "fetched": "2026-12-18T19:53:05Z"
   },
   {
    "source": "icon",
@@ -3512,7 +3512,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-18T19:41:44Z"
+   "fetched": "2026-12-18T19:53:05Z"
   },
   {
    "source": "foreca",
@@ -3799,7 +3799,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-18T19:41:47Z"
+   "fetched": "2026-12-18T19:53:08Z"
   }
  ],
  "observations": {
@@ -4258,7 +4258,7 @@
     "windfinder_place": "Sydney Harbour"
    }
   ],
-  "fetched": "2026-12-18T19:41:26Z"
+  "fetched": "2026-12-18T19:51:43Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r3gx2s/observations",

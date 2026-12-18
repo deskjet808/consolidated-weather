@@ -1,6 +1,6 @@
 {
  "id": "yeppoon",
- "generated": "2026-12-18T19:40:40Z",
+ "generated": "2026-12-18T19:48:48Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-18T19:40:21Z"
+   "fetched": "2026-12-18T19:46:24Z"
   },
   {
    "source": "weatherzone",
@@ -1226,7 +1226,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-18T19:40:30Z"
+   "fetched": "2026-12-18T19:46:37Z"
   },
   {
    "source": "windy",
@@ -1791,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2026-12-18T19:40:37Z"
+   "fetched": "2026-12-18T19:46:44Z"
   },
   {
    "source": "ecmwf",
@@ -2682,7 +2682,7 @@
      "Light drizzle"
     ]
    },
-   "fetched": "2026-12-18T19:40:37Z"
+   "fetched": "2026-12-18T19:48:44Z"
   },
   {
    "source": "icon",
@@ -3508,7 +3508,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-18T19:40:37Z"
+   "fetched": "2026-12-18T19:48:45Z"
   },
   {
    "source": "foreca",
@@ -3799,7 +3799,7 @@
      "Partly cloudy and showers"
     ]
    },
-   "fetched": "2026-12-18T19:40:40Z"
+   "fetched": "2026-12-18T19:48:48Z"
   }
  ],
  "observations": {
@@ -4044,6 +4044,44 @@
       "wind_dir": "ENE"
      }
     },
+    "seabreeze": {
+     "2026-12-19": {
+      "wind_max": 28,
+      "wind_dir": "E",
+      "wave_m": 0.7
+     },
+     "2026-12-20": {
+      "wind_max": 35,
+      "wind_dir": "ESE",
+      "wave_m": 1.1
+     },
+     "2026-12-21": {
+      "wind_max": 33,
+      "wind_dir": "ESE",
+      "wave_m": 1.0
+     },
+     "2026-12-22": {
+      "wind_max": 26,
+      "wind_dir": "E",
+      "wave_m": 0.8
+     },
+     "2026-12-23": {
+      "wind_max": 22,
+      "wind_dir": "ENE",
+      "wave_m": 0.6
+     },
+     "2026-12-24": {
+      "wind_max": 24,
+      "wind_dir": "ENE",
+      "wave_m": 0.7
+     },
+     "2026-12-25": {
+      "wind_max": 30,
+      "wind_dir": "ENE",
+      "wave_m": 0.6
+     }
+    },
+    "seabreeze_place": "Yeppoon",
     "windfinder": {
      "2026-12-19": {
       "wind_max": 22,
@@ -4061,10 +4099,7 @@
     "windfinder_place": "Rosslyn Bay"
    }
   ],
-  "problems": [
-   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/yeppoon-qld-4703"
-  ],
-  "fetched": "2026-12-18T19:40:19Z"
+  "fetched": "2026-12-18T19:46:22Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7ghqk/observations",

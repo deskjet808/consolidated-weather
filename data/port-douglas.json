@@ -1,6 +1,6 @@
 {
  "id": "port-douglas",
- "generated": "2026-12-18T19:39:39Z",
+ "generated": "2026-12-18T19:43:38Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-18T19:39:17Z"
+   "fetched": "2026-12-18T19:43:14Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Heavy shower"
     ]
    },
-   "fetched": "2026-12-18T19:39:28Z"
+   "fetched": "2026-12-18T19:43:27Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-18T19:39:35Z"
+   "fetched": "2026-12-18T19:43:34Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Storms"
     ]
    },
-   "fetched": "2026-12-18T19:39:35Z"
+   "fetched": "2026-12-18T19:43:34Z"
   },
   {
    "source": "icon",
@@ -3509,7 +3509,7 @@
      "Light showers"
     ]
    },
-   "fetched": "2026-12-18T19:39:35Z"
+   "fetched": "2026-12-18T19:43:35Z"
   },
   {
    "source": "foreca",
@@ -3800,7 +3800,7 @@
      "Cloudy and showers"
     ]
    },
-   "fetched": "2026-12-18T19:39:39Z"
+   "fetched": "2026-12-18T19:43:38Z"
   }
  ],
  "observations": {
@@ -4002,6 +4002,44 @@
       "wind_dir": "ESE"
      }
     },
+    "seabreeze": {
+     "2026-12-19": {
+      "wind_max": 19,
+      "wind_dir": "E",
+      "wave_m": 0.6
+     },
+     "2026-12-20": {
+      "wind_max": 19,
+      "wind_dir": "E",
+      "wave_m": 0.5
+     },
+     "2026-12-21": {
+      "wind_max": 19,
+      "wind_dir": "E",
+      "wave_m": 0.6
+     },
+     "2026-12-22": {
+      "wind_max": 19,
+      "wind_dir": "E",
+      "wave_m": 0.5
+     },
+     "2026-12-23": {
+      "wind_max": 19,
+      "wind_dir": "ENE",
+      "wave_m": 0.6
+     },
+     "2026-12-24": {
+      "wind_max": 17,
+      "wind_dir": "ENE",
+      "wave_m": 0.5
+     },
+     "2026-12-25": {
+      "wind_max": 19,
+      "wind_dir": "ENE",
+      "wave_m": 0.4
+     }
+    },
+    "seabreeze_place": "Port Douglas",
     "windfinder": {
      "2026-12-19": {
       "wind_max": 18,
@@ -4243,6 +4281,44 @@
       "wind_dir": "ESE"
      }
     },
+    "seabreeze": {
+     "2026-12-19": {
+      "wind_max": 19,
+      "wind_dir": "E",
+      "wave_m": 0.6
+     },
+     "2026-12-20": {
+      "wind_max": 19,
+      "wind_dir": "E",
+      "wave_m": 0.5
+     },
+     "2026-12-21": {
+      "wind_max": 19,
+      "wind_dir": "E",
+      "wave_m": 0.6
+     },
+     "2026-12-22": {
+      "wind_max": 19,
+      "wind_dir": "E",
+      "wave_m": 0.5
+     },
+     "2026-12-23": {
+      "wind_max": 19,
+      "wind_dir": "ENE",
+      "wave_m": 0.6
+     },
+     "2026-12-24": {
+      "wind_max": 17,
+      "wind_dir": "ENE",
+      "wave_m": 0.5
+     },
+     "2026-12-25": {
+      "wind_max": 19,
+      "wind_dir": "ENE",
+      "wave_m": 0.4
+     }
+    },
+    "seabreeze_place": "Port Douglas",
     "windfinder": {
      "2026-12-19": {
       "wind_max": 18,
@@ -4260,10 +4336,7 @@
     "windfinder_place": "Fourmile Beach"
    }
   ],
-  "problems": [
-   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/port-douglas-qld-4877"
-  ],
-  "fetched": "2026-12-18T19:39:16Z"
+  "fetched": "2026-12-18T19:43:11Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/rjp6nn/observations",
