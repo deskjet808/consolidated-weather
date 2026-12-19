@@ -1,6 +1,6 @@
 {
  "id": "brisbane-airport",
- "generated": "2026-12-19T18:47:26Z",
+ "generated": "2026-12-19T18:59:36Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-19T18:46:02Z"
+   "fetched": "2026-12-19T18:57:55Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Chance shower"
     ]
    },
-   "fetched": "2026-12-19T18:46:15Z"
+   "fetched": "2026-12-19T18:58:06Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-19T18:46:22Z"
+   "fetched": "2026-12-19T18:58:12Z"
   },
   {
    "source": "ecmwf",
@@ -3791,7 +3791,7 @@
      "Overcast and showers"
     ]
    },
-   "fetched": "2026-12-19T18:47:26Z"
+   "fetched": "2026-12-19T18:59:36Z"
   }
  ],
  "observations": {
@@ -3810,6 +3810,8 @@
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7huht/observations",
-  "bom": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7huht/forecasts/daily"
+  "bom": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7huht/forecasts/daily",
+  "ecmwf": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-27.392&longitude=153.13&models=ecmwf_ifs&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_direct",
+  "icon": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-27.392&longitude=153.13&models=icon_seamless&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_di"
  }
 }

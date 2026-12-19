@@ -1,6 +1,6 @@
 {
  "id": "agnes-water",
- "generated": "2026-12-19T18:49:08Z",
+ "generated": "2026-12-19T19:01:38Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-19T18:47:46Z"
+   "fetched": "2026-12-19T18:59:55Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Slight chance shower"
     ]
    },
-   "fetched": "2026-12-19T18:47:57Z"
+   "fetched": "2026-12-19T19:00:07Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-19T18:48:04Z"
+   "fetched": "2026-12-19T19:00:14Z"
   },
   {
    "source": "ecmwf",
@@ -3605,9 +3605,8 @@
     }
    ],
    "hourly": {
-    "start": "2026-12-20T04",
+    "start": "2026-12-20T05",
     "temp": [
-     21,
      21,
      21,
      22,
@@ -3653,7 +3652,6 @@
      22
     ],
     "chance": [
-     70,
      73,
      76,
      80,
@@ -3699,7 +3697,6 @@
      87
     ],
     "mm": [
-     1.02,
      0.19,
      0.16,
      0.43,
@@ -3745,7 +3742,6 @@
      0.67
     ],
     "text": [
-     "Partly cloudy and showers",
      "Cloudy and light rain",
      "Overcast and light rain",
      "Overcast and showers",
@@ -3791,7 +3787,7 @@
      "Overcast and showers"
     ]
    },
-   "fetched": "2026-12-19T18:49:08Z"
+   "fetched": "2026-12-19T19:01:38Z"
   }
  ],
  "observations": {
@@ -4326,10 +4322,15 @@
     "windfinder_place": "Town of 1770 / Agnes Water"
    }
   ],
-  "fetched": "2026-12-19T18:47:44Z"
+  "problems": [
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/agnes-water-qld-4677"
+  ],
+  "fetched": "2026-12-19T18:59:53Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7sn28/observations",
-  "bom": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7sn28/forecasts/daily"
+  "bom": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7sn28/forecasts/daily",
+  "ecmwf": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-24.211&longitude=151.903&models=ecmwf_ifs&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_direc",
+  "icon": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-24.211&longitude=151.903&models=icon_seamless&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_d"
  }
 }

@@ -1,6 +1,6 @@
 {
  "id": "manly",
- "generated": "2026-12-19T18:39:04Z",
+ "generated": "2026-12-19T18:51:57Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-19T18:38:41Z"
+   "fetched": "2026-12-19T18:50:13Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Chance shower"
     ]
    },
-   "fetched": "2026-12-19T18:38:54Z"
+   "fetched": "2026-12-19T18:50:27Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-19T18:39:01Z"
+   "fetched": "2026-12-19T18:50:33Z"
   },
   {
    "source": "ecmwf",
@@ -3791,7 +3791,7 @@
      "Overcast and rain"
     ]
    },
-   "fetched": "2026-12-19T18:39:04Z"
+   "fetched": "2026-12-19T18:51:57Z"
   }
  ],
  "observations": {
@@ -4048,10 +4048,15 @@
     "windfinder_place": "Manly Harbour"
    }
   ],
-  "fetched": "2026-12-19T18:38:39Z"
+  "problems": [
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/manly-qld-4179"
+  ],
+  "fetched": "2026-12-19T18:50:11Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7hgvf/observations",
-  "bom": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7hgvf/forecasts/daily"
+  "bom": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7hgvf/forecasts/daily",
+  "ecmwf": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-27.455&longitude=153.188&models=ecmwf_ifs&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_direc",
+  "icon": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-27.455&longitude=153.188&models=icon_seamless&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_d"
  }
 }
