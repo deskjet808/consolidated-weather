@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:14:01Z",
+ "updated": "2026-12-20T00:10:57Z",
  "score_days": 60,
  "rain_mm": 1.0,
  "said_rain": 50,
@@ -26563,7 +26563,7 @@
       },
       "min": {
        "n": 60,
-       "off": 1.04,
+       "off": 1.05,
        "lean": 0.52,
        "within2": 53,
        "worst": 2.7
@@ -26571,9 +26571,9 @@
       "rain": {
        "n": 59,
        "hit": 18,
-       "false_alarm": 9,
+       "false_alarm": 10,
        "missed": 3,
-       "dry_right": 29
+       "dry_right": 28
       },
       "wind": {
        "n": 59,
@@ -28582,17 +28582,17 @@
        },
        "min": {
         "n": 14,
-        "off": 1.41,
-        "lean": 0.87,
+        "off": 1.43,
+        "lean": 0.89,
         "within2": 10,
         "worst": 2.3
        },
        "rain": {
         "n": 13,
         "hit": 2,
-        "false_alarm": 1,
+        "false_alarm": 2,
         "missed": 0,
-        "dry_right": 10
+        "dry_right": 9
        },
        "wind": {
         "n": 13,
