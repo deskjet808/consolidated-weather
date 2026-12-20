@@ -1,6 +1,6 @@
 {
  "id": "cairns",
- "generated": "2026-12-20T12:01:59Z",
+ "generated": "2026-12-20T15:12:49Z",
  "sources": [
   {
    "source": "bom",
@@ -96,16 +96,6 @@
    "url": "https://www.willyweather.com.au/qld/far-north/cairns.html",
    "days": [
     {
-     "date": "2026-12-20",
-     "tmax": 33,
-     "tmin": 25,
-     "rain_min": 1,
-     "rain_max": 10,
-     "rain_text": "1–10 mm",
-     "chance": 70,
-     "text": "Shower or two"
-    },
-    {
      "date": "2026-12-21",
      "tmax": 33,
      "tmin": 25,
@@ -164,35 +154,21 @@
      "rain_text": "10–35 mm",
      "chance": 85,
      "text": "Showers"
+    },
+    {
+     "date": "2026-12-27",
+     "tmax": 34,
+     "tmin": 26,
+     "rain_min": 10,
+     "rain_max": 35,
+     "rain_text": "10–35 mm",
+     "chance": 80,
+     "text": "Showers"
     }
    ],
    "hourly": {
-    "start": "2026-12-20T00",
+    "start": "2026-12-21T00",
     "temp": [
-     26.7,
-     26.4,
-     26.3,
-     26,
-     25.7,
-     25.3,
-     25,
-     26.5,
-     28.4,
-     29.8,
-     31.3,
-     32.4,
-     31.9,
-     32.7,
-     32.9,
-     31.9,
-     31.3,
-     30.6,
-     29.3,
-     28.2,
-     27.5,
-     27.1,
-     26.9,
-     26.6,
      26.5,
      26.1,
      26,
@@ -336,34 +312,12 @@
      28.5,
      28.2,
      28.2,
-     27.9
+     27.9,
+     27.5,
+     25.8
     ],
     "chance": [
      null,
-     15,
-     15,
-     15,
-     10,
-     10,
-     10,
-     15,
-     15,
-     15,
-     25,
-     25,
-     25,
-     30,
-     30,
-     30,
-     25,
-     25,
-     25,
-     10,
-     10,
-     10,
-     15,
-     15,
-     15,
      25,
      25,
      25,
@@ -506,31 +460,11 @@
      40,
      40,
      40,
-     40
+     40,
+     40,
+     null
     ],
     "mm": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      null,
      null,
      null,
@@ -824,48 +758,16 @@
      null,
      null,
      null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
      null
     ]
    },
-   "fetched": "2026-12-20T12:01:37Z"
+   "fetched": "2026-12-20T15:11:06Z"
   },
   {
    "source": "weatherzone",
    "name": "Weatherzone",
    "url": "https://www.weatherzone.com/au/qld/north-coast-and-tableland/cairns",
    "days": [
-    {
-     "date": "2026-12-20",
-     "tmax": 33,
-     "tmin": 25,
-     "rain_min": 1,
-     "rain_max": 5,
-     "rain_text": "1-5mm",
-     "chance": 80,
-     "text": "Late shower"
-    },
     {
      "date": "2026-12-21",
      "tmax": 33,
@@ -925,15 +827,21 @@
      "rain_text": "20-40mm",
      "chance": 90,
      "text": "Possible thunderstorm"
+    },
+    {
+     "date": "2026-12-27",
+     "tmax": 32,
+     "tmin": 25,
+     "rain_min": 20,
+     "rain_max": 40,
+     "rain_text": "20-40mm",
+     "chance": 90,
+     "text": "Heavy rain"
     }
    ],
    "hourly": {
-    "start": "2026-12-20T22",
+    "start": "2026-12-21T02",
     "temp": [
-     25.5,
-     25.2,
-     25,
-     24.7,
      24.5,
      24.3,
      24.1,
@@ -1001,13 +909,13 @@
      27.7,
      26.7,
      26.1,
-     25.8
+     25.8,
+     25.6,
+     25.3,
+     25.2,
+     25
     ],
     "chance": [
-     12,
-     11,
-     30,
-     50,
      7,
      21,
      24,
@@ -1075,13 +983,13 @@
      16,
      30,
      10,
-     10
+     10,
+     9,
+     10,
+     11,
+     23
     ],
     "mm": [
-     0,
-     0,
-     0.1,
-     0.1,
      0,
      0,
      0,
@@ -1149,13 +1057,13 @@
      0.1,
      0.2,
      0,
+     0,
+     0,
+     0,
+     0,
      0
     ],
     "text": [
-     "Mostly cloudy",
-     "Mostly cloudy",
-     "Mostly cloudy",
-     "Slight chance storm",
      "Mostly cloudy",
      "Mostly cloudy",
      "Mostly cloudy",
@@ -1223,10 +1131,14 @@
      "Mostly clear",
      "Mostly clear",
      "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear",
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-20T12:01:48Z"
+   "fetched": "2026-12-20T15:11:19Z"
   },
   {
    "source": "windy",
@@ -1234,22 +1146,9 @@
    "url": "https://www.windy.com/-16.919/145.779",
    "days": [
     {
-     "date": "2026-12-20",
-     "tmax": 30.3,
-     "tmin": 26.2,
-     "rain_min": 5.9,
-     "rain_max": 5.9,
-     "rain_text": "5.9 mm",
-     "chance": null,
-     "text": null,
-     "wind_max": 13,
-     "gust_max": 24,
-     "wind_dir": "SE"
-    },
-    {
      "date": "2026-12-21",
-     "tmax": 29.6,
-     "tmin": 25,
+     "tmax": 29.5,
+     "tmin": 24.4,
      "rain_min": 11.1,
      "rain_max": 11.1,
      "rain_text": "11.1 mm",
@@ -1261,28 +1160,28 @@
     },
     {
      "date": "2026-12-22",
-     "tmax": 28.1,
-     "tmin": 24.7,
+     "tmax": 28,
+     "tmin": 24.6,
      "rain_min": 12.5,
      "rain_max": 12.5,
      "rain_text": "12.5 mm",
      "chance": null,
      "text": null,
-     "wind_max": 13,
+     "wind_max": 12,
      "gust_max": 24,
      "wind_dir": "SE"
     },
     {
      "date": "2026-12-23",
      "tmax": 32.2,
-     "tmin": 23.9,
+     "tmin": 24,
      "rain_min": 1.9,
      "rain_max": 1.9,
      "rain_text": "1.9 mm",
      "chance": null,
      "text": null,
      "wind_max": 14,
-     "gust_max": 29,
+     "gust_max": 30,
      "wind_dir": "ESE"
     },
     {
@@ -1295,95 +1194,84 @@
      "chance": null,
      "text": null,
      "wind_max": 10,
-     "gust_max": 23,
+     "gust_max": 24,
+     "wind_dir": "NNE"
+    },
+    {
+     "date": "2026-12-25",
+     "tmax": 33.3,
+     "tmin": 26,
+     "rain_min": 6.1,
+     "rain_max": 6.1,
+     "rain_text": "6.1 mm",
+     "chance": null,
+     "text": null,
+     "wind_max": 11,
+     "gust_max": 28,
      "wind_dir": "NNE"
     }
    ],
    "point": "mblue model",
    "hourly": {
-    "start": "2026-12-20T01",
+    "start": "2026-12-21T01",
     "temp": [
-     26.8,
-     26.8,
-     26.7,
-     26.7,
-     26.5,
-     26.4,
-     26.2,
-     27.2,
-     28.2,
-     29.2,
-     29.5,
-     29.9,
-     30.2,
-     30.2,
-     30.3,
-     30.3,
-     29.4,
-     28.6,
-     27.7,
-     27.4,
-     27,
-     26.7,
-     26.4,
-     26.2,
-     25.9,
-     25.6,
-     25.3,
      25,
-     25.7,
-     26.3,
-     27,
-     27.9,
-     28.7,
-     29.6,
-     29.4,
+     24.8,
+     24.6,
+     24.4,
+     25.2,
+     25.9,
+     26.7,
+     27.6,
+     28.6,
+     29.5,
+     29.3,
      29.1,
      28.9,
      28.5,
      28.1,
      27.7,
-     27.3,
+     27.2,
      26.8,
-     26.4,
+     26.3,
      26.2,
-     26.1,
+     26,
      25.9,
      25.7,
      25.5,
      25.3,
      25.1,
-     24.9,
-     24.7,
-     25.2,
-     25.7,
-     26.2,
-     26.8,
-     27.5,
-     28.1,
+     24.8,
+     24.6,
+     25.1,
+     25.6,
+     26.1,
+     26.7,
+     27.4,
      28,
      28,
-     27.9,
+     28,
+     28,
      27.8,
-     27.6,
+     27.7,
      27.5,
-     27.1,
+     27.2,
      26.8,
-     26.4,
-     26.2,
-     26,
-     25.8,
-     25.5,
+     26.5,
+     26.3,
+     26.1,
+     25.9,
+     25.6,
      25.2,
      24.9,
      24.6,
-     24.2,
-     23.9,
-     24.8,
-     25.6,
-     26.5,
+     24.3,
+     24,
+     24.9,
+     25.7,
+     26.6,
      28.2,
-     29.8,
+     29.9,
      31.5,
      31.7,
      32,
@@ -1392,12 +1280,12 @@
      31.1,
      30.5,
      29.6,
-     28.8,
-     27.9,
-     27.5,
-     27,
-     26.6,
-     26.3,
+     28.7,
+     27.8,
+     27.4,
+     26.9,
+     26.5,
+     26.2,
      25.9,
      25.6,
      25.3,
@@ -1410,19 +1298,43 @@
      31.1,
      32.8,
      32.7,
-     32.6,
      32.5,
-     31.8,
-     31,
-     30.3,
-     29.6,
+     32.4,
+     31.7,
+     31.1,
+     30.4,
+     29.7,
      29,
      28.3,
      28,
+     27.8,
+     27.5,
+     27.2,
+     27,
+     26.7,
+     26.5,
+     26.2,
+     26,
+     26.8,
      27.7,
-     27.4,
-     27.4,
-     27.4
+     28.5,
+     29.9,
+     31.3,
+     32.7,
+     32.9,
+     33.1,
+     33.3,
+     32.4,
+     31.5,
+     30.6,
+     30,
+     29.3,
+     28.7,
+     28.3,
+     28,
+     27.6,
+     27.6,
+     27.6
     ],
     "chance": [
      null,
@@ -1547,30 +1459,6 @@
      null
     ],
     "mm": [
-     0,
-     0,
-     0,
-     0.97,
-     0.97,
-     0.97,
-     0.03,
-     0.03,
-     0.03,
-     0.07,
-     0.07,
-     0.07,
-     0.07,
-     0.07,
-     0.07,
-     0.27,
-     0.27,
-     0.27,
-     0.37,
-     0.37,
-     0.37,
-     0.2,
-     0.2,
-     0.2,
      0.1,
      0.1,
      0.1,
@@ -1666,7 +1554,31 @@
      0.8,
      0.3,
      0.3,
-     0.3
+     0.3,
+     0.03,
+     0.03,
+     0.03,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.07,
+     0.07,
+     0.07,
+     1.13,
+     1.13,
+     1.13,
+     0.8,
+     0.8,
+     0.8
     ],
     "text": [
      null,
@@ -1791,7 +1703,7 @@
      null
     ]
    },
-   "fetched": "2026-12-20T12:01:55Z"
+   "fetched": "2026-12-20T15:11:25Z"
   },
   {
    "source": "ecmwf",
@@ -3564,32 +3476,22 @@
    "url": "https://www.foreca.com/en/102172797/cairns/10-day-forecast",
    "days": [
     {
-     "date": "2026-12-20",
-     "tmax": 30,
-     "tmin": 26,
-     "rain_min": 1,
-     "rain_max": 1,
-     "rain_text": "1 mm",
-     "chance": null,
-     "text": "Cloudy and showers"
-    },
-    {
      "date": "2026-12-21",
      "tmax": 30,
      "tmin": 25,
-     "rain_min": 7.2,
-     "rain_max": 7.2,
-     "rain_text": "7.2 mm",
+     "rain_min": 2.5,
+     "rain_max": 2.5,
+     "rain_text": "2.5 mm",
      "chance": null,
-     "text": "Cloudy, thunderstorms with rain"
+     "text": "Cloudy and showers"
     },
     {
      "date": "2026-12-22",
      "tmax": 29,
      "tmin": 24,
-     "rain_min": 13.1,
-     "rain_max": 13.1,
-     "rain_text": "13.1 mm",
+     "rain_min": 21.8,
+     "rain_max": 21.8,
+     "rain_text": "21.8 mm",
      "chance": null,
      "text": "Cloudy, thunderstorms with rain"
     },
@@ -3597,9 +3499,9 @@
      "date": "2026-12-23",
      "tmax": 31,
      "tmin": 24,
-     "rain_min": 5,
-     "rain_max": 5,
-     "rain_text": "5 mm",
+     "rain_min": 7.5,
+     "rain_max": 7.5,
+     "rain_text": "7.5 mm",
      "chance": null,
      "text": "Partly cloudy and showers"
     },
@@ -3607,49 +3509,49 @@
      "date": "2026-12-24",
      "tmax": 31,
      "tmin": 25,
-     "rain_min": 0.1,
-     "rain_max": 0.1,
-     "rain_text": "0.1 mm",
+     "rain_min": 0,
+     "rain_max": 0,
+     "rain_text": "0 mm",
      "chance": null,
-     "text": "Cloudy"
+     "text": "Overcast"
     },
     {
      "date": "2026-12-25",
      "tmax": 31,
-     "tmin": 26,
-     "rain_min": 3.3,
-     "rain_max": 3.3,
-     "rain_text": "3.3 mm",
+     "tmin": 25,
+     "rain_min": 0,
+     "rain_max": 0,
+     "rain_text": "0 mm",
      "chance": null,
-     "text": "Overcast and showers"
+     "text": "Cloudy"
     },
     {
      "date": "2026-12-26",
      "tmax": 30,
-     "tmin": 26,
-     "rain_min": 25.4,
-     "rain_max": 25.4,
-     "rain_text": "25.4 mm",
+     "tmin": 25,
+     "rain_min": 2.8,
+     "rain_max": 2.8,
+     "rain_text": "2.8 mm",
      "chance": null,
-     "text": "Cloudy and showers"
+     "text": "Cloudy, thunderstorms with rain"
     },
     {
      "date": "2026-12-27",
      "tmax": 29,
      "tmin": 25,
-     "rain_min": 14.5,
-     "rain_max": 14.5,
-     "rain_text": "14.5 mm",
+     "rain_min": 3.6,
+     "rain_max": 3.6,
+     "rain_text": "3.6 mm",
      "chance": null,
-     "text": "Cloudy, thunderstorms with rain"
+     "text": "Partly cloudy, possible thunderstorms with rain"
     },
     {
      "date": "2026-12-28",
      "tmax": 30,
      "tmin": 25,
-     "rain_min": 11.6,
-     "rain_max": 11.6,
-     "rain_text": "11.6 mm",
+     "rain_min": 11.7,
+     "rain_max": 11.7,
+     "rain_text": "11.7 mm",
      "chance": null,
      "text": "Cloudy, thunderstorms with rain"
     },
@@ -3657,34 +3559,41 @@
      "date": "2026-12-29",
      "tmax": 30,
      "tmin": 25,
-     "rain_min": 10.7,
-     "rain_max": 10.7,
-     "rain_text": "10.7 mm",
+     "rain_min": 15.2,
+     "rain_max": 15.2,
+     "rain_text": "15.2 mm",
+     "chance": null,
+     "text": "Cloudy and showers"
+    },
+    {
+     "date": "2026-12-30",
+     "tmax": 31,
+     "tmin": 25,
+     "rain_min": 10.1,
+     "rain_max": 10.1,
+     "rain_text": "10.1 mm",
      "chance": null,
      "text": "Cloudy and showers"
     }
    ],
    "hourly": {
-    "start": "2026-12-20T22",
+    "start": "2026-12-21T01",
     "temp": [
-     27,
-     26,
      26,
      26,
      26,
      25,
      25,
      25,
-     25,
      26,
-     27,
+     28,
      29,
      30,
      30,
      30,
      29,
      28,
-     28,
+     29,
      28,
      28,
      27,
@@ -3692,12 +3601,33 @@
      26,
      26,
      26,
-     26
+     26,
+     25,
+     25,
+     25,
+     24,
+     24,
+     24,
+     24,
+     24,
+     25,
+     26,
+     27,
+     27,
+     29,
+     29,
+     27,
+     27,
+     27,
+     27,
+     27,
+     26,
+     26,
+     26,
+     26,
+     25
     ],
     "chance": [
-     29,
-     32,
-     35,
      38,
      41,
      44,
@@ -3720,66 +3650,132 @@
      96,
      96,
      96,
-     96
+     96,
+     96,
+     96,
+     96,
+     97,
+     97,
+     92,
+     87,
+     82,
+     82,
+     81,
+     80,
+     81,
+     82,
+     82,
+     82,
+     83,
+     83,
+     78,
+     73,
+     67,
+     54,
+     41,
+     29,
+     28
     ],
     "mm": [
+     0.1,
+     0.01,
+     0.01,
+     0.02,
+     0.02,
      0.01,
      0,
-     0.01,
-     0.01,
      0,
+     0.05,
+     0.07,
      0.03,
+     0.13,
+     0.78,
+     0.2,
+     0.19,
+     0.03,
+     0.05,
+     0.03,
+     0.06,
+     0.09,
+     0.38,
+     0.19,
      0.04,
+     0.01,
+     0.05,
+     0.55,
+     1.23,
+     0.69,
+     0.35,
+     0.15,
+     0.19,
+     0.61,
+     0.8,
+     0.76,
+     0.68,
+     0.5,
+     0.41,
+     5.61,
+     6.24,
+     1.37,
+     0.71,
+     0.27,
+     0.53,
+     0.05,
      0.02,
      0,
-     0.01,
-     0.01,
-     0,
-     0.15,
-     0.08,
-     0.55,
-     1.12,
-     0.88,
-     1.03,
-     0.54,
-     0.18,
-     0.32,
-     0.3,
-     0.24,
-     0.34,
-     0.41,
-     0.44
+     0.01
     ],
     "text": [
+     "Cloudy and light rain",
      "Cloudy",
-     "Cloudy",
-     "Cloudy",
-     "Cloudy",
-     "Partly cloudy",
      "Cloudy",
      "Cloudy",
      "Cloudy",
      "Cloudy",
      "Cloudy",
-     "Partly cloudy",
      "Cloudy",
      "Cloudy and light rain",
+     "Cloudy and light rain",
+     "Partly cloudy",
      "Cloudy and light rain",
      "Cloudy and showers",
+     "Cloudy and light rain",
+     "Cloudy and light rain",
+     "Cloudy",
+     "Cloudy and light rain",
+     "Cloudy",
+     "Overcast and light rain",
+     "Overcast and light rain",
+     "Cloudy and showers",
+     "Overcast and light rain",
+     "Overcast",
+     "Overcast",
+     "Cloudy",
+     "Overcast and showers",
+     "Overcast and rain",
+     "Cloudy and showers",
+     "Overcast and showers",
+     "Overcast and light rain",
+     "Cloudy and light rain",
+     "Overcast and showers",
+     "Overcast and showers",
+     "Overcast and showers",
+     "Overcast and showers",
+     "Overcast and showers",
      "Cloudy, thunderstorms with rain",
-     "Overcast and showers",
+     "Cloudy, thunderstorms with rain",
+     "Overcast and rain",
      "Partly cloudy and showers",
-     "Overcast and showers",
-     "Overcast and light rain",
-     "Overcast and showers",
-     "Overcast and showers",
-     "Overcast and light rain",
-     "Overcast and showers",
-     "Overcast and showers",
-     "Overcast and showers"
+     "Cloudy and showers",
+     "Partly cloudy and light rain",
+     "Cloudy and showers",
+     "Partly cloudy",
+     "Mostly clear",
+     "Mostly clear",
+     "Mostly clear"
     ]
    },
-   "fetched": "2026-12-20T12:01:59Z"
+   "fetched": "2026-12-20T15:12:49Z"
   }
  ],
  "observations": {
@@ -3804,23 +3800,6 @@
     "kind": "inlet",
     "spot": "Cairns Boat Ramp (Fearnley Street)",
     "tides": {
-     "2026-12-20": [
-      {
-       "type": "high",
-       "time": "6:39 am",
-       "height_m": 2.56
-      },
-      {
-       "type": "low",
-       "time": "12:20 pm",
-       "height_m": 1.38
-      },
-      {
-       "type": "high",
-       "time": "6:07 pm",
-       "height_m": 2.36
-      }
-     ],
      "2026-12-21": [
       {
        "type": "low",
@@ -3952,85 +3931,69 @@
        "time": "10:56 pm",
        "height_m": 2.15
       }
+     ],
+     "2026-12-27": [
+      {
+       "type": "low",
+       "time": "5:02 am",
+       "height_m": 0.51
+      },
+      {
+       "type": "high",
+       "time": "12:03 pm",
+       "height_m": 3.13
+      },
+      {
+       "type": "low",
+       "time": "6:16 pm",
+       "height_m": 1.22
+      },
+      {
+       "type": "high",
+       "time": "11:56 pm",
+       "height_m": 2.03
+      }
      ]
     },
     "windy": {
-     "2026-12-20": {
-      "wind_max": 13,
-      "gust_max": 24,
-      "wind_dir": "ESE"
-     },
      "2026-12-21": {
       "wind_max": 15,
       "gust_max": 34,
       "wind_dir": "SE"
      },
      "2026-12-22": {
-      "wind_max": 13,
-      "gust_max": 23,
+      "wind_max": 12,
+      "gust_max": 24,
       "wind_dir": "SE"
      },
      "2026-12-23": {
       "wind_max": 14,
-      "gust_max": 31,
+      "gust_max": 32,
       "wind_dir": "ESE"
      },
      "2026-12-24": {
       "wind_max": 10,
       "gust_max": 22,
       "wind_dir": "NNE"
-     }
-    },
-    "seabreeze": {
-     "2026-12-20": {
-      "wind_max": 19,
-      "wind_dir": "ESE",
-      "wave_m": 1.0
-     },
-     "2026-12-21": {
-      "wind_max": 20,
-      "wind_dir": "SE",
-      "wave_m": 1.1
-     },
-     "2026-12-22": {
-      "wind_max": 17,
-      "wind_dir": "SE",
-      "wave_m": 0.9
-     },
-     "2026-12-23": {
-      "wind_max": 17,
-      "wind_dir": "E",
-      "wave_m": 1.0
-     },
-     "2026-12-24": {
-      "wind_max": 15,
-      "wind_dir": "NNE",
-      "wave_m": 0.7
      },
      "2026-12-25": {
-      "wind_max": 17,
-      "wind_dir": "ENE",
-      "wave_m": 0.7
-     },
-     "2026-12-26": {
-      "wind_max": 22,
-      "wind_dir": "ESE",
-      "wave_m": 0.6
+      "wind_max": 11,
+      "gust_max": 27,
+      "wind_dir": "NE"
      }
     },
-    "seabreeze_place": "Cairns",
     "windfinder": {
-     "2026-12-20": {
-      "wind_max": 18,
-      "gust_max": 18,
-      "wind_dir": "ESE",
-      "wave_m": 0.9
-     },
      "2026-12-21": {
       "wind_max": 14,
       "gust_max": 22,
       "wind_dir": "SE",
       "wave_m": 0.9
+     },
+     "2026-12-22": {
+      "wind_max": 11,
+      "gust_max": 14,
+      "wind_dir": "ESE",
+      "wave_m": 0.7
      }
     },
     "windfinder_place": "Cairns (Tide)"
@@ -4040,23 +4003,6 @@
     "kind": "ocean",
     "spot": "Cairns Harbour",
     "tides": {
-     "2026-12-20": [
-      {
-       "type": "high",
-       "time": "6:35 am",
-       "height_m": 2.56
-      },
-      {
-       "type": "low",
-       "time": "12:18 pm",
-       "height_m": 1.38
-      },
-      {
-       "type": "high",
-       "time": "6:03 pm",
-       "height_m": 2.36
-      }
-     ],
      "2026-12-21": [
       {
        "type": "low",
@@ -4188,14 +4134,31 @@
        "time": "10:52 pm",
        "height_m": 2.15
       }
+     ],
+     "2026-12-27": [
+      {
+       "type": "low",
+       "time": "5:00 am",
+       "height_m": 0.51
+      },
+      {
+       "type": "high",
+       "time": "11:59 am",
+       "height_m": 3.13
+      },
+      {
+       "type": "low",
+       "time": "6:14 pm",
+       "height_m": 1.22
+      },
+      {
+       "type": "high",
+       "time": "11:52 pm",
+       "height_m": 2.03
+      }
      ]
     },
     "swell": {
-     "2026-12-20": {
-      "max_m": 0.7,
-      "dir": "E",
-      "period_s": 7
-     },
      "2026-12-21": {
       "max_m": 0.8,
       "dir": "E",
@@ -4230,95 +4193,67 @@
       "max_m": 0.6,
       "dir": "E",
       "period_s": 7
+     },
+     "2026-12-28": {
+      "max_m": 0.4,
+      "dir": "E",
+      "period_s": 7
      }
     },
     "swell_place": "Gribble Point",
     "windy": {
-     "2026-12-20": {
-      "wind_max": 19,
-      "gust_max": 30,
-      "wind_dir": "SE"
-     },
      "2026-12-21": {
       "wind_max": 21,
       "gust_max": 40,
       "wind_dir": "SE"
      },
      "2026-12-22": {
-      "wind_max": 18,
-      "gust_max": 29,
+      "wind_max": 17,
+      "gust_max": 28,
       "wind_dir": "SE"
      },
      "2026-12-23": {
       "wind_max": 19,
-      "gust_max": 33,
+      "gust_max": 34,
       "wind_dir": "ESE"
      },
      "2026-12-24": {
       "wind_max": 14,
       "gust_max": 27,
       "wind_dir": "NNE"
-     }
-    },
-    "seabreeze": {
-     "2026-12-20": {
-      "wind_max": 19,
-      "wind_dir": "ESE",
-      "wave_m": 1.0
-     },
-     "2026-12-21": {
-      "wind_max": 20,
-      "wind_dir": "SE",
-      "wave_m": 1.1
-     },
-     "2026-12-22": {
-      "wind_max": 17,
-      "wind_dir": "SE",
-      "wave_m": 0.9
-     },
-     "2026-12-23": {
-      "wind_max": 17,
-      "wind_dir": "E",
-      "wave_m": 1.0
-     },
-     "2026-12-24": {
-      "wind_max": 15,
-      "wind_dir": "NNE",
-      "wave_m": 0.7
      },
      "2026-12-25": {
-      "wind_max": 17,
-      "wind_dir": "ENE",
-      "wave_m": 0.7
-     },
-     "2026-12-26": {
-      "wind_max": 22,
-      "wind_dir": "ESE",
-      "wave_m": 0.6
+      "wind_max": 16,
+      "gust_max": 32,
+      "wind_dir": "NNE"
      }
     },
-    "seabreeze_place": "Cairns",
     "windfinder": {
-     "2026-12-20": {
-      "wind_max": 18,
-      "gust_max": 18,
-      "wind_dir": "ESE",
-      "wave_m": 0.9
-     },
      "2026-12-21": {
       "wind_max": 14,
       "gust_max": 22,
       "wind_dir": "SE",
       "wave_m": 0.9
+     },
+     "2026-12-22": {
+      "wind_max": 11,
+      "gust_max": 14,
+      "wind_dir": "ESE",
+      "wave_m": 0.7
      }
     },
     "windfinder_place": "Cairns (Tide)"
    }
   ],
-  "fetched": "2026-12-20T12:01:35Z"
+  "problems": [
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/cairns-qld-4870"
+  ],
+  "fetched": "2026-12-20T15:11:04Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/rhzxtp/observations",
-  "bom": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/rhzxtp/forecasts/daily"
+  "bom": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/rhzxtp/forecasts/daily",
+  "ecmwf": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-16.919&longitude=145.779&models=ecmwf_ifs&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_direc",
+  "icon": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-16.919&longitude=145.779&models=icon_seamless&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_d"
  }
 }
