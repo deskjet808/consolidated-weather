@@ -1,6 +1,6 @@
 {
  "id": "airlie-beach",
- "generated": "2026-12-20T17:11:29Z",
+ "generated": "2026-12-20T17:22:27Z",
  "sources": [
   {
    "source": "bom",
@@ -751,7 +751,7 @@
      null
     ]
    },
-   "fetched": "2026-12-20T17:11:09Z"
+   "fetched": "2026-12-20T17:20:06Z"
   },
   {
    "source": "weatherzone",
@@ -1129,7 +1129,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-20T17:11:19Z"
+   "fetched": "2026-12-20T17:20:17Z"
   },
   {
    "source": "windy",
@@ -1184,8 +1184,8 @@
      "rain_text": "0 mm",
      "chance": null,
      "text": null,
-     "wind_max": 9,
-     "gust_max": 25,
+     "wind_max": 10,
+     "gust_max": 27,
      "wind_dir": "NNE"
     },
     {
@@ -1694,7 +1694,7 @@
      null
     ]
    },
-   "fetched": "2026-12-20T17:11:26Z"
+   "fetched": "2026-12-20T17:20:24Z"
   },
   {
    "source": "ecmwf",
@@ -2585,7 +2585,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-20T17:11:26Z"
+   "fetched": "2026-12-20T17:20:24Z"
   },
   {
    "source": "icon",
@@ -3350,7 +3350,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-20T17:11:26Z"
+   "fetched": "2026-12-20T17:22:24Z"
   },
   {
    "source": "foreca",
@@ -3649,7 +3649,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-20T17:11:29Z"
+   "fetched": "2026-12-20T17:22:27Z"
   }
  ],
  "observations": {
@@ -3841,16 +3841,54 @@
       "wind_dir": "ESE"
      },
      "2026-12-24": {
-      "wind_max": 8,
-      "gust_max": 25,
+      "wind_max": 10,
+      "gust_max": 27,
       "wind_dir": "NNE"
      },
      "2026-12-25": {
-      "wind_max": 14,
-      "gust_max": 33,
+      "wind_max": 13,
+      "gust_max": 32,
       "wind_dir": "ENE"
      }
     },
+    "seabreeze": {
+     "2026-12-21": {
+      "wind_max": 35,
+      "wind_dir": "ESE",
+      "wave_m": 1.0
+     },
+     "2026-12-22": {
+      "wind_max": 28,
+      "wind_dir": "ESE",
+      "wave_m": 0.7
+     },
+     "2026-12-23": {
+      "wind_max": 24,
+      "wind_dir": "ESE",
+      "wave_m": 0.7
+     },
+     "2026-12-24": {
+      "wind_max": 19,
+      "wind_dir": "NE",
+      "wave_m": 0.5
+     },
+     "2026-12-25": {
+      "wind_max": 22,
+      "wind_dir": "ENE",
+      "wave_m": 0.6
+     },
+     "2026-12-26": {
+      "wind_max": 33,
+      "wind_dir": "E",
+      "wave_m": 0.5
+     },
+     "2026-12-27": {
+      "wind_max": 35,
+      "wind_dir": "E",
+      "wave_m": 0.9
+     }
+    },
+    "seabreeze_place": "Airlie Beach",
     "windfinder": {
      "2026-12-21": {
       "wind_max": 29,
@@ -3868,10 +3906,7 @@
     "windfinder_place": "Shute Harbour"
    }
   ],
-  "problems": [
-   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/airlie-beach-qld-4802"
-  ],
-  "fetched": "2026-12-20T17:11:07Z"
+  "fetched": "2026-12-20T17:20:04Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/rk3u8n/observations",

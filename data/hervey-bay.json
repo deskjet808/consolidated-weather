@@ -1,6 +1,6 @@
 {
  "id": "hervey-bay",
- "generated": "2026-12-20T17:09:19Z",
+ "generated": "2026-12-20T17:13:04Z",
  "sources": [
   {
    "source": "bom",
@@ -761,7 +761,7 @@
      null
     ]
    },
-   "fetched": "2026-12-20T17:08:57Z"
+   "fetched": "2026-12-20T17:12:39Z"
   },
   {
    "source": "weatherzone",
@@ -1138,7 +1138,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-20T17:09:08Z"
+   "fetched": "2026-12-20T17:12:54Z"
   },
   {
    "source": "windy",
@@ -1703,7 +1703,7 @@
      null
     ]
    },
-   "fetched": "2026-12-20T17:09:15Z"
+   "fetched": "2026-12-20T17:13:01Z"
   },
   {
    "source": "ecmwf",
@@ -2594,7 +2594,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-20T17:09:15Z"
+   "fetched": "2026-12-20T17:13:01Z"
   },
   {
    "source": "icon",
@@ -3359,7 +3359,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-20T17:09:15Z"
+   "fetched": "2026-12-20T17:13:01Z"
   },
   {
    "source": "foreca",
@@ -3658,7 +3658,7 @@
      "Cloudy and light rain"
     ]
    },
-   "fetched": "2026-12-20T17:09:19Z"
+   "fetched": "2026-12-20T17:13:04Z"
   }
  ],
  "observations": {
@@ -3860,6 +3860,44 @@
       "wind_dir": "ESE"
      }
     },
+    "seabreeze": {
+     "2026-12-21": {
+      "wind_max": 28,
+      "wind_dir": "ESE",
+      "wave_m": 0.4
+     },
+     "2026-12-22": {
+      "wind_max": 24,
+      "wind_dir": "E",
+      "wave_m": 0.3
+     },
+     "2026-12-23": {
+      "wind_max": 22,
+      "wind_dir": "NE",
+      "wave_m": 0.3
+     },
+     "2026-12-24": {
+      "wind_max": 24,
+      "wind_dir": "NNE",
+      "wave_m": 0.4
+     },
+     "2026-12-25": {
+      "wind_max": 33,
+      "wind_dir": "ESE",
+      "wave_m": 0.2
+     },
+     "2026-12-26": {
+      "wind_max": 30,
+      "wind_dir": "E",
+      "wave_m": 0.5
+     },
+     "2026-12-27": {
+      "wind_max": 28,
+      "wind_dir": "ENE",
+      "wave_m": 0.3
+     }
+    },
+    "seabreeze_place": "Hervey Bay",
     "windfinder": {
      "2026-12-21": {
       "wind_max": 25,
@@ -3877,10 +3915,7 @@
     "windfinder_place": "Hervey Bay / Urangan Pier"
    }
   ],
-  "problems": [
-   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/hervey-bay-qld-4655"
-  ],
-  "fetched": "2026-12-20T17:08:56Z"
+  "fetched": "2026-12-20T17:12:36Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7s8ns/observations",
