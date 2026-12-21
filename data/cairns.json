@@ -1,6 +1,6 @@
 {
  "id": "cairns",
- "generated": "2026-12-21T00:25:05Z",
+ "generated": "2026-12-21T00:41:14Z",
  "sources": [
   {
    "source": "bom",
@@ -761,7 +761,7 @@
      null
     ]
    },
-   "fetched": "2026-12-21T00:22:42Z"
+   "fetched": "2026-12-21T00:38:49Z"
   },
   {
    "source": "weatherzone",
@@ -1138,7 +1138,7 @@
      "Mostly cloudy"
     ]
    },
-   "fetched": "2026-12-21T00:22:54Z"
+   "fetched": "2026-12-21T00:39:04Z"
   },
   {
    "source": "windy",
@@ -1155,7 +1155,7 @@
      "chance": null,
      "text": null,
      "wind_max": 15,
-     "gust_max": 30,
+     "gust_max": 31,
      "wind_dir": "SE"
     },
     {
@@ -1703,7 +1703,7 @@
      null
     ]
    },
-   "fetched": "2026-12-21T00:23:01Z"
+   "fetched": "2026-12-21T00:39:10Z"
   },
   {
    "source": "ecmwf",
@@ -2594,7 +2594,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-21T00:25:02Z"
+   "fetched": "2026-12-21T00:39:10Z"
   },
   {
    "source": "icon",
@@ -3420,7 +3420,7 @@
      "Storms"
     ]
    },
-   "fetched": "2026-12-21T00:25:02Z"
+   "fetched": "2026-12-21T00:41:11Z"
   },
   {
    "source": "foreca",
@@ -3691,7 +3691,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-21T00:25:05Z"
+   "fetched": "2026-12-21T00:41:14Z"
   }
  ],
  "observations": {
@@ -3874,18 +3874,18 @@
     "windy": {
      "2026-12-21": {
       "wind_max": 15,
-      "gust_max": 29,
+      "gust_max": 32,
       "wind_dir": "SE"
      },
      "2026-12-22": {
       "wind_max": 11,
-      "gust_max": 25,
-      "wind_dir": "ESE"
+      "gust_max": 24,
+      "wind_dir": "SE"
      },
      "2026-12-23": {
       "wind_max": 14,
-      "gust_max": 26,
-      "wind_dir": "E"
+      "gust_max": 27,
+      "wind_dir": "ENE"
      },
      "2026-12-24": {
       "wind_max": 10,
@@ -4158,7 +4158,7 @@
     "windy": {
      "2026-12-21": {
       "wind_max": 21,
-      "gust_max": 35,
+      "gust_max": 36,
       "wind_dir": "SE"
      },
      "2026-12-22": {
@@ -4237,7 +4237,7 @@
     "windfinder_place": "Cairns (Tide)"
    }
   ],
-  "fetched": "2026-12-21T00:22:40Z"
+  "fetched": "2026-12-21T00:38:47Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/rhzxtp/observations",

@@ -1,6 +1,6 @@
 {
  "id": "cleveland",
- "generated": "2026-12-21T00:19:37Z",
+ "generated": "2026-12-21T00:35:43Z",
  "sources": [
   {
    "source": "bom",
@@ -761,7 +761,7 @@
      null
     ]
    },
-   "fetched": "2026-12-21T00:17:15Z"
+   "fetched": "2026-12-21T00:33:21Z"
   },
   {
    "source": "weatherzone",
@@ -1139,7 +1139,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-21T00:17:26Z"
+   "fetched": "2026-12-21T00:33:33Z"
   },
   {
    "source": "windy",
@@ -1704,7 +1704,7 @@
      null
     ]
    },
-   "fetched": "2026-12-21T00:17:33Z"
+   "fetched": "2026-12-21T00:33:39Z"
   },
   {
    "source": "ecmwf",
@@ -2595,7 +2595,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-21T00:19:33Z"
+   "fetched": "2026-12-21T00:35:40Z"
   },
   {
    "source": "icon",
@@ -3421,7 +3421,7 @@
      "Mostly sunny"
     ]
    },
-   "fetched": "2026-12-21T00:19:33Z"
+   "fetched": "2026-12-21T00:35:40Z"
   },
   {
    "source": "foreca",
@@ -3692,7 +3692,7 @@
      "Overcast and rain"
     ]
    },
-   "fetched": "2026-12-21T00:19:37Z"
+   "fetched": "2026-12-21T00:35:43Z"
   }
  ],
  "observations": {
@@ -3949,7 +3949,7 @@
     "windfinder_place": "Foreshore Park"
    }
   ],
-  "fetched": "2026-12-21T00:17:14Z"
+  "fetched": "2026-12-21T00:33:18Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7hgrs/observations",

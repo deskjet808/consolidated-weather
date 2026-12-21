@@ -1,6 +1,6 @@
 {
  "id": "byron-bay",
- "generated": "2026-12-21T00:17:04Z",
+ "generated": "2026-12-21T00:33:09Z",
  "sources": [
   {
    "source": "bom",
@@ -97,7 +97,7 @@
    "days": [
     {
      "date": "2026-12-21",
-     "tmax": 26,
+     "tmax": 25,
      "tmin": 21,
      "rain_min": 5,
      "rain_max": 15,
@@ -107,7 +107,7 @@
     },
     {
      "date": "2026-12-22",
-     "tmax": 25,
+     "tmax": 26,
      "tmin": 21,
      "rain_min": 20,
      "rain_max": 40,
@@ -123,12 +123,12 @@
      "rain_max": 25,
      "rain_text": "10–25 mm",
      "chance": 90,
-     "text": "Showers. Possible storm"
+     "text": "Showers. Storm"
     },
     {
      "date": "2026-12-24",
-     "tmax": 28,
-     "tmin": 22,
+     "tmax": 29,
+     "tmin": 23,
      "rain_min": 5,
      "rain_max": 15,
      "rain_text": "5–15 mm",
@@ -137,33 +137,33 @@
     },
     {
      "date": "2026-12-25",
-     "tmax": 25,
+     "tmax": 26,
      "tmin": 19,
      "rain_min": 5,
      "rain_max": 20,
      "rain_text": "5–20 mm",
      "chance": 85,
-     "text": "Showers"
+     "text": "Shower or two. Windy"
     },
     {
      "date": "2026-12-26",
-     "tmax": 27,
-     "tmin": 20,
+     "tmax": 28,
+     "tmin": 19,
      "rain_min": 5,
      "rain_max": 15,
      "rain_text": "5–15 mm",
      "chance": 80,
-     "text": "Showers"
+     "text": "Shower or two"
     },
     {
      "date": "2026-12-27",
      "tmax": 29,
-     "tmin": 21,
+     "tmin": 20,
      "rain_min": 1,
      "rain_max": 10,
      "rain_text": "1–10 mm",
      "chance": 60,
-     "text": "Shower or two"
+     "text": "Possible shower"
     }
    ],
    "hourly": {
@@ -765,7 +765,7 @@
      null
     ]
    },
-   "fetched": "2026-12-21T00:14:42Z"
+   "fetched": "2026-12-21T00:31:46Z"
   },
   {
    "source": "weatherzone",
@@ -1142,7 +1142,7 @@
      "Slight chance storm"
     ]
    },
-   "fetched": "2026-12-21T00:14:54Z"
+   "fetched": "2026-12-21T00:31:59Z"
   },
   {
    "source": "windy",
@@ -1159,7 +1159,7 @@
      "chance": null,
      "text": null,
      "wind_max": 22,
-     "gust_max": 34,
+     "gust_max": 36,
      "wind_dir": "ESE"
     },
     {
@@ -1172,7 +1172,7 @@
      "chance": null,
      "text": null,
      "wind_max": 23,
-     "gust_max": 33,
+     "gust_max": 34,
      "wind_dir": "ENE"
     },
     {
@@ -1185,7 +1185,7 @@
      "chance": null,
      "text": null,
      "wind_max": 30,
-     "gust_max": 46,
+     "gust_max": 47,
      "wind_dir": "NNE"
     },
     {
@@ -1707,7 +1707,7 @@
      null
     ]
    },
-   "fetched": "2026-12-21T00:15:01Z"
+   "fetched": "2026-12-21T00:32:06Z"
   },
   {
    "source": "ecmwf",
@@ -2598,7 +2598,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-21T00:17:01Z"
+   "fetched": "2026-12-21T00:33:06Z"
   },
   {
    "source": "icon",
@@ -3428,7 +3428,7 @@
      "Mostly sunny"
     ]
    },
-   "fetched": "2026-12-21T00:17:01Z"
+   "fetched": "2026-12-21T00:33:06Z"
   },
   {
    "source": "foreca",
@@ -3695,7 +3695,7 @@
      "Partly cloudy and showers"
     ]
    },
-   "fetched": "2026-12-21T00:17:04Z"
+   "fetched": "2026-12-21T00:33:09Z"
   }
  ],
  "observations": {
@@ -3910,17 +3910,17 @@
     "windy": {
      "2026-12-21": {
       "wind_max": 22,
-      "gust_max": 34,
+      "gust_max": 36,
       "wind_dir": "ESE"
      },
      "2026-12-22": {
       "wind_max": 23,
-      "gust_max": 33,
+      "gust_max": 34,
       "wind_dir": "ENE"
      },
      "2026-12-23": {
       "wind_max": 30,
-      "gust_max": 46,
+      "gust_max": 47,
       "wind_dir": "NNE"
      },
      "2026-12-24": {
@@ -3989,7 +3989,7 @@
     "windfinder_place": "Cape Byron Light"
    }
   ],
-  "fetched": "2026-12-21T00:14:40Z"
+  "fetched": "2026-12-21T00:31:44Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r6vm04/observations",

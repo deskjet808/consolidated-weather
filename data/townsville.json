@@ -1,6 +1,6 @@
 {
  "id": "townsville",
- "generated": "2026-12-21T00:10:17Z",
+ "generated": "2026-12-21T00:26:19Z",
  "sources": [
   {
    "source": "bom",
@@ -761,7 +761,7 @@
      null
     ]
    },
-   "fetched": "2026-12-21T00:08:54Z"
+   "fetched": "2026-12-21T00:25:56Z"
   },
   {
    "source": "weatherzone",
@@ -842,15 +842,15 @@
    "hourly": {
     "start": "2026-12-21T11",
     "temp": [
-     30.9,
-     31.3,
-     31.2,
-     30.3,
-     29.7,
-     29.3,
-     28.6,
-     27.9,
-     27.3,
+     31.6,
+     31.7,
+     31.6,
+     30.6,
+     29.9,
+     29.4,
+     28.8,
+     28,
+     27.4,
      27.3,
      27.3,
      27.3,
@@ -1138,7 +1138,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-21T00:09:06Z"
+   "fetched": "2026-12-21T00:26:09Z"
   },
   {
    "source": "windy",
@@ -1147,7 +1147,7 @@
    "days": [
     {
      "date": "2026-12-21",
-     "tmax": 30.2,
+     "tmax": 31.1,
      "tmin": 25,
      "rain_min": 6.1,
      "rain_max": 6.1,
@@ -1155,7 +1155,7 @@
      "chance": null,
      "text": null,
      "wind_max": 23,
-     "gust_max": 33,
+     "gust_max": 34,
      "wind_dir": "E"
     },
     {
@@ -1182,7 +1182,7 @@
      "text": null,
      "wind_max": 20,
      "gust_max": 30,
-     "wind_dir": "NNE"
+     "wind_dir": "NE"
     },
     {
      "date": "2026-12-24",
@@ -1222,22 +1222,22 @@
      25.7,
      26.5,
      27.2,
-     28.1,
-     29,
-     29.9,
-     30,
-     30.1,
-     30.2,
-     29.8,
-     29.4,
-     29,
-     28.7,
      28.5,
+     29.7,
+     31,
+     31,
+     31.1,
+     31.1,
+     30.6,
+     30.1,
+     29.6,
+     29.2,
+     28.9,
+     28.5,
+     28.4,
      28.2,
      28.1,
-     28.1,
-     28,
-     27.7,
+     27.8,
      27.4,
      27.1,
      26.8,
@@ -1703,7 +1703,7 @@
      null
     ]
    },
-   "fetched": "2026-12-21T00:09:13Z"
+   "fetched": "2026-12-21T00:26:16Z"
   },
   {
    "source": "ecmwf",
@@ -2594,7 +2594,7 @@
      "Drizzle"
     ]
    },
-   "fetched": "2026-12-21T00:10:13Z"
+   "fetched": "2026-12-21T00:26:16Z"
   },
   {
    "source": "icon",
@@ -3420,7 +3420,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-21T00:10:13Z"
+   "fetched": "2026-12-21T00:26:16Z"
   },
   {
    "source": "foreca",
@@ -3691,7 +3691,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-21T00:10:17Z"
+   "fetched": "2026-12-21T00:26:19Z"
   }
  ],
  "observations": {
@@ -3874,7 +3874,7 @@
     "windy": {
      "2026-12-21": {
       "wind_max": 23,
-      "gust_max": 33,
+      "gust_max": 34,
       "wind_dir": "E"
      },
      "2026-12-22": {
@@ -3885,7 +3885,7 @@
      "2026-12-23": {
       "wind_max": 20,
       "gust_max": 30,
-      "wind_dir": "NNE"
+      "wind_dir": "NE"
      },
      "2026-12-24": {
       "wind_max": 21,
@@ -4159,7 +4159,7 @@
      "2026-12-21": {
       "wind_max": 23,
       "gust_max": 32,
-      "wind_dir": "ENE"
+      "wind_dir": "E"
      },
      "2026-12-22": {
       "wind_max": 21,
@@ -4168,7 +4168,7 @@
      },
      "2026-12-23": {
       "wind_max": 20,
-      "gust_max": 32,
+      "gust_max": 31,
       "wind_dir": "NNE"
      },
      "2026-12-24": {
@@ -4237,7 +4237,7 @@
     "windfinder_place": "Townsville_1"
    }
   ],
-  "fetched": "2026-12-21T00:08:52Z"
+  "fetched": "2026-12-21T00:25:54Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/rk86kv/observations",
