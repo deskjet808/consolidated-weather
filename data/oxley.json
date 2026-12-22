@@ -1,6 +1,6 @@
 {
  "id": "oxley",
- "generated": "2026-12-22T03:44:09Z",
+ "generated": "2026-12-22T03:54:59Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-22T03:41:45Z"
+   "fetched": "2026-12-22T03:54:40Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-22T03:41:59Z"
+   "fetched": "2026-12-22T03:54:49Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-22T03:42:05Z"
+   "fetched": "2026-12-22T03:54:55Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-22T03:44:06Z"
+   "fetched": "2026-12-22T03:54:56Z"
   },
   {
    "source": "icon",
@@ -3509,7 +3509,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-22T03:44:06Z"
+   "fetched": "2026-12-22T03:54:56Z"
   },
   {
    "source": "foreca",
@@ -3768,7 +3768,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-22T03:44:09Z"
+   "fetched": "2026-12-22T03:54:59Z"
   }
  ],
  "observations": {
