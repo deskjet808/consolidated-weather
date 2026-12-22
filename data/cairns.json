@@ -1,6 +1,6 @@
 {
  "id": "cairns",
- "generated": "2026-12-22T11:38:03Z",
+ "generated": "2026-12-22T11:47:46Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-22T11:35:29Z"
+   "fetched": "2026-12-22T11:47:26Z"
   },
   {
    "source": "weatherzone",
@@ -1226,7 +1226,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-22T11:35:52Z"
+   "fetched": "2026-12-22T11:47:36Z"
   },
   {
    "source": "windy",
@@ -1791,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2026-12-22T11:35:59Z"
+   "fetched": "2026-12-22T11:47:43Z"
   },
   {
    "source": "ecmwf",
@@ -2682,7 +2682,7 @@
      "Drizzle"
     ]
    },
-   "fetched": "2026-12-22T11:37:59Z"
+   "fetched": "2026-12-22T11:47:43Z"
   },
   {
    "source": "icon",
@@ -3556,7 +3556,7 @@
      "Fog"
     ]
    },
-   "fetched": "2026-12-22T11:37:59Z"
+   "fetched": "2026-12-22T11:47:43Z"
   },
   {
    "source": "foreca",
@@ -3783,7 +3783,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-22T11:38:03Z"
+   "fetched": "2026-12-22T11:47:46Z"
   }
  ],
  "observations": {
@@ -3985,44 +3985,6 @@
       "wind_dir": "E"
      }
     },
-    "seabreeze": {
-     "2026-12-22": {
-      "wind_max": 15,
-      "wind_dir": "SE",
-      "wave_m": 1.0
-     },
-     "2026-12-23": {
-      "wind_max": 17,
-      "wind_dir": "E",
-      "wave_m": 0.9
-     },
-     "2026-12-24": {
-      "wind_max": 15,
-      "wind_dir": "NE",
-      "wave_m": 0.9
-     },
-     "2026-12-25": {
-      "wind_max": 15,
-      "wind_dir": "ENE",
-      "wave_m": 0.8
-     },
-     "2026-12-26": {
-      "wind_max": 15,
-      "wind_dir": "E",
-      "wave_m": 0.6
-     },
-     "2026-12-27": {
-      "wind_max": 19,
-      "wind_dir": "ESE",
-      "wave_m": 0.6
-     },
-     "2026-12-28": {
-      "wind_max": 19,
-      "wind_dir": "NE",
-      "wave_m": 0.6
-     }
-    },
-    "seabreeze_place": "Cairns",
     "windfinder": {
      "2026-12-22": {
       "wind_max": 11,
@@ -4264,44 +4226,6 @@
       "wind_dir": "E"
      }
     },
-    "seabreeze": {
-     "2026-12-22": {
-      "wind_max": 15,
-      "wind_dir": "SE",
-      "wave_m": 1.0
-     },
-     "2026-12-23": {
-      "wind_max": 17,
-      "wind_dir": "E",
-      "wave_m": 0.9
-     },
-     "2026-12-24": {
-      "wind_max": 15,
-      "wind_dir": "NE",
-      "wave_m": 0.9
-     },
-     "2026-12-25": {
-      "wind_max": 15,
-      "wind_dir": "ENE",
-      "wave_m": 0.8
-     },
-     "2026-12-26": {
-      "wind_max": 15,
-      "wind_dir": "E",
-      "wave_m": 0.6
-     },
-     "2026-12-27": {
-      "wind_max": 19,
-      "wind_dir": "ESE",
-      "wave_m": 0.6
-     },
-     "2026-12-28": {
-      "wind_max": 19,
-      "wind_dir": "NE",
-      "wave_m": 0.6
-     }
-    },
-    "seabreeze_place": "Cairns",
     "windfinder": {
      "2026-12-22": {
       "wind_max": 11,
@@ -4319,7 +4243,10 @@
     "windfinder_place": "Cairns (Tide)"
    }
   ],
-  "fetched": "2026-12-22T11:35:27Z"
+  "problems": [
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/cairns-qld-4870"
+  ],
+  "fetched": "2026-12-22T11:47:25Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/rhzxtp/observations",
