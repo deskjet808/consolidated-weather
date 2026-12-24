@@ -1,6 +1,6 @@
 {
  "id": "bribie-island-north",
- "generated": "2026-12-24T03:09:36Z",
+ "generated": "2026-12-24T03:18:35Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-24T03:09:11Z"
+   "fetched": "2026-12-24T03:18:12Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-24T03:09:26Z"
+   "fetched": "2026-12-24T03:18:25Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-24T03:09:32Z"
+   "fetched": "2026-12-24T03:18:31Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-24T03:09:33Z"
+   "fetched": "2026-12-24T03:18:31Z"
   },
   {
    "source": "icon",
@@ -3509,7 +3509,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-24T03:09:33Z"
+   "fetched": "2026-12-24T03:18:31Z"
   },
   {
    "source": "foreca",
@@ -3769,7 +3769,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-24T03:09:36Z"
+   "fetched": "2026-12-24T03:18:35Z"
   }
  ],
  "observations": {
@@ -4304,7 +4304,10 @@
     "windfinder_place": "Pelican Waters"
    }
   ],
-  "fetched": "2026-12-24T03:09:09Z"
+  "problems": [
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/bribie-island-north-qld-4507"
+  ],
+  "fetched": "2026-12-24T03:18:10Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7hzh6/observations",
