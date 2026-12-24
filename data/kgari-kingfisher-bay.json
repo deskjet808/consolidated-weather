@@ -1,6 +1,6 @@
 {
  "id": "kgari-kingfisher-bay",
- "generated": "2026-12-24T22:47:13Z",
+ "generated": "2026-12-24T22:57:23Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-24T22:44:46Z"
+   "fetched": "2026-12-24T22:57:04Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Chance shower"
     ]
    },
-   "fetched": "2026-12-24T22:45:02Z"
+   "fetched": "2026-12-24T22:57:13Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-24T22:45:09Z"
+   "fetched": "2026-12-24T22:57:19Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Light showers"
     ]
    },
-   "fetched": "2026-12-24T22:47:09Z"
+   "fetched": "2026-12-24T22:57:19Z"
   },
   {
    "source": "icon",
@@ -3509,7 +3509,7 @@
      "Light showers"
     ]
    },
-   "fetched": "2026-12-24T22:47:09Z"
+   "fetched": "2026-12-24T22:57:19Z"
   },
   {
    "source": "foreca",
@@ -3788,7 +3788,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-24T22:47:13Z"
+   "fetched": "2026-12-24T22:57:23Z"
   }
  ],
  "observations": {
@@ -3990,44 +3990,6 @@
       "wind_dir": "E"
      }
     },
-    "seabreeze": {
-     "2026-12-25": {
-      "wind_max": 20,
-      "wind_dir": "SSW",
-      "wave_m": 0.3
-     },
-     "2026-12-26": {
-      "wind_max": 22,
-      "wind_dir": "NE",
-      "wave_m": 0.2
-     },
-     "2026-12-27": {
-      "wind_max": 24,
-      "wind_dir": "E",
-      "wave_m": 0.3
-     },
-     "2026-12-28": {
-      "wind_max": 20,
-      "wind_dir": "ENE",
-      "wave_m": 0.3
-     },
-     "2026-12-29": {
-      "wind_max": 24,
-      "wind_dir": "ENE",
-      "wave_m": 0.3
-     },
-     "2026-12-30": {
-      "wind_max": 26,
-      "wind_dir": "NNE",
-      "wave_m": 0.3
-     },
-     "2026-12-31": {
-      "wind_max": 28,
-      "wind_dir": "N",
-      "wave_m": 0.5
-     }
-    },
-    "seabreeze_place": "Hervey Bay",
     "windfinder": {
      "2026-12-25": {
       "wind_max": 14,
@@ -4045,7 +4007,10 @@
     "windfinder_place": "Ungowa"
    }
   ],
-  "fetched": "2026-12-24T22:44:44Z"
+  "problems": [
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/hervey-bay-qld-4655"
+  ],
+  "fetched": "2026-12-24T22:56:56Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7kzd3/observations",

@@ -1,6 +1,6 @@
 {
  "id": "mackay",
- "generated": "2026-12-24T22:41:58Z",
+ "generated": "2026-12-24T22:56:15Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-24T22:39:36Z"
+   "fetched": "2026-12-24T22:55:55Z"
   },
   {
    "source": "weatherzone",
@@ -1226,7 +1226,7 @@
      "Slight chance storm"
     ]
    },
-   "fetched": "2026-12-24T22:39:47Z"
+   "fetched": "2026-12-24T22:56:05Z"
   },
   {
    "source": "windy",
@@ -1235,7 +1235,7 @@
    "days": [
     {
      "date": "2026-12-25",
-     "tmax": 29.4,
+     "tmax": 29.7,
      "tmin": 24.4,
      "rain_min": 0,
      "rain_max": 0,
@@ -1308,21 +1308,21 @@
      25.5,
      24.8,
      25.3,
-     25.7,
-     26.2,
-     27,
-     27.7,
-     28.5,
-     28.8,
-     29.1,
-     29.4,
-     28.9,
-     28.5,
-     28,
-     27.2,
+     25.9,
      26.4,
-     25.6,
-     25.2,
+     27.2,
+     28.1,
+     28.9,
+     29.2,
+     29.4,
+     29.7,
+     29.2,
+     28.7,
+     28.2,
+     27.4,
+     26.5,
+     25.7,
+     25.3,
      24.8,
      24.4,
      23.9,
@@ -1791,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2026-12-24T22:39:54Z"
+   "fetched": "2026-12-24T22:56:11Z"
   },
   {
    "source": "ecmwf",
@@ -2682,7 +2682,7 @@
      "Drizzle"
     ]
    },
-   "fetched": "2026-12-24T22:41:54Z"
+   "fetched": "2026-12-24T22:56:11Z"
   },
   {
    "source": "icon",
@@ -3508,7 +3508,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-24T22:41:55Z"
+   "fetched": "2026-12-24T22:56:11Z"
   },
   {
    "source": "foreca",
@@ -3620,10 +3620,10 @@
     "start": "2026-12-25T08",
     "temp": [
      27,
-     27,
      28,
      29,
      29,
+     30,
      30,
      29,
      29,
@@ -3787,7 +3787,7 @@
      "Partly cloudy and light rain"
     ]
    },
-   "fetched": "2026-12-24T22:41:58Z"
+   "fetched": "2026-12-24T22:56:15Z"
   }
  ],
  "observations": {
@@ -3989,54 +3989,16 @@
       "wind_dir": "E"
      }
     },
-    "seabreeze": {
-     "2026-12-25": {
-      "wind_max": 30,
-      "wind_dir": "S",
-      "wave_m": 1.0
-     },
-     "2026-12-26": {
-      "wind_max": 19,
-      "wind_dir": "ESE",
-      "wave_m": 0.3
-     },
-     "2026-12-27": {
-      "wind_max": 28,
-      "wind_dir": "ESE",
-      "wave_m": 0.4
-     },
-     "2026-12-28": {
-      "wind_max": 22,
-      "wind_dir": "SE",
-      "wave_m": 1.1
-     },
-     "2026-12-29": {
-      "wind_max": 17,
-      "wind_dir": "E",
-      "wave_m": 0.6
-     },
-     "2026-12-30": {
-      "wind_max": 19,
-      "wind_dir": "NE",
-      "wave_m": 0.4
-     },
-     "2026-12-31": {
-      "wind_max": 17,
-      "wind_dir": "NE",
-      "wave_m": 0.4
-     }
-    },
-    "seabreeze_place": "Mackay",
     "windfinder": {
      "2026-12-25": {
       "wind_max": 29,
       "gust_max": 32,
-      "wind_dir": "SSE",
+      "wind_dir": "SE",
       "wave_m": 0.7
      },
      "2026-12-26": {
-      "wind_max": 14,
-      "gust_max": 14,
+      "wind_max": 18,
+      "gust_max": 18,
       "wind_dir": "E",
       "wave_m": 0.3
      }
@@ -4268,44 +4230,6 @@
       "wind_dir": "E"
      }
     },
-    "seabreeze": {
-     "2026-12-25": {
-      "wind_max": 30,
-      "wind_dir": "S",
-      "wave_m": 1.0
-     },
-     "2026-12-26": {
-      "wind_max": 19,
-      "wind_dir": "ESE",
-      "wave_m": 0.3
-     },
-     "2026-12-27": {
-      "wind_max": 28,
-      "wind_dir": "ESE",
-      "wave_m": 0.4
-     },
-     "2026-12-28": {
-      "wind_max": 22,
-      "wind_dir": "SE",
-      "wave_m": 1.1
-     },
-     "2026-12-29": {
-      "wind_max": 17,
-      "wind_dir": "E",
-      "wave_m": 0.6
-     },
-     "2026-12-30": {
-      "wind_max": 19,
-      "wind_dir": "NE",
-      "wave_m": 0.4
-     },
-     "2026-12-31": {
-      "wind_max": 17,
-      "wind_dir": "NE",
-      "wave_m": 0.4
-     }
-    },
-    "seabreeze_place": "Mackay",
     "windfinder": {
      "2026-12-25": {
       "wind_max": 29,
@@ -4314,16 +4238,19 @@
       "wave_m": 0.7
      },
      "2026-12-26": {
-      "wind_max": 14,
-      "gust_max": 14,
-      "wind_dir": "ESE",
+      "wind_max": 18,
+      "gust_max": 18,
+      "wind_dir": "E",
       "wave_m": 0.3
      }
     },
     "windfinder_place": "Mackay Outer Harbour"
    }
   ],
-  "fetched": "2026-12-24T22:39:34Z"
+  "problems": [
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/mackay-qld-4740"
+  ],
+  "fetched": "2026-12-24T22:55:53Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/rk4pdz/observations",

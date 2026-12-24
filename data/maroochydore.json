@@ -1,6 +1,6 @@
 {
  "id": "maroochydore",
- "generated": "2026-12-24T22:39:14Z",
+ "generated": "2026-12-24T22:55:35Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-24T22:38:50Z"
+   "fetched": "2026-12-24T22:55:16Z"
   },
   {
    "source": "weatherzone",
@@ -1226,7 +1226,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-24T22:39:03Z"
+   "fetched": "2026-12-24T22:55:25Z"
   },
   {
    "source": "windy",
@@ -1791,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2026-12-24T22:39:10Z"
+   "fetched": "2026-12-24T22:55:32Z"
   },
   {
    "source": "ecmwf",
@@ -2682,7 +2682,7 @@
      "Mostly sunny"
     ]
    },
-   "fetched": "2026-12-24T22:39:10Z"
+   "fetched": "2026-12-24T22:55:32Z"
   },
   {
    "source": "icon",
@@ -3508,7 +3508,7 @@
      "Light showers"
     ]
    },
-   "fetched": "2026-12-24T22:39:10Z"
+   "fetched": "2026-12-24T22:55:32Z"
   },
   {
    "source": "foreca",
@@ -3643,7 +3643,7 @@
      19,
      21,
      24,
-     26,
+     25,
      27,
      28,
      28,
@@ -3787,7 +3787,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-24T22:39:14Z"
+   "fetched": "2026-12-24T22:55:35Z"
   }
  ],
  "observations": {
@@ -3989,54 +3989,16 @@
       "wind_dir": "NE"
      }
     },
-    "seabreeze": {
-     "2026-12-25": {
-      "wind_max": 20,
-      "wind_dir": "SW",
-      "wave_m": 1.2
-     },
-     "2026-12-26": {
-      "wind_max": 26,
-      "wind_dir": "NE",
-      "wave_m": 1.2
-     },
-     "2026-12-27": {
-      "wind_max": 19,
-      "wind_dir": "E",
-      "wave_m": 1.3
-     },
-     "2026-12-28": {
-      "wind_max": 20,
-      "wind_dir": "ENE",
-      "wave_m": 1.3
-     },
-     "2026-12-29": {
-      "wind_max": 22,
-      "wind_dir": "ENE",
-      "wave_m": 1.1
-     },
-     "2026-12-30": {
-      "wind_max": 31,
-      "wind_dir": "NE",
-      "wave_m": 1.2
-     },
-     "2026-12-31": {
-      "wind_max": 35,
-      "wind_dir": "NNE",
-      "wave_m": 1.2
-     }
-    },
-    "seabreeze_place": "Maroochydore",
     "windfinder": {
      "2026-12-25": {
-      "wind_max": 18,
+      "wind_max": 14,
       "gust_max": 18,
-      "wind_dir": "SE",
+      "wind_dir": "ESE",
       "wave_m": 1.2
      },
      "2026-12-26": {
       "wind_max": 18,
-      "gust_max": 22,
+      "gust_max": 25,
       "wind_dir": "NE",
       "wave_m": 1.1
      }
@@ -4267,44 +4229,6 @@
       "wind_dir": "NE"
      }
     },
-    "seabreeze": {
-     "2026-12-25": {
-      "wind_max": 20,
-      "wind_dir": "SW",
-      "wave_m": 1.2
-     },
-     "2026-12-26": {
-      "wind_max": 26,
-      "wind_dir": "NE",
-      "wave_m": 1.2
-     },
-     "2026-12-27": {
-      "wind_max": 19,
-      "wind_dir": "E",
-      "wave_m": 1.3
-     },
-     "2026-12-28": {
-      "wind_max": 20,
-      "wind_dir": "ENE",
-      "wave_m": 1.3
-     },
-     "2026-12-29": {
-      "wind_max": 22,
-      "wind_dir": "ENE",
-      "wave_m": 1.1
-     },
-     "2026-12-30": {
-      "wind_max": 31,
-      "wind_dir": "NE",
-      "wave_m": 1.2
-     },
-     "2026-12-31": {
-      "wind_max": 35,
-      "wind_dir": "NNE",
-      "wave_m": 1.2
-     }
-    },
-    "seabreeze_place": "Maroochydore",
     "windfinder": {
      "2026-12-25": {
       "wind_max": 18,
@@ -4322,7 +4246,10 @@
     "windfinder_place": "Mooloolaba (Tide)"
    }
   ],
-  "fetched": "2026-12-24T22:38:47Z"
+  "problems": [
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/maroochydore-qld-4558"
+  ],
+  "fetched": "2026-12-24T22:55:14Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7kb7e/observations",
