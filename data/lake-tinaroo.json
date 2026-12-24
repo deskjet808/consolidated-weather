@@ -1,6 +1,6 @@
 {
  "id": "lake-tinaroo",
- "generated": "2026-12-24T17:40:43Z",
+ "generated": "2026-12-24T17:51:27Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-24T17:39:21Z"
+   "fetched": "2026-12-24T17:49:04Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Mostly cloudy"
     ]
    },
-   "fetched": "2026-12-24T17:39:32Z"
+   "fetched": "2026-12-24T17:49:15Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-24T17:39:38Z"
+   "fetched": "2026-12-24T17:49:22Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Light drizzle"
     ]
    },
-   "fetched": "2026-12-24T17:40:39Z"
+   "fetched": "2026-12-24T17:51:23Z"
   },
   {
    "source": "icon",
@@ -3496,7 +3496,7 @@
      null
     ]
    },
-   "fetched": "2026-12-24T17:40:39Z"
+   "fetched": "2026-12-24T17:51:23Z"
   },
   {
    "source": "foreca",
@@ -3796,7 +3796,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-24T17:40:43Z"
+   "fetched": "2026-12-24T17:51:27Z"
   }
  ],
  "observations": {
@@ -3867,7 +3867,7 @@
   "problems": [
    "Seabreeze: ValueError: no wind and wave graph"
   ],
-  "fetched": "2026-12-24T17:39:18Z"
+  "fetched": "2026-12-24T17:49:02Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/rhzw0c/observations",
