@@ -1,6 +1,6 @@
 {
  "id": "lake-atkinson",
- "generated": "2026-12-25T22:09:59Z",
+ "generated": "2026-12-25T22:14:21Z",
  "sources": [
   {
    "source": "bom",
@@ -850,7 +850,7 @@
      null
     ]
    },
-   "fetched": "2026-12-25T22:09:39Z"
+   "fetched": "2026-12-25T22:11:58Z"
   },
   {
    "source": "weatherzone",
@@ -1228,7 +1228,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-25T22:09:49Z"
+   "fetched": "2026-12-25T22:12:11Z"
   },
   {
    "source": "windy",
@@ -1793,7 +1793,7 @@
      null
     ]
    },
-   "fetched": "2026-12-25T22:09:56Z"
+   "fetched": "2026-12-25T22:12:17Z"
   },
   {
    "source": "ecmwf",
@@ -2684,7 +2684,7 @@
      "Light drizzle"
     ]
    },
-   "fetched": "2026-12-25T22:09:56Z"
+   "fetched": "2026-12-25T22:14:17Z"
   },
   {
    "source": "icon",
@@ -3510,7 +3510,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-25T22:09:56Z"
+   "fetched": "2026-12-25T22:14:18Z"
   },
   {
    "source": "foreca",
@@ -3790,7 +3790,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-25T22:09:59Z"
+   "fetched": "2026-12-25T22:14:21Z"
   }
  ],
  "observations": {
@@ -3858,7 +3858,7 @@
     "windfinder_place": "Gatton"
    }
   ],
-  "fetched": "2026-12-25T22:09:38Z"
+  "fetched": "2026-12-25T22:11:55Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7hkh9/observations",
