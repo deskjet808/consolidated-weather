@@ -1,6 +1,6 @@
 {
  "id": "kgari-hook-point",
- "generated": "2026-12-25T10:09:02Z",
+ "generated": "2026-12-25T10:24:06Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-25T10:08:35Z"
+   "fetched": "2026-12-25T10:23:44Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-25T10:08:52Z"
+   "fetched": "2026-12-25T10:23:56Z"
   },
   {
    "source": "windy",
@@ -1282,8 +1282,8 @@
      "rain_text": "12.4 mm",
      "chance": null,
      "text": null,
-     "wind_max": 12,
-     "gust_max": 22,
+     "wind_max": 11,
+     "gust_max": 21,
      "wind_dir": "ENE"
     },
     {
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-25T10:08:58Z"
+   "fetched": "2026-12-25T10:24:02Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Drizzle"
     ]
    },
-   "fetched": "2026-12-25T10:08:58Z"
+   "fetched": "2026-12-25T10:24:02Z"
   },
   {
    "source": "icon",
@@ -3557,7 +3557,7 @@
      "Light showers"
     ]
    },
-   "fetched": "2026-12-25T10:08:58Z"
+   "fetched": "2026-12-25T10:24:02Z"
   },
   {
    "source": "foreca",
@@ -3668,7 +3668,7 @@
    "hourly": {
     "start": "2026-12-25T20",
     "temp": [
-     22,
+     24,
      22,
      22,
      22,
@@ -3788,7 +3788,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-25T10:09:02Z"
+   "fetched": "2026-12-25T10:24:06Z"
   }
  ],
  "observations": {
@@ -4022,8 +4022,8 @@
       "wind_dir": "ESE"
      },
      "2026-12-28": {
-      "wind_max": 12,
-      "gust_max": 22,
+      "wind_max": 11,
+      "gust_max": 21,
       "wind_dir": "ENE"
      },
      "2026-12-29": {
@@ -4087,7 +4087,10 @@
     "windfinder_place": "Rainbow Beach"
    }
   ],
-  "fetched": "2026-12-25T10:08:33Z"
+  "problems": [
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/inskip-point-qld"
+  ],
+  "fetched": "2026-12-25T10:23:41Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7kv5p/observations",

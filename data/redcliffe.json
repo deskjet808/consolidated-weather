@@ -1,6 +1,6 @@
 {
  "id": "redcliffe",
- "generated": "2026-12-25T10:20:54Z",
+ "generated": "2026-12-25T10:26:54Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-25T10:18:32Z"
+   "fetched": "2026-12-25T10:26:33Z"
   },
   {
    "source": "weatherzone",
@@ -1226,7 +1226,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-25T10:18:43Z"
+   "fetched": "2026-12-25T10:26:44Z"
   },
   {
    "source": "windy",
@@ -1791,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2026-12-25T10:18:50Z"
+   "fetched": "2026-12-25T10:26:51Z"
   },
   {
    "source": "ecmwf",
@@ -2682,7 +2682,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-25T10:20:50Z"
+   "fetched": "2026-12-25T10:26:51Z"
   },
   {
    "source": "icon",
@@ -3556,7 +3556,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-25T10:20:50Z"
+   "fetched": "2026-12-25T10:26:51Z"
   },
   {
    "source": "foreca",
@@ -3787,7 +3787,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-25T10:20:54Z"
+   "fetched": "2026-12-25T10:26:54Z"
   }
  ],
  "observations": {
@@ -4044,7 +4044,10 @@
     "windfinder_place": "Sutton Beach"
    }
   ],
-  "fetched": "2026-12-25T10:18:30Z"
+  "problems": [
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/redcliffe-qld-4020"
+  ],
+  "fetched": "2026-12-25T10:26:31Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7hv5t/observations",

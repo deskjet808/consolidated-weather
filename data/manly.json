@@ -1,6 +1,6 @@
 {
  "id": "manly",
- "generated": "2026-12-25T10:15:41Z",
+ "generated": "2026-12-25T10:25:42Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-25T10:14:19Z"
+   "fetched": "2026-12-25T10:25:21Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-25T10:14:30Z"
+   "fetched": "2026-12-25T10:25:32Z"
   },
   {
    "source": "windy",
@@ -1236,8 +1236,8 @@
    "days": [
     {
      "date": "2026-12-25",
-     "tmax": 26,
-     "tmin": 18.9,
+     "tmax": 26.3,
+     "tmin": 20,
      "rain_min": 0.5,
      "rain_max": 0.5,
      "rain_text": "0.5 mm",
@@ -1250,7 +1250,7 @@
     {
      "date": "2026-12-26",
      "tmax": 29.2,
-     "tmin": 20,
+     "tmin": 19.9,
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
@@ -1304,41 +1304,41 @@
    "hourly": {
     "start": "2026-12-25T01",
     "temp": [
-     20.1,
-     19.7,
-     19.3,
-     18.9,
-     19.5,
+     20.7,
+     20.5,
      20.2,
+     20,
      20.8,
+     21.5,
      22.3,
-     23.7,
-     25.2,
-     25.5,
+     23.4,
+     24.6,
      25.7,
+     25.9,
+     26.1,
+     26.3,
+     26.1,
      26,
      25.8,
-     25.6,
-     25.4,
-     24.8,
-     24.1,
-     23.5,
-     23.1,
-     22.7,
-     22.3,
-     21.9,
-     21.4,
-     21,
-     20.7,
-     20.3,
-     20,
-     21.3,
-     22.5,
+     25.1,
+     24.5,
      23.8,
+     23.3,
+     22.8,
+     22.3,
+     21.8,
+     21.4,
+     20.9,
+     20.6,
+     20.2,
+     19.9,
+     21.2,
+     22.4,
+     23.7,
      25.3,
      26.8,
-     28.3,
-     28.6,
+     28.4,
+     28.7,
      28.9,
      29.2,
      28.8,
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-25T10:14:37Z"
+   "fetched": "2026-12-25T10:25:39Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-25T10:15:37Z"
+   "fetched": "2026-12-25T10:25:39Z"
   },
   {
    "source": "icon",
@@ -3557,7 +3557,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-25T10:15:37Z"
+   "fetched": "2026-12-25T10:25:39Z"
   },
   {
    "source": "foreca",
@@ -3788,7 +3788,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-25T10:15:41Z"
+   "fetched": "2026-12-25T10:25:42Z"
   }
  ],
  "observations": {
@@ -3981,7 +3981,7 @@
      },
      "2026-12-28": {
       "wind_max": 21,
-      "gust_max": 31,
+      "gust_max": 30,
       "wind_dir": "NNE"
      },
      "2026-12-29": {
@@ -4045,7 +4045,10 @@
     "windfinder_place": "Manly Harbour"
    }
   ],
-  "fetched": "2026-12-25T10:14:17Z"
+  "problems": [
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/manly-qld-4179"
+  ],
+  "fetched": "2026-12-25T10:25:18Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7hgvf/observations",
