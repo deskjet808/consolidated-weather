@@ -1,6 +1,6 @@
 {
  "id": "moreton-island",
- "generated": "2026-12-28T08:43:03Z",
+ "generated": "2026-12-28T08:58:48Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-28T08:41:42Z"
+   "fetched": "2026-12-28T08:56:26Z"
   },
   {
    "source": "weatherzone",
@@ -1227,7 +1227,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-28T08:41:53Z"
+   "fetched": "2026-12-28T08:56:37Z"
   },
   {
    "source": "windy",
@@ -1792,7 +1792,7 @@
      null
     ]
    },
-   "fetched": "2026-12-28T08:41:59Z"
+   "fetched": "2026-12-28T08:56:44Z"
   },
   {
    "source": "ecmwf",
@@ -2683,7 +2683,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-28T08:43:00Z"
+   "fetched": "2026-12-28T08:58:44Z"
   },
   {
    "source": "icon",
@@ -3557,7 +3557,7 @@
      null
     ]
    },
-   "fetched": "2026-12-28T08:43:00Z"
+   "fetched": "2026-12-28T08:58:44Z"
   },
   {
    "source": "foreca",
@@ -3796,7 +3796,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-28T08:43:03Z"
+   "fetched": "2026-12-28T08:58:48Z"
   }
  ],
  "observations": {
@@ -4331,7 +4331,7 @@
     "windfinder_place": "Tangalooma Point"
    }
   ],
-  "fetched": "2026-12-28T08:41:39Z"
+  "fetched": "2026-12-28T08:56:24Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7jjdy/observations",

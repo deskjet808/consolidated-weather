@@ -1,6 +1,6 @@
 {
  "id": "redcliffe",
- "generated": "2026-12-28T08:45:35Z",
+ "generated": "2026-12-28T09:01:22Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-28T08:43:14Z"
+   "fetched": "2026-12-28T08:58:59Z"
   },
   {
    "source": "weatherzone",
@@ -1226,7 +1226,7 @@
      "Slight chance storm"
     ]
    },
-   "fetched": "2026-12-28T08:43:24Z"
+   "fetched": "2026-12-28T08:59:10Z"
   },
   {
    "source": "windy",
@@ -1320,12 +1320,12 @@
      31.8,
      31.8,
      30.8,
-     29.8,
-     28.8,
-     28.3,
-     27.9,
-     27.4,
-     27.2,
+     29.9,
+     28.9,
+     28.4,
+     28,
+     27.5,
+     27.3,
      27,
      26.8,
      26.7,
@@ -1791,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2026-12-28T08:43:31Z"
+   "fetched": "2026-12-28T08:59:17Z"
   },
   {
    "source": "ecmwf",
@@ -2682,7 +2682,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2026-12-28T08:45:31Z"
+   "fetched": "2026-12-28T09:01:17Z"
   },
   {
    "source": "icon",
@@ -3556,7 +3556,7 @@
      null
     ]
    },
-   "fetched": "2026-12-28T08:45:32Z"
+   "fetched": "2026-12-28T09:01:17Z"
   },
   {
    "source": "foreca",
@@ -3575,7 +3575,7 @@
     },
     {
      "date": "2026-12-29",
-     "tmax": 30,
+     "tmax": 31,
      "tmin": 25,
      "rain_min": 1.4,
      "rain_max": 1.4,
@@ -3596,7 +3596,7 @@
     {
      "date": "2026-12-31",
      "tmax": 32,
-     "tmin": 24,
+     "tmin": 25,
      "rain_min": 27.1,
      "rain_max": 27.1,
      "rain_text": "27.1 mm",
@@ -3605,7 +3605,7 @@
     },
     {
      "date": "2027-01-01",
-     "tmax": 33,
+     "tmax": 30,
      "tmin": 24,
      "rain_min": 7.2,
      "rain_max": 7.2,
@@ -3626,7 +3626,7 @@
     {
      "date": "2027-01-03",
      "tmax": 28,
-     "tmin": 22,
+     "tmin": 24,
      "rain_min": 0,
      "rain_max": 0,
      "rain_text": "0 mm",
@@ -3665,31 +3665,30 @@
     }
    ],
    "hourly": {
-    "start": "2026-12-28T18",
+    "start": "2026-12-28T19",
     "temp": [
      27,
      27,
+     26,
+     26,
+     26,
+     26,
+     26,
+     25,
+     25,
+     25,
+     25,
+     26,
      27,
-     27,
-     26,
-     26,
-     25,
-     26,
-     25,
-     25,
-     25,
-     25,
-     26,
-     26,
      27,
      28,
      29,
-     30,
-     30,
-     30,
-     30,
-     30,
      29,
+     30,
+     31,
+     31,
+     30,
+     30,
      29,
      28,
      27,
@@ -3699,7 +3698,6 @@
      26
     ],
     "chance": [
-     6,
      1,
      4,
      7,
@@ -3740,7 +3738,6 @@
      0,
      0,
      0,
-     0,
      0.03,
      0.05,
      0.12,
@@ -3763,7 +3760,6 @@
      0
     ],
     "text": [
-     "Clear",
      "Partly cloudy",
      "Cloudy",
      "Mostly clear",
@@ -3795,7 +3791,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-28T08:45:35Z"
+   "fetched": "2026-12-28T09:01:22Z"
   }
  ],
  "observations": {
@@ -4052,7 +4048,7 @@
     "windfinder_place": "Sutton Beach"
    }
   ],
-  "fetched": "2026-12-28T08:43:12Z"
+  "fetched": "2026-12-28T08:58:57Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7hv5t/observations",
