@@ -1,6 +1,6 @@
 {
  "id": "rainbow-beach",
- "generated": "2026-12-29T10:50:09Z",
+ "generated": "2026-12-29T10:55:15Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-29T10:48:44Z"
+   "fetched": "2026-12-29T10:54:55Z"
   },
   {
    "source": "weatherzone",
@@ -1226,7 +1226,7 @@
      "Clear"
     ]
    },
-   "fetched": "2026-12-29T10:48:56Z"
+   "fetched": "2026-12-29T10:55:05Z"
   },
   {
    "source": "windy",
@@ -1791,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2026-12-29T10:49:03Z"
+   "fetched": "2026-12-29T10:55:11Z"
   },
   {
    "source": "ecmwf",
@@ -2682,7 +2682,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-29T10:50:03Z"
+   "fetched": "2026-12-29T10:55:11Z"
   },
   {
    "source": "icon",
@@ -3556,7 +3556,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2026-12-29T10:50:03Z"
+   "fetched": "2026-12-29T10:55:11Z"
   },
   {
    "source": "foreca",
@@ -3787,7 +3787,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-29T10:50:09Z"
+   "fetched": "2026-12-29T10:55:15Z"
   }
  ],
  "observations": {
@@ -4322,7 +4322,10 @@
     "windfinder_place": "Rainbow Beach"
    }
   ],
-  "fetched": "2026-12-29T10:48:41Z"
+  "problems": [
+   "Seabreeze: HTTPError: 403 Client Error: Forbidden for url: https://www.seabreeze.com.au/weather/wind-forecast/rainbow-beach-qld-4581"
+  ],
+  "fetched": "2026-12-29T10:54:53Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7kues/observations",
