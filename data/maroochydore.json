@@ -1,6 +1,6 @@
 {
  "id": "maroochydore",
- "generated": "2026-12-31T12:20:28Z",
+ "generated": "2026-12-31T12:11:44Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2026-12-31T12:19:38Z"
+   "fetched": "2026-12-31T12:09:24Z"
   },
   {
    "source": "weatherzone",
@@ -1226,7 +1226,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-31T12:19:52Z"
+   "fetched": "2026-12-31T12:09:33Z"
   },
   {
    "source": "windy",
@@ -1249,7 +1249,7 @@
     {
      "date": "2027-01-01",
      "tmax": 31.3,
-     "tmin": 23.7,
+     "tmin": 23.6,
      "rain_min": 14.5,
      "rain_max": 14.5,
      "rain_text": "14.5 mm",
@@ -1322,23 +1322,23 @@
      28.5,
      27.8,
      27.2,
-     27.1,
-     27.1,
-     27,
-     26.4,
-     25.8,
-     25.2,
-     24.8,
-     24.5,
-     24.1,
+     26.9,
+     26.5,
+     26.2,
+     25.7,
      25.1,
-     26.1,
-     27.1,
-     28.5,
-     29.8,
+     24.6,
+     24.3,
+     23.9,
+     23.6,
+     24.7,
+     25.8,
+     26.9,
+     28.3,
+     29.7,
+     31.1,
      31.2,
      31.2,
-     31.3,
      31.3,
      29.9,
      28.6,
@@ -1791,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2026-12-31T12:19:58Z"
+   "fetched": "2026-12-31T12:09:40Z"
   },
   {
    "source": "ecmwf",
@@ -1805,8 +1805,8 @@
      "rain_max": 17.6,
      "rain_text": "17.6 mm",
      "chance": 96,
-     "text": "Storms with hail",
-     "wind_max": 20,
+     "text": "Storms",
+     "wind_max": 19,
      "gust_max": 44,
      "wind_dir": "N"
     },
@@ -2682,7 +2682,7 @@
      "Light drizzle"
     ]
    },
-   "fetched": "2026-12-31T12:20:22Z"
+   "fetched": "2026-12-31T12:11:40Z"
   },
   {
    "source": "icon",
@@ -3556,7 +3556,7 @@
      null
     ]
    },
-   "fetched": "2026-12-31T12:20:24Z"
+   "fetched": "2026-12-31T12:11:40Z"
   },
   {
    "source": "foreca",
@@ -3779,7 +3779,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2026-12-31T12:20:28Z"
+   "fetched": "2026-12-31T12:11:44Z"
   }
  ],
  "observations": {
@@ -4314,7 +4314,7 @@
     "windfinder_place": "Mooloolaba (Tide)"
    }
   ],
-  "fetched": "2026-12-31T12:19:35Z"
+  "fetched": "2026-12-31T12:09:22Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7kb7e/observations",
