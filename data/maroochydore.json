@@ -1,6 +1,6 @@
 {
  "id": "maroochydore",
- "generated": "2027-01-02T20:40:37Z",
+ "generated": "2027-01-02T20:55:46Z",
  "sources": [
   {
    "source": "bom",
@@ -849,7 +849,7 @@
      null
     ]
    },
-   "fetched": "2027-01-02T20:39:17Z"
+   "fetched": "2027-01-02T20:53:24Z"
   },
   {
    "source": "weatherzone",
@@ -1226,7 +1226,7 @@
      "Mostly clear"
     ]
    },
-   "fetched": "2027-01-02T20:39:27Z"
+   "fetched": "2027-01-02T20:53:35Z"
   },
   {
    "source": "windy",
@@ -1235,7 +1235,7 @@
    "days": [
     {
      "date": "2027-01-03",
-     "tmax": 25.7,
+     "tmax": 25.8,
      "tmin": 22.3,
      "rain_min": 0,
      "rain_max": 0,
@@ -1307,19 +1307,19 @@
      23.5,
      22.9,
      22.3,
-     22.4,
-     22.6,
+     22.5,
      22.7,
-     23.4,
-     24.2,
-     24.9,
-     25.2,
-     25.4,
-     25.7,
-     25.6,
-     25.4,
+     22.9,
+     23.6,
+     24.4,
+     25.1,
      25.3,
-     24.8,
+     25.6,
+     25.8,
+     25.7,
+     25.5,
+     25.4,
+     24.9,
      24.4,
      23.9,
      23.4,
@@ -1791,7 +1791,7 @@
      null
     ]
    },
-   "fetched": "2027-01-02T20:39:34Z"
+   "fetched": "2027-01-02T20:53:41Z"
   },
   {
    "source": "ecmwf",
@@ -2682,7 +2682,7 @@
      "Mostly sunny"
     ]
    },
-   "fetched": "2027-01-02T20:40:34Z"
+   "fetched": "2027-01-02T20:55:42Z"
   },
   {
    "source": "icon",
@@ -3508,7 +3508,7 @@
      "Partly cloudy"
     ]
    },
-   "fetched": "2027-01-02T20:40:34Z"
+   "fetched": "2027-01-02T20:55:42Z"
   },
   {
    "source": "foreca",
@@ -3527,7 +3527,7 @@
     },
     {
      "date": "2027-01-04",
-     "tmax": 29,
+     "tmax": 28,
      "tmin": 22,
      "rain_min": null,
      "rain_max": null,
@@ -3537,8 +3537,8 @@
     },
     {
      "date": "2027-01-05",
-     "tmax": 28,
-     "tmin": 23,
+     "tmax": 27,
+     "tmin": 22,
      "rain_min": 2.2,
      "rain_max": 2.2,
      "rain_text": "2.2 mm",
@@ -3567,8 +3567,8 @@
     },
     {
      "date": "2027-01-08",
-     "tmax": 29,
-     "tmin": 24,
+     "tmax": 30,
+     "tmin": 23,
      "rain_min": 0.6,
      "rain_max": 0.6,
      "rain_text": "0.6 mm",
@@ -3619,25 +3619,25 @@
    "hourly": {
     "start": "2027-01-03T06",
     "temp": [
-     23,
+     22,
      24,
-     26,
+     25,
      27,
      28,
      28,
      28,
      28,
      28,
-     28,
+     27,
      27,
      26,
      25,
      24,
      24,
      24,
-     24,
-     24,
-     24,
+     23,
+     23,
+     23,
      24,
      23,
      22,
@@ -3650,17 +3650,17 @@
      27,
      28,
      28,
-     29,
+     28,
      28,
      27,
-     26,
+     27,
      26,
      25,
      24,
      24,
      23,
      23,
-     24
+     23
     ],
     "chance": [
      54,
@@ -3795,7 +3795,7 @@
      "Cloudy"
     ]
    },
-   "fetched": "2027-01-02T20:40:37Z"
+   "fetched": "2027-01-02T20:55:46Z"
   }
  ],
  "observations": {
@@ -4228,27 +4228,27 @@
       "period_s": 6
      },
      "2027-01-06": {
-      "max_m": 1.7,
+      "max_m": 1.6,
       "dir": "E",
       "period_s": 7
      },
      "2027-01-07": {
-      "max_m": 1.7,
+      "max_m": 1.6,
       "dir": "E",
       "period_s": 7
      },
      "2027-01-08": {
+      "max_m": 1.6,
+      "dir": "ENE",
+      "period_s": 8
+     },
+     "2027-01-09": {
       "max_m": 1.9,
       "dir": "E",
       "period_s": 8
      },
-     "2027-01-09": {
-      "max_m": 2.1,
-      "dir": "E",
-      "period_s": 8
-     },
      "2027-01-10": {
-      "max_m": 2,
+      "max_m": 1.8,
       "dir": "E",
       "period_s": 9
      }
@@ -4335,7 +4335,7 @@
     "windfinder_place": "Mooloolaba (Tide)"
    }
   ],
-  "fetched": "2027-01-02T20:39:15Z"
+  "fetched": "2027-01-02T20:53:22Z"
  },
  "errors": {
   "observations": "HTTPError: 403 Client Error: Forbidden for url: https://api.weather.bom.gov.au/v1/locations/r7kb7e/observations",
